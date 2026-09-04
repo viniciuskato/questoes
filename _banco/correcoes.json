@@ -1537,6 +1537,1865 @@
       "responsavel": "Vinicius Kato",
       "usoDeIA": "auditoria_bibliografica_com_leitura_de_texto_integral_e_revisao_de_item",
       "questaoId": "endoscopia-19"
+    },
+    {
+      "data": "2026-09-04",
+      "tipo": "melhoria_item",
+      "camposAlterados": [
+        "explicacaoPorAlternativa"
+      ],
+      "motivo": "Piloto de explicação por alternativa (Radiografia de Tórax Básica, 18 questões): adicionado comentário individual para cada alternativa, justificando por que está certa ou errada, com base na explicacao geral e nas referencias já existentes na questao. Nenhum fato clinico novo foi introduzido alem do ja respaldado pela questao. estadoEditorial mantido em em_revisao (ja estava nesse estado antes desta edicao, nao em aprovada) para rastrear que o conteudo novo ainda aguarda revisao humana.",
+      "questaoId": "rxtorax-01",
+      "usoDeIA": "geracao_de_conteudo_editorial_pendente_validacao_humana",
+      "responsavel": "Vinicius Kato"
+    },
+    {
+      "data": "2026-09-04",
+      "tipo": "melhoria_item",
+      "camposAlterados": [
+        "explicacaoPorAlternativa"
+      ],
+      "motivo": "Piloto de explicação por alternativa (Radiografia de Tórax Básica, 18 questões): adicionado comentário individual para cada alternativa, justificando por que está certa ou errada, com base na explicacao geral e nas referencias já existentes na questao. Nenhum fato clinico novo foi introduzido alem do ja respaldado pela questao. estadoEditorial mantido em em_revisao (ja estava nesse estado antes desta edicao, nao em aprovada) para rastrear que o conteudo novo ainda aguarda revisao humana.",
+      "questaoId": "rxtorax-02",
+      "usoDeIA": "geracao_de_conteudo_editorial_pendente_validacao_humana",
+      "responsavel": "Vinicius Kato"
+    },
+    {
+      "data": "2026-09-04",
+      "tipo": "melhoria_item",
+      "camposAlterados": [
+        "explicacaoPorAlternativa"
+      ],
+      "motivo": "Piloto de explicação por alternativa (Radiografia de Tórax Básica, 18 questões): adicionado comentário individual para cada alternativa, justificando por que está certa ou errada, com base na explicacao geral e nas referencias já existentes na questao. Nenhum fato clinico novo foi introduzido alem do ja respaldado pela questao. estadoEditorial mantido em em_revisao (ja estava nesse estado antes desta edicao, nao em aprovada) para rastrear que o conteudo novo ainda aguarda revisao humana.",
+      "questaoId": "rxtorax-03",
+      "usoDeIA": "geracao_de_conteudo_editorial_pendente_validacao_humana",
+      "responsavel": "Vinicius Kato"
+    },
+    {
+      "data": "2026-09-04",
+      "tipo": "melhoria_item",
+      "camposAlterados": [
+        "explicacaoPorAlternativa"
+      ],
+      "motivo": "Piloto de explicação por alternativa (Radiografia de Tórax Básica, 18 questões): adicionado comentário individual para cada alternativa, justificando por que está certa ou errada, com base na explicacao geral e nas referencias já existentes na questao. Nenhum fato clinico novo foi introduzido alem do ja respaldado pela questao. estadoEditorial mantido em em_revisao (ja estava nesse estado antes desta edicao, nao em aprovada) para rastrear que o conteudo novo ainda aguarda revisao humana.",
+      "questaoId": "rxtorax-04",
+      "usoDeIA": "geracao_de_conteudo_editorial_pendente_validacao_humana",
+      "responsavel": "Vinicius Kato"
+    },
+    {
+      "data": "2026-09-04",
+      "tipo": "melhoria_item",
+      "camposAlterados": [
+        "explicacaoPorAlternativa"
+      ],
+      "motivo": "Piloto de explicação por alternativa (Radiografia de Tórax Básica, 18 questões): adicionado comentário individual para cada alternativa, justificando por que está certa ou errada, com base na explicacao geral e nas referencias já existentes na questao. Nenhum fato clinico novo foi introduzido alem do ja respaldado pela questao. estadoEditorial mantido em em_revisao (ja estava nesse estado antes desta edicao, nao em aprovada) para rastrear que o conteudo novo ainda aguarda revisao humana.",
+      "questaoId": "rxtorax-05",
+      "usoDeIA": "geracao_de_conteudo_editorial_pendente_validacao_humana",
+      "responsavel": "Vinicius Kato"
+    },
+    {
+      "data": "2026-09-04",
+      "tipo": "melhoria_item",
+      "camposAlterados": [
+        "explicacaoPorAlternativa"
+      ],
+      "motivo": "Piloto de explicação por alternativa (Radiografia de Tórax Básica, 18 questões): adicionado comentário individual para cada alternativa, justificando por que está certa ou errada, com base na explicacao geral e nas referencias já existentes na questao. Nenhum fato clinico novo foi introduzido alem do ja respaldado pela questao. estadoEditorial mantido em em_revisao (ja estava nesse estado antes desta edicao, nao em aprovada) para rastrear que o conteudo novo ainda aguarda revisao humana.",
+      "questaoId": "rxtorax-06",
+      "usoDeIA": "geracao_de_conteudo_editorial_pendente_validacao_humana",
+      "responsavel": "Vinicius Kato"
+    },
+    {
+      "data": "2026-09-04",
+      "tipo": "melhoria_item",
+      "camposAlterados": [
+        "explicacaoPorAlternativa"
+      ],
+      "motivo": "Piloto de explicação por alternativa (Radiografia de Tórax Básica, 18 questões): adicionado comentário individual para cada alternativa, justificando por que está certa ou errada, com base na explicacao geral e nas referencias já existentes na questao. Nenhum fato clinico novo foi introduzido alem do ja respaldado pela questao. estadoEditorial mantido em em_revisao (ja estava nesse estado antes desta edicao, nao em aprovada) para rastrear que o conteudo novo ainda aguarda revisao humana.",
+      "questaoId": "rxtorax-07",
+      "usoDeIA": "geracao_de_conteudo_editorial_pendente_validacao_humana",
+      "responsavel": "Vinicius Kato"
+    },
+    {
+      "data": "2026-09-04",
+      "tipo": "melhoria_item",
+      "camposAlterados": [
+        "explicacaoPorAlternativa"
+      ],
+      "motivo": "Piloto de explicação por alternativa (Radiografia de Tórax Básica, 18 questões): adicionado comentário individual para cada alternativa, justificando por que está certa ou errada, com base na explicacao geral e nas referencias já existentes na questao. Nenhum fato clinico novo foi introduzido alem do ja respaldado pela questao. estadoEditorial mantido em em_revisao (ja estava nesse estado antes desta edicao, nao em aprovada) para rastrear que o conteudo novo ainda aguarda revisao humana.",
+      "questaoId": "rxtorax-08",
+      "usoDeIA": "geracao_de_conteudo_editorial_pendente_validacao_humana",
+      "responsavel": "Vinicius Kato"
+    },
+    {
+      "data": "2026-09-04",
+      "tipo": "melhoria_item",
+      "camposAlterados": [
+        "explicacaoPorAlternativa"
+      ],
+      "motivo": "Piloto de explicação por alternativa (Radiografia de Tórax Básica, 18 questões): adicionado comentário individual para cada alternativa, justificando por que está certa ou errada, com base na explicacao geral e nas referencias já existentes na questao. Nenhum fato clinico novo foi introduzido alem do ja respaldado pela questao. estadoEditorial mantido em em_revisao (ja estava nesse estado antes desta edicao, nao em aprovada) para rastrear que o conteudo novo ainda aguarda revisao humana.",
+      "questaoId": "rxtorax-09",
+      "usoDeIA": "geracao_de_conteudo_editorial_pendente_validacao_humana",
+      "responsavel": "Vinicius Kato"
+    },
+    {
+      "data": "2026-09-04",
+      "tipo": "melhoria_item",
+      "camposAlterados": [
+        "explicacaoPorAlternativa"
+      ],
+      "motivo": "Piloto de explicação por alternativa (Radiografia de Tórax Básica, 18 questões): adicionado comentário individual para cada alternativa, justificando por que está certa ou errada, com base na explicacao geral e nas referencias já existentes na questao. Nenhum fato clinico novo foi introduzido alem do ja respaldado pela questao. estadoEditorial mantido em em_revisao (ja estava nesse estado antes desta edicao, nao em aprovada) para rastrear que o conteudo novo ainda aguarda revisao humana.",
+      "questaoId": "rxtorax-10",
+      "usoDeIA": "geracao_de_conteudo_editorial_pendente_validacao_humana",
+      "responsavel": "Vinicius Kato"
+    },
+    {
+      "data": "2026-09-04",
+      "tipo": "melhoria_item",
+      "camposAlterados": [
+        "explicacaoPorAlternativa"
+      ],
+      "motivo": "Piloto de explicação por alternativa (Radiografia de Tórax Básica, 18 questões): adicionado comentário individual para cada alternativa, justificando por que está certa ou errada, com base na explicacao geral e nas referencias já existentes na questao. Nenhum fato clinico novo foi introduzido alem do ja respaldado pela questao. estadoEditorial mantido em em_revisao (ja estava nesse estado antes desta edicao, nao em aprovada) para rastrear que o conteudo novo ainda aguarda revisao humana.",
+      "questaoId": "rxtorax-11",
+      "usoDeIA": "geracao_de_conteudo_editorial_pendente_validacao_humana",
+      "responsavel": "Vinicius Kato"
+    },
+    {
+      "data": "2026-09-04",
+      "tipo": "melhoria_item",
+      "camposAlterados": [
+        "explicacaoPorAlternativa"
+      ],
+      "motivo": "Piloto de explicação por alternativa (Radiografia de Tórax Básica, 18 questões): adicionado comentário individual para cada alternativa, justificando por que está certa ou errada, com base na explicacao geral e nas referencias já existentes na questao. Nenhum fato clinico novo foi introduzido alem do ja respaldado pela questao. estadoEditorial mantido em em_revisao (ja estava nesse estado antes desta edicao, nao em aprovada) para rastrear que o conteudo novo ainda aguarda revisao humana.",
+      "questaoId": "rxtorax-12",
+      "usoDeIA": "geracao_de_conteudo_editorial_pendente_validacao_humana",
+      "responsavel": "Vinicius Kato"
+    },
+    {
+      "data": "2026-09-04",
+      "tipo": "melhoria_item",
+      "camposAlterados": [
+        "explicacaoPorAlternativa"
+      ],
+      "motivo": "Piloto de explicação por alternativa (Radiografia de Tórax Básica, 18 questões): adicionado comentário individual para cada alternativa, justificando por que está certa ou errada, com base na explicacao geral e nas referencias já existentes na questao. Nenhum fato clinico novo foi introduzido alem do ja respaldado pela questao. estadoEditorial mantido em em_revisao (ja estava nesse estado antes desta edicao, nao em aprovada) para rastrear que o conteudo novo ainda aguarda revisao humana.",
+      "questaoId": "rxtorax-13",
+      "usoDeIA": "geracao_de_conteudo_editorial_pendente_validacao_humana",
+      "responsavel": "Vinicius Kato"
+    },
+    {
+      "data": "2026-09-04",
+      "tipo": "melhoria_item",
+      "camposAlterados": [
+        "explicacaoPorAlternativa"
+      ],
+      "motivo": "Piloto de explicação por alternativa (Radiografia de Tórax Básica, 18 questões): adicionado comentário individual para cada alternativa, justificando por que está certa ou errada, com base na explicacao geral e nas referencias já existentes na questao. Nenhum fato clinico novo foi introduzido alem do ja respaldado pela questao. estadoEditorial mantido em em_revisao (ja estava nesse estado antes desta edicao, nao em aprovada) para rastrear que o conteudo novo ainda aguarda revisao humana.",
+      "questaoId": "rxtorax-14",
+      "usoDeIA": "geracao_de_conteudo_editorial_pendente_validacao_humana",
+      "responsavel": "Vinicius Kato"
+    },
+    {
+      "data": "2026-09-04",
+      "tipo": "melhoria_item",
+      "camposAlterados": [
+        "explicacaoPorAlternativa"
+      ],
+      "motivo": "Piloto de explicação por alternativa (Radiografia de Tórax Básica, 18 questões): adicionado comentário individual para cada alternativa, justificando por que está certa ou errada, com base na explicacao geral e nas referencias já existentes na questao. Nenhum fato clinico novo foi introduzido alem do ja respaldado pela questao. estadoEditorial mantido em em_revisao (ja estava nesse estado antes desta edicao, nao em aprovada) para rastrear que o conteudo novo ainda aguarda revisao humana.",
+      "questaoId": "rxtorax-15",
+      "usoDeIA": "geracao_de_conteudo_editorial_pendente_validacao_humana",
+      "responsavel": "Vinicius Kato"
+    },
+    {
+      "data": "2026-09-04",
+      "tipo": "melhoria_item",
+      "camposAlterados": [
+        "explicacaoPorAlternativa"
+      ],
+      "motivo": "Piloto de explicação por alternativa (Radiografia de Tórax Básica, 18 questões): adicionado comentário individual para cada alternativa, justificando por que está certa ou errada, com base na explicacao geral e nas referencias já existentes na questao. Nenhum fato clinico novo foi introduzido alem do ja respaldado pela questao. estadoEditorial mantido em em_revisao (ja estava nesse estado antes desta edicao, nao em aprovada) para rastrear que o conteudo novo ainda aguarda revisao humana.",
+      "questaoId": "rxtorax-16",
+      "usoDeIA": "geracao_de_conteudo_editorial_pendente_validacao_humana",
+      "responsavel": "Vinicius Kato"
+    },
+    {
+      "data": "2026-09-04",
+      "tipo": "melhoria_item",
+      "camposAlterados": [
+        "explicacaoPorAlternativa"
+      ],
+      "motivo": "Piloto de explicação por alternativa (Radiografia de Tórax Básica, 18 questões): adicionado comentário individual para cada alternativa, justificando por que está certa ou errada, com base na explicacao geral e nas referencias já existentes na questao. Nenhum fato clinico novo foi introduzido alem do ja respaldado pela questao. estadoEditorial mantido em em_revisao (ja estava nesse estado antes desta edicao, nao em aprovada) para rastrear que o conteudo novo ainda aguarda revisao humana.",
+      "questaoId": "rxtorax-17",
+      "usoDeIA": "geracao_de_conteudo_editorial_pendente_validacao_humana",
+      "responsavel": "Vinicius Kato"
+    },
+    {
+      "data": "2026-09-04",
+      "tipo": "melhoria_item",
+      "camposAlterados": [
+        "explicacaoPorAlternativa"
+      ],
+      "motivo": "Piloto de explicação por alternativa (Radiografia de Tórax Básica, 18 questões): adicionado comentário individual para cada alternativa, justificando por que está certa ou errada, com base na explicacao geral e nas referencias já existentes na questao. Nenhum fato clinico novo foi introduzido alem do ja respaldado pela questao. estadoEditorial mantido em em_revisao (ja estava nesse estado antes desta edicao, nao em aprovada) para rastrear que o conteudo novo ainda aguarda revisao humana.",
+      "questaoId": "rxtorax-18",
+      "usoDeIA": "geracao_de_conteudo_editorial_pendente_validacao_humana",
+      "responsavel": "Vinicius Kato"
+    },
+    {
+      "data": "2026-09-04",
+      "tipo": "melhoria_item",
+      "camposAlterados": [
+        "explicacaoPorAlternativa"
+      ],
+      "motivo": "Lote de explicação por alternativa (Distúrbios de Sódio e Água, 24 questões): adicionado comentário individual para cada alternativa, justificando por que está certa ou errada, com base na explicacao geral e nas referencias já existentes na questao. Nenhum fato clinico novo foi introduzido alem do ja respaldado pela questao. Checagem de proporcao de tamanho (correta <= 1,25x a maior errada) e de ausencia de referencia posicional feitas antes da aplicacao. estadoEditorial mantido em \"aprovada\" (ja estava nesse estado antes desta edicao, nao alterado por ela).",
+      "questaoId": "sodio-agua-01",
+      "usoDeIA": "geracao_de_conteudo_editorial_pendente_validacao_humana",
+      "responsavel": "Vinicius Kato"
+    },
+    {
+      "data": "2026-09-04",
+      "tipo": "melhoria_item",
+      "camposAlterados": [
+        "explicacaoPorAlternativa"
+      ],
+      "motivo": "Lote de explicação por alternativa (Distúrbios de Sódio e Água, 24 questões): adicionado comentário individual para cada alternativa, justificando por que está certa ou errada, com base na explicacao geral e nas referencias já existentes na questao. Nenhum fato clinico novo foi introduzido alem do ja respaldado pela questao. Checagem de proporcao de tamanho (correta <= 1,25x a maior errada) e de ausencia de referencia posicional feitas antes da aplicacao. estadoEditorial mantido em \"aprovada\" (ja estava nesse estado antes desta edicao, nao alterado por ela).",
+      "questaoId": "sodio-agua-02",
+      "usoDeIA": "geracao_de_conteudo_editorial_pendente_validacao_humana",
+      "responsavel": "Vinicius Kato"
+    },
+    {
+      "data": "2026-09-04",
+      "tipo": "melhoria_item",
+      "camposAlterados": [
+        "explicacaoPorAlternativa"
+      ],
+      "motivo": "Lote de explicação por alternativa (Distúrbios de Sódio e Água, 24 questões): adicionado comentário individual para cada alternativa, justificando por que está certa ou errada, com base na explicacao geral e nas referencias já existentes na questao. Nenhum fato clinico novo foi introduzido alem do ja respaldado pela questao. Checagem de proporcao de tamanho (correta <= 1,25x a maior errada) e de ausencia de referencia posicional feitas antes da aplicacao. estadoEditorial mantido em \"aprovada\" (ja estava nesse estado antes desta edicao, nao alterado por ela).",
+      "questaoId": "sodio-agua-03",
+      "usoDeIA": "geracao_de_conteudo_editorial_pendente_validacao_humana",
+      "responsavel": "Vinicius Kato"
+    },
+    {
+      "data": "2026-09-04",
+      "tipo": "melhoria_item",
+      "camposAlterados": [
+        "explicacaoPorAlternativa"
+      ],
+      "motivo": "Lote de explicação por alternativa (Distúrbios de Sódio e Água, 24 questões): adicionado comentário individual para cada alternativa, justificando por que está certa ou errada, com base na explicacao geral e nas referencias já existentes na questao. Nenhum fato clinico novo foi introduzido alem do ja respaldado pela questao. Checagem de proporcao de tamanho (correta <= 1,25x a maior errada) e de ausencia de referencia posicional feitas antes da aplicacao. estadoEditorial mantido em \"em_revisao\" (ja estava nesse estado antes desta edicao, nao alterado por ela).",
+      "questaoId": "sodio-agua-04",
+      "usoDeIA": "geracao_de_conteudo_editorial_pendente_validacao_humana",
+      "responsavel": "Vinicius Kato"
+    },
+    {
+      "data": "2026-09-04",
+      "tipo": "melhoria_item",
+      "camposAlterados": [
+        "explicacaoPorAlternativa"
+      ],
+      "motivo": "Lote de explicação por alternativa (Distúrbios de Sódio e Água, 24 questões): adicionado comentário individual para cada alternativa, justificando por que está certa ou errada, com base na explicacao geral e nas referencias já existentes na questao. Nenhum fato clinico novo foi introduzido alem do ja respaldado pela questao. Checagem de proporcao de tamanho (correta <= 1,25x a maior errada) e de ausencia de referencia posicional feitas antes da aplicacao. estadoEditorial mantido em \"aprovada\" (ja estava nesse estado antes desta edicao, nao alterado por ela).",
+      "questaoId": "sodio-agua-05",
+      "usoDeIA": "geracao_de_conteudo_editorial_pendente_validacao_humana",
+      "responsavel": "Vinicius Kato"
+    },
+    {
+      "data": "2026-09-04",
+      "tipo": "melhoria_item",
+      "camposAlterados": [
+        "explicacaoPorAlternativa"
+      ],
+      "motivo": "Lote de explicação por alternativa (Distúrbios de Sódio e Água, 24 questões): adicionado comentário individual para cada alternativa, justificando por que está certa ou errada, com base na explicacao geral e nas referencias já existentes na questao. Nenhum fato clinico novo foi introduzido alem do ja respaldado pela questao. Checagem de proporcao de tamanho (correta <= 1,25x a maior errada) e de ausencia de referencia posicional feitas antes da aplicacao. estadoEditorial mantido em \"aprovada\" (ja estava nesse estado antes desta edicao, nao alterado por ela).",
+      "questaoId": "sodio-agua-06",
+      "usoDeIA": "geracao_de_conteudo_editorial_pendente_validacao_humana",
+      "responsavel": "Vinicius Kato"
+    },
+    {
+      "data": "2026-09-04",
+      "tipo": "melhoria_item",
+      "camposAlterados": [
+        "explicacaoPorAlternativa"
+      ],
+      "motivo": "Lote de explicação por alternativa (Distúrbios de Sódio e Água, 24 questões): adicionado comentário individual para cada alternativa, justificando por que está certa ou errada, com base na explicacao geral e nas referencias já existentes na questao. Nenhum fato clinico novo foi introduzido alem do ja respaldado pela questao. Checagem de proporcao de tamanho (correta <= 1,25x a maior errada) e de ausencia de referencia posicional feitas antes da aplicacao. estadoEditorial mantido em \"aprovada\" (ja estava nesse estado antes desta edicao, nao alterado por ela).",
+      "questaoId": "sodio-agua-07",
+      "usoDeIA": "geracao_de_conteudo_editorial_pendente_validacao_humana",
+      "responsavel": "Vinicius Kato"
+    },
+    {
+      "data": "2026-09-04",
+      "tipo": "melhoria_item",
+      "camposAlterados": [
+        "explicacaoPorAlternativa"
+      ],
+      "motivo": "Lote de explicação por alternativa (Distúrbios de Sódio e Água, 24 questões): adicionado comentário individual para cada alternativa, justificando por que está certa ou errada, com base na explicacao geral e nas referencias já existentes na questao. Nenhum fato clinico novo foi introduzido alem do ja respaldado pela questao. Checagem de proporcao de tamanho (correta <= 1,25x a maior errada) e de ausencia de referencia posicional feitas antes da aplicacao. estadoEditorial mantido em \"requer_atualizacao\" (ja estava nesse estado antes desta edicao, nao alterado por ela).",
+      "questaoId": "sodio-agua-08",
+      "usoDeIA": "geracao_de_conteudo_editorial_pendente_validacao_humana",
+      "responsavel": "Vinicius Kato"
+    },
+    {
+      "data": "2026-09-04",
+      "tipo": "melhoria_item",
+      "camposAlterados": [
+        "explicacaoPorAlternativa"
+      ],
+      "motivo": "Lote de explicação por alternativa (Distúrbios de Sódio e Água, 24 questões): adicionado comentário individual para cada alternativa, justificando por que está certa ou errada, com base na explicacao geral e nas referencias já existentes na questao. Nenhum fato clinico novo foi introduzido alem do ja respaldado pela questao. Checagem de proporcao de tamanho (correta <= 1,25x a maior errada) e de ausencia de referencia posicional feitas antes da aplicacao. estadoEditorial mantido em \"aprovada\" (ja estava nesse estado antes desta edicao, nao alterado por ela).",
+      "questaoId": "sodio-agua-09",
+      "usoDeIA": "geracao_de_conteudo_editorial_pendente_validacao_humana",
+      "responsavel": "Vinicius Kato"
+    },
+    {
+      "data": "2026-09-04",
+      "tipo": "melhoria_item",
+      "camposAlterados": [
+        "explicacaoPorAlternativa"
+      ],
+      "motivo": "Lote de explicação por alternativa (Distúrbios de Sódio e Água, 24 questões): adicionado comentário individual para cada alternativa, justificando por que está certa ou errada, com base na explicacao geral e nas referencias já existentes na questao. Nenhum fato clinico novo foi introduzido alem do ja respaldado pela questao. Checagem de proporcao de tamanho (correta <= 1,25x a maior errada) e de ausencia de referencia posicional feitas antes da aplicacao. estadoEditorial mantido em \"aprovada\" (ja estava nesse estado antes desta edicao, nao alterado por ela).",
+      "questaoId": "sodio-agua-10",
+      "usoDeIA": "geracao_de_conteudo_editorial_pendente_validacao_humana",
+      "responsavel": "Vinicius Kato"
+    },
+    {
+      "data": "2026-09-04",
+      "tipo": "melhoria_item",
+      "camposAlterados": [
+        "explicacaoPorAlternativa"
+      ],
+      "motivo": "Lote de explicação por alternativa (Distúrbios de Sódio e Água, 24 questões): adicionado comentário individual para cada alternativa, justificando por que está certa ou errada, com base na explicacao geral e nas referencias já existentes na questao. Nenhum fato clinico novo foi introduzido alem do ja respaldado pela questao. Checagem de proporcao de tamanho (correta <= 1,25x a maior errada) e de ausencia de referencia posicional feitas antes da aplicacao. estadoEditorial mantido em \"aprovada\" (ja estava nesse estado antes desta edicao, nao alterado por ela).",
+      "questaoId": "sodio-agua-11",
+      "usoDeIA": "geracao_de_conteudo_editorial_pendente_validacao_humana",
+      "responsavel": "Vinicius Kato"
+    },
+    {
+      "data": "2026-09-04",
+      "tipo": "melhoria_item",
+      "camposAlterados": [
+        "explicacaoPorAlternativa"
+      ],
+      "motivo": "Lote de explicação por alternativa (Distúrbios de Sódio e Água, 24 questões): adicionado comentário individual para cada alternativa, justificando por que está certa ou errada, com base na explicacao geral e nas referencias já existentes na questao. Nenhum fato clinico novo foi introduzido alem do ja respaldado pela questao. Checagem de proporcao de tamanho (correta <= 1,25x a maior errada) e de ausencia de referencia posicional feitas antes da aplicacao. estadoEditorial mantido em \"aprovada\" (ja estava nesse estado antes desta edicao, nao alterado por ela).",
+      "questaoId": "sodio-agua-12",
+      "usoDeIA": "geracao_de_conteudo_editorial_pendente_validacao_humana",
+      "responsavel": "Vinicius Kato"
+    },
+    {
+      "data": "2026-09-04",
+      "tipo": "melhoria_item",
+      "camposAlterados": [
+        "explicacaoPorAlternativa"
+      ],
+      "motivo": "Lote de explicação por alternativa (Distúrbios de Sódio e Água, 24 questões): adicionado comentário individual para cada alternativa, justificando por que está certa ou errada, com base na explicacao geral e nas referencias já existentes na questao. Nenhum fato clinico novo foi introduzido alem do ja respaldado pela questao. Checagem de proporcao de tamanho (correta <= 1,25x a maior errada) e de ausencia de referencia posicional feitas antes da aplicacao. estadoEditorial mantido em \"aprovada\" (ja estava nesse estado antes desta edicao, nao alterado por ela).",
+      "questaoId": "sodio-agua-13",
+      "usoDeIA": "geracao_de_conteudo_editorial_pendente_validacao_humana",
+      "responsavel": "Vinicius Kato"
+    },
+    {
+      "data": "2026-09-04",
+      "tipo": "melhoria_item",
+      "camposAlterados": [
+        "explicacaoPorAlternativa"
+      ],
+      "motivo": "Lote de explicação por alternativa (Distúrbios de Sódio e Água, 24 questões): adicionado comentário individual para cada alternativa, justificando por que está certa ou errada, com base na explicacao geral e nas referencias já existentes na questao. Nenhum fato clinico novo foi introduzido alem do ja respaldado pela questao. Checagem de proporcao de tamanho (correta <= 1,25x a maior errada) e de ausencia de referencia posicional feitas antes da aplicacao. estadoEditorial mantido em \"aprovada\" (ja estava nesse estado antes desta edicao, nao alterado por ela).",
+      "questaoId": "sodio-agua-14",
+      "usoDeIA": "geracao_de_conteudo_editorial_pendente_validacao_humana",
+      "responsavel": "Vinicius Kato"
+    },
+    {
+      "data": "2026-09-04",
+      "tipo": "melhoria_item",
+      "camposAlterados": [
+        "explicacaoPorAlternativa"
+      ],
+      "motivo": "Lote de explicação por alternativa (Distúrbios de Sódio e Água, 24 questões): adicionado comentário individual para cada alternativa, justificando por que está certa ou errada, com base na explicacao geral e nas referencias já existentes na questao. Nenhum fato clinico novo foi introduzido alem do ja respaldado pela questao. Checagem de proporcao de tamanho (correta <= 1,25x a maior errada) e de ausencia de referencia posicional feitas antes da aplicacao. estadoEditorial mantido em \"aprovada\" (ja estava nesse estado antes desta edicao, nao alterado por ela).",
+      "questaoId": "sodio-agua-15",
+      "usoDeIA": "geracao_de_conteudo_editorial_pendente_validacao_humana",
+      "responsavel": "Vinicius Kato"
+    },
+    {
+      "data": "2026-09-04",
+      "tipo": "melhoria_item",
+      "camposAlterados": [
+        "explicacaoPorAlternativa"
+      ],
+      "motivo": "Lote de explicação por alternativa (Distúrbios de Sódio e Água, 24 questões): adicionado comentário individual para cada alternativa, justificando por que está certa ou errada, com base na explicacao geral e nas referencias já existentes na questao. Nenhum fato clinico novo foi introduzido alem do ja respaldado pela questao. Checagem de proporcao de tamanho (correta <= 1,25x a maior errada) e de ausencia de referencia posicional feitas antes da aplicacao. estadoEditorial mantido em \"aprovada\" (ja estava nesse estado antes desta edicao, nao alterado por ela).",
+      "questaoId": "sodio-agua-16",
+      "usoDeIA": "geracao_de_conteudo_editorial_pendente_validacao_humana",
+      "responsavel": "Vinicius Kato"
+    },
+    {
+      "data": "2026-09-04",
+      "tipo": "melhoria_item",
+      "camposAlterados": [
+        "explicacaoPorAlternativa"
+      ],
+      "motivo": "Lote de explicação por alternativa (Distúrbios de Sódio e Água, 24 questões): adicionado comentário individual para cada alternativa, justificando por que está certa ou errada, com base na explicacao geral e nas referencias já existentes na questao. Nenhum fato clinico novo foi introduzido alem do ja respaldado pela questao. Checagem de proporcao de tamanho (correta <= 1,25x a maior errada) e de ausencia de referencia posicional feitas antes da aplicacao. estadoEditorial mantido em \"aprovada\" (ja estava nesse estado antes desta edicao, nao alterado por ela).",
+      "questaoId": "sodio-agua-17",
+      "usoDeIA": "geracao_de_conteudo_editorial_pendente_validacao_humana",
+      "responsavel": "Vinicius Kato"
+    },
+    {
+      "data": "2026-09-04",
+      "tipo": "melhoria_item",
+      "camposAlterados": [
+        "explicacaoPorAlternativa"
+      ],
+      "motivo": "Lote de explicação por alternativa (Distúrbios de Sódio e Água, 24 questões): adicionado comentário individual para cada alternativa, justificando por que está certa ou errada, com base na explicacao geral e nas referencias já existentes na questao. Nenhum fato clinico novo foi introduzido alem do ja respaldado pela questao. Checagem de proporcao de tamanho (correta <= 1,25x a maior errada) e de ausencia de referencia posicional feitas antes da aplicacao. estadoEditorial mantido em \"aprovada\" (ja estava nesse estado antes desta edicao, nao alterado por ela).",
+      "questaoId": "sodio-agua-18",
+      "usoDeIA": "geracao_de_conteudo_editorial_pendente_validacao_humana",
+      "responsavel": "Vinicius Kato"
+    },
+    {
+      "data": "2026-09-04",
+      "tipo": "melhoria_item",
+      "camposAlterados": [
+        "explicacaoPorAlternativa"
+      ],
+      "motivo": "Lote de explicação por alternativa (Distúrbios de Sódio e Água, 24 questões): adicionado comentário individual para cada alternativa, justificando por que está certa ou errada, com base na explicacao geral e nas referencias já existentes na questao. Nenhum fato clinico novo foi introduzido alem do ja respaldado pela questao. Checagem de proporcao de tamanho (correta <= 1,25x a maior errada) e de ausencia de referencia posicional feitas antes da aplicacao. estadoEditorial mantido em \"aprovada\" (ja estava nesse estado antes desta edicao, nao alterado por ela).",
+      "questaoId": "sodio-agua-19",
+      "usoDeIA": "geracao_de_conteudo_editorial_pendente_validacao_humana",
+      "responsavel": "Vinicius Kato"
+    },
+    {
+      "data": "2026-09-04",
+      "tipo": "melhoria_item",
+      "camposAlterados": [
+        "explicacaoPorAlternativa"
+      ],
+      "motivo": "Lote de explicação por alternativa (Distúrbios de Sódio e Água, 24 questões): adicionado comentário individual para cada alternativa, justificando por que está certa ou errada, com base na explicacao geral e nas referencias já existentes na questao. Nenhum fato clinico novo foi introduzido alem do ja respaldado pela questao. Checagem de proporcao de tamanho (correta <= 1,25x a maior errada) e de ausencia de referencia posicional feitas antes da aplicacao. estadoEditorial mantido em \"aprovada\" (ja estava nesse estado antes desta edicao, nao alterado por ela).",
+      "questaoId": "sodio-agua-20",
+      "usoDeIA": "geracao_de_conteudo_editorial_pendente_validacao_humana",
+      "responsavel": "Vinicius Kato"
+    },
+    {
+      "data": "2026-09-04",
+      "tipo": "melhoria_item",
+      "camposAlterados": [
+        "explicacaoPorAlternativa"
+      ],
+      "motivo": "Lote de explicação por alternativa (Distúrbios de Sódio e Água, 24 questões): adicionado comentário individual para cada alternativa, justificando por que está certa ou errada, com base na explicacao geral e nas referencias já existentes na questao. Nenhum fato clinico novo foi introduzido alem do ja respaldado pela questao. Checagem de proporcao de tamanho (correta <= 1,25x a maior errada) e de ausencia de referencia posicional feitas antes da aplicacao. estadoEditorial mantido em \"aprovada\" (ja estava nesse estado antes desta edicao, nao alterado por ela).",
+      "questaoId": "sodio-agua-21",
+      "usoDeIA": "geracao_de_conteudo_editorial_pendente_validacao_humana",
+      "responsavel": "Vinicius Kato"
+    },
+    {
+      "data": "2026-09-04",
+      "tipo": "melhoria_item",
+      "camposAlterados": [
+        "explicacaoPorAlternativa"
+      ],
+      "motivo": "Lote de explicação por alternativa (Distúrbios de Sódio e Água, 24 questões): adicionado comentário individual para cada alternativa, justificando por que está certa ou errada, com base na explicacao geral e nas referencias já existentes na questao. Nenhum fato clinico novo foi introduzido alem do ja respaldado pela questao. Checagem de proporcao de tamanho (correta <= 1,25x a maior errada) e de ausencia de referencia posicional feitas antes da aplicacao. estadoEditorial mantido em \"aprovada\" (ja estava nesse estado antes desta edicao, nao alterado por ela).",
+      "questaoId": "sodio-agua-22",
+      "usoDeIA": "geracao_de_conteudo_editorial_pendente_validacao_humana",
+      "responsavel": "Vinicius Kato"
+    },
+    {
+      "data": "2026-09-04",
+      "tipo": "melhoria_item",
+      "camposAlterados": [
+        "explicacaoPorAlternativa"
+      ],
+      "motivo": "Lote de explicação por alternativa (Distúrbios de Sódio e Água, 24 questões): adicionado comentário individual para cada alternativa, justificando por que está certa ou errada, com base na explicacao geral e nas referencias já existentes na questao. Nenhum fato clinico novo foi introduzido alem do ja respaldado pela questao. Checagem de proporcao de tamanho (correta <= 1,25x a maior errada) e de ausencia de referencia posicional feitas antes da aplicacao. estadoEditorial mantido em \"aprovada\" (ja estava nesse estado antes desta edicao, nao alterado por ela).",
+      "questaoId": "sodio-agua-23",
+      "usoDeIA": "geracao_de_conteudo_editorial_pendente_validacao_humana",
+      "responsavel": "Vinicius Kato"
+    },
+    {
+      "data": "2026-09-04",
+      "tipo": "melhoria_item",
+      "camposAlterados": [
+        "explicacaoPorAlternativa"
+      ],
+      "motivo": "Lote de explicação por alternativa (Distúrbios de Sódio e Água, 24 questões): adicionado comentário individual para cada alternativa, justificando por que está certa ou errada, com base na explicacao geral e nas referencias já existentes na questao. Nenhum fato clinico novo foi introduzido alem do ja respaldado pela questao. Checagem de proporcao de tamanho (correta <= 1,25x a maior errada) e de ausencia de referencia posicional feitas antes da aplicacao. estadoEditorial mantido em \"aprovada\" (ja estava nesse estado antes desta edicao, nao alterado por ela).",
+      "questaoId": "sodio-agua-24",
+      "usoDeIA": "geracao_de_conteudo_editorial_pendente_validacao_humana",
+      "responsavel": "Vinicius Kato"
+    },
+    {
+      "data": "2026-09-04",
+      "tipo": "melhoria_item",
+      "camposAlterados": [
+        "explicacaoPorAlternativa"
+      ],
+      "motivo": "Lote de explicação por alternativa (Endoscopia Digestiva, 24 questões): adicionado comentário individual para cada alternativa, justificando por que está certa ou errada, com base na explicacao geral e nas referencias já existentes na questao. Nenhum fato clinico novo foi introduzido alem do ja respaldado pela questao. Checagem de proporcao de tamanho (correta <= 1,25x a maior errada) e de ausencia de referencia posicional feitas antes da aplicacao. estadoEditorial mantido em \"pendente_revisao_conteudo\" (ja estava nesse estado antes desta edicao, nao alterado por ela).",
+      "questaoId": "endoscopia-01",
+      "usoDeIA": "geracao_de_conteudo_editorial_pendente_validacao_humana",
+      "responsavel": "Vinicius Kato"
+    },
+    {
+      "data": "2026-09-04",
+      "tipo": "melhoria_item",
+      "camposAlterados": [
+        "explicacaoPorAlternativa"
+      ],
+      "motivo": "Lote de explicação por alternativa (Endoscopia Digestiva, 24 questões): adicionado comentário individual para cada alternativa, justificando por que está certa ou errada, com base na explicacao geral e nas referencias já existentes na questao. Nenhum fato clinico novo foi introduzido alem do ja respaldado pela questao. Checagem de proporcao de tamanho (correta <= 1,25x a maior errada) e de ausencia de referencia posicional feitas antes da aplicacao. estadoEditorial mantido em \"pendente_revisao_conteudo\" (ja estava nesse estado antes desta edicao, nao alterado por ela).",
+      "questaoId": "endoscopia-02",
+      "usoDeIA": "geracao_de_conteudo_editorial_pendente_validacao_humana",
+      "responsavel": "Vinicius Kato"
+    },
+    {
+      "data": "2026-09-04",
+      "tipo": "melhoria_item",
+      "camposAlterados": [
+        "explicacaoPorAlternativa"
+      ],
+      "motivo": "Lote de explicação por alternativa (Endoscopia Digestiva, 24 questões): adicionado comentário individual para cada alternativa, justificando por que está certa ou errada, com base na explicacao geral e nas referencias já existentes na questao. Nenhum fato clinico novo foi introduzido alem do ja respaldado pela questao. Checagem de proporcao de tamanho (correta <= 1,25x a maior errada) e de ausencia de referencia posicional feitas antes da aplicacao. estadoEditorial mantido em \"pendente_revisao_conteudo\" (ja estava nesse estado antes desta edicao, nao alterado por ela).",
+      "questaoId": "endoscopia-03",
+      "usoDeIA": "geracao_de_conteudo_editorial_pendente_validacao_humana",
+      "responsavel": "Vinicius Kato"
+    },
+    {
+      "data": "2026-09-04",
+      "tipo": "melhoria_item",
+      "camposAlterados": [
+        "explicacaoPorAlternativa"
+      ],
+      "motivo": "Lote de explicação por alternativa (Endoscopia Digestiva, 24 questões): adicionado comentário individual para cada alternativa, justificando por que está certa ou errada, com base na explicacao geral e nas referencias já existentes na questao. Nenhum fato clinico novo foi introduzido alem do ja respaldado pela questao. Checagem de proporcao de tamanho (correta <= 1,25x a maior errada) e de ausencia de referencia posicional feitas antes da aplicacao. estadoEditorial mantido em \"pendente_revisao_conteudo\" (ja estava nesse estado antes desta edicao, nao alterado por ela).",
+      "questaoId": "endoscopia-04",
+      "usoDeIA": "geracao_de_conteudo_editorial_pendente_validacao_humana",
+      "responsavel": "Vinicius Kato"
+    },
+    {
+      "data": "2026-09-04",
+      "tipo": "melhoria_item",
+      "camposAlterados": [
+        "explicacaoPorAlternativa"
+      ],
+      "motivo": "Lote de explicação por alternativa (Endoscopia Digestiva, 24 questões): adicionado comentário individual para cada alternativa, justificando por que está certa ou errada, com base na explicacao geral e nas referencias já existentes na questao. Nenhum fato clinico novo foi introduzido alem do ja respaldado pela questao. Checagem de proporcao de tamanho (correta <= 1,25x a maior errada) e de ausencia de referencia posicional feitas antes da aplicacao. estadoEditorial mantido em \"pendente_revisao_conteudo\" (ja estava nesse estado antes desta edicao, nao alterado por ela).",
+      "questaoId": "endoscopia-05",
+      "usoDeIA": "geracao_de_conteudo_editorial_pendente_validacao_humana",
+      "responsavel": "Vinicius Kato"
+    },
+    {
+      "data": "2026-09-04",
+      "tipo": "melhoria_item",
+      "camposAlterados": [
+        "explicacaoPorAlternativa"
+      ],
+      "motivo": "Lote de explicação por alternativa (Endoscopia Digestiva, 24 questões): adicionado comentário individual para cada alternativa, justificando por que está certa ou errada, com base na explicacao geral e nas referencias já existentes na questao. Nenhum fato clinico novo foi introduzido alem do ja respaldado pela questao. Checagem de proporcao de tamanho (correta <= 1,25x a maior errada) e de ausencia de referencia posicional feitas antes da aplicacao. estadoEditorial mantido em \"pendente_revisao_conteudo\" (ja estava nesse estado antes desta edicao, nao alterado por ela).",
+      "questaoId": "endoscopia-06",
+      "usoDeIA": "geracao_de_conteudo_editorial_pendente_validacao_humana",
+      "responsavel": "Vinicius Kato"
+    },
+    {
+      "data": "2026-09-04",
+      "tipo": "melhoria_item",
+      "camposAlterados": [
+        "explicacaoPorAlternativa"
+      ],
+      "motivo": "Lote de explicação por alternativa (Endoscopia Digestiva, 24 questões): adicionado comentário individual para cada alternativa, justificando por que está certa ou errada, com base na explicacao geral e nas referencias já existentes na questao. Nenhum fato clinico novo foi introduzido alem do ja respaldado pela questao. Checagem de proporcao de tamanho (correta <= 1,25x a maior errada) e de ausencia de referencia posicional feitas antes da aplicacao. estadoEditorial mantido em \"pendente_revisao_conteudo\" (ja estava nesse estado antes desta edicao, nao alterado por ela).",
+      "questaoId": "endoscopia-07",
+      "usoDeIA": "geracao_de_conteudo_editorial_pendente_validacao_humana",
+      "responsavel": "Vinicius Kato"
+    },
+    {
+      "data": "2026-09-04",
+      "tipo": "melhoria_item",
+      "camposAlterados": [
+        "explicacaoPorAlternativa"
+      ],
+      "motivo": "Lote de explicação por alternativa (Endoscopia Digestiva, 24 questões): adicionado comentário individual para cada alternativa, justificando por que está certa ou errada, com base na explicacao geral e nas referencias já existentes na questao. Nenhum fato clinico novo foi introduzido alem do ja respaldado pela questao. Checagem de proporcao de tamanho (correta <= 1,25x a maior errada) e de ausencia de referencia posicional feitas antes da aplicacao. estadoEditorial mantido em \"pendente_revisao_conteudo\" (ja estava nesse estado antes desta edicao, nao alterado por ela).",
+      "questaoId": "endoscopia-08",
+      "usoDeIA": "geracao_de_conteudo_editorial_pendente_validacao_humana",
+      "responsavel": "Vinicius Kato"
+    },
+    {
+      "data": "2026-09-04",
+      "tipo": "melhoria_item",
+      "camposAlterados": [
+        "explicacaoPorAlternativa"
+      ],
+      "motivo": "Lote de explicação por alternativa (Endoscopia Digestiva, 24 questões): adicionado comentário individual para cada alternativa, justificando por que está certa ou errada, com base na explicacao geral e nas referencias já existentes na questao. Nenhum fato clinico novo foi introduzido alem do ja respaldado pela questao. Checagem de proporcao de tamanho (correta <= 1,25x a maior errada) e de ausencia de referencia posicional feitas antes da aplicacao. estadoEditorial mantido em \"pendente_revisao_conteudo\" (ja estava nesse estado antes desta edicao, nao alterado por ela).",
+      "questaoId": "endoscopia-09",
+      "usoDeIA": "geracao_de_conteudo_editorial_pendente_validacao_humana",
+      "responsavel": "Vinicius Kato"
+    },
+    {
+      "data": "2026-09-04",
+      "tipo": "melhoria_item",
+      "camposAlterados": [
+        "explicacaoPorAlternativa"
+      ],
+      "motivo": "Lote de explicação por alternativa (Endoscopia Digestiva, 24 questões): adicionado comentário individual para cada alternativa, justificando por que está certa ou errada, com base na explicacao geral e nas referencias já existentes na questao. Nenhum fato clinico novo foi introduzido alem do ja respaldado pela questao. Checagem de proporcao de tamanho (correta <= 1,25x a maior errada) e de ausencia de referencia posicional feitas antes da aplicacao. estadoEditorial mantido em \"pendente_revisao_conteudo\" (ja estava nesse estado antes desta edicao, nao alterado por ela).",
+      "questaoId": "endoscopia-10",
+      "usoDeIA": "geracao_de_conteudo_editorial_pendente_validacao_humana",
+      "responsavel": "Vinicius Kato"
+    },
+    {
+      "data": "2026-09-04",
+      "tipo": "melhoria_item",
+      "camposAlterados": [
+        "explicacaoPorAlternativa"
+      ],
+      "motivo": "Lote de explicação por alternativa (Endoscopia Digestiva, 24 questões): adicionado comentário individual para cada alternativa, justificando por que está certa ou errada, com base na explicacao geral e nas referencias já existentes na questao. Nenhum fato clinico novo foi introduzido alem do ja respaldado pela questao. Checagem de proporcao de tamanho (correta <= 1,25x a maior errada) e de ausencia de referencia posicional feitas antes da aplicacao. estadoEditorial mantido em \"pendente_revisao_conteudo\" (ja estava nesse estado antes desta edicao, nao alterado por ela).",
+      "questaoId": "endoscopia-11",
+      "usoDeIA": "geracao_de_conteudo_editorial_pendente_validacao_humana",
+      "responsavel": "Vinicius Kato"
+    },
+    {
+      "data": "2026-09-04",
+      "tipo": "melhoria_item",
+      "camposAlterados": [
+        "explicacaoPorAlternativa"
+      ],
+      "motivo": "Lote de explicação por alternativa (Endoscopia Digestiva, 24 questões): adicionado comentário individual para cada alternativa, justificando por que está certa ou errada, com base na explicacao geral e nas referencias já existentes na questao. Nenhum fato clinico novo foi introduzido alem do ja respaldado pela questao. Checagem de proporcao de tamanho (correta <= 1,25x a maior errada) e de ausencia de referencia posicional feitas antes da aplicacao. estadoEditorial mantido em \"pendente_revisao_conteudo\" (ja estava nesse estado antes desta edicao, nao alterado por ela).",
+      "questaoId": "endoscopia-12",
+      "usoDeIA": "geracao_de_conteudo_editorial_pendente_validacao_humana",
+      "responsavel": "Vinicius Kato"
+    },
+    {
+      "data": "2026-09-04",
+      "tipo": "melhoria_item",
+      "camposAlterados": [
+        "explicacaoPorAlternativa"
+      ],
+      "motivo": "Lote de explicação por alternativa (Endoscopia Digestiva, 24 questões): adicionado comentário individual para cada alternativa, justificando por que está certa ou errada, com base na explicacao geral e nas referencias já existentes na questao. Nenhum fato clinico novo foi introduzido alem do ja respaldado pela questao. Checagem de proporcao de tamanho (correta <= 1,25x a maior errada) e de ausencia de referencia posicional feitas antes da aplicacao. estadoEditorial mantido em \"pendente_revisao_conteudo\" (ja estava nesse estado antes desta edicao, nao alterado por ela).",
+      "questaoId": "endoscopia-13",
+      "usoDeIA": "geracao_de_conteudo_editorial_pendente_validacao_humana",
+      "responsavel": "Vinicius Kato"
+    },
+    {
+      "data": "2026-09-04",
+      "tipo": "melhoria_item",
+      "camposAlterados": [
+        "explicacaoPorAlternativa"
+      ],
+      "motivo": "Lote de explicação por alternativa (Endoscopia Digestiva, 24 questões): adicionado comentário individual para cada alternativa, justificando por que está certa ou errada, com base na explicacao geral e nas referencias já existentes na questao. Nenhum fato clinico novo foi introduzido alem do ja respaldado pela questao. Checagem de proporcao de tamanho (correta <= 1,25x a maior errada) e de ausencia de referencia posicional feitas antes da aplicacao. estadoEditorial mantido em \"pendente_revisao_conteudo\" (ja estava nesse estado antes desta edicao, nao alterado por ela).",
+      "questaoId": "endoscopia-14",
+      "usoDeIA": "geracao_de_conteudo_editorial_pendente_validacao_humana",
+      "responsavel": "Vinicius Kato"
+    },
+    {
+      "data": "2026-09-04",
+      "tipo": "melhoria_item",
+      "camposAlterados": [
+        "explicacaoPorAlternativa"
+      ],
+      "motivo": "Lote de explicação por alternativa (Endoscopia Digestiva, 24 questões): adicionado comentário individual para cada alternativa, justificando por que está certa ou errada, com base na explicacao geral e nas referencias já existentes na questao. Nenhum fato clinico novo foi introduzido alem do ja respaldado pela questao. Checagem de proporcao de tamanho (correta <= 1,25x a maior errada) e de ausencia de referencia posicional feitas antes da aplicacao. estadoEditorial mantido em \"pendente_revisao_conteudo\" (ja estava nesse estado antes desta edicao, nao alterado por ela).",
+      "questaoId": "endoscopia-15",
+      "usoDeIA": "geracao_de_conteudo_editorial_pendente_validacao_humana",
+      "responsavel": "Vinicius Kato"
+    },
+    {
+      "data": "2026-09-04",
+      "tipo": "melhoria_item",
+      "camposAlterados": [
+        "explicacaoPorAlternativa"
+      ],
+      "motivo": "Lote de explicação por alternativa (Endoscopia Digestiva, 24 questões): adicionado comentário individual para cada alternativa, justificando por que está certa ou errada, com base na explicacao geral e nas referencias já existentes na questao. Nenhum fato clinico novo foi introduzido alem do ja respaldado pela questao. Checagem de proporcao de tamanho (correta <= 1,25x a maior errada) e de ausencia de referencia posicional feitas antes da aplicacao. estadoEditorial mantido em \"pendente_revisao_conteudo\" (ja estava nesse estado antes desta edicao, nao alterado por ela).",
+      "questaoId": "endoscopia-16",
+      "usoDeIA": "geracao_de_conteudo_editorial_pendente_validacao_humana",
+      "responsavel": "Vinicius Kato"
+    },
+    {
+      "data": "2026-09-04",
+      "tipo": "melhoria_item",
+      "camposAlterados": [
+        "explicacaoPorAlternativa"
+      ],
+      "motivo": "Lote de explicação por alternativa (Endoscopia Digestiva, 24 questões): adicionado comentário individual para cada alternativa, justificando por que está certa ou errada, com base na explicacao geral e nas referencias já existentes na questao. Nenhum fato clinico novo foi introduzido alem do ja respaldado pela questao. Checagem de proporcao de tamanho (correta <= 1,25x a maior errada) e de ausencia de referencia posicional feitas antes da aplicacao. estadoEditorial mantido em \"pendente_revisao_conteudo\" (ja estava nesse estado antes desta edicao, nao alterado por ela).",
+      "questaoId": "endoscopia-17",
+      "usoDeIA": "geracao_de_conteudo_editorial_pendente_validacao_humana",
+      "responsavel": "Vinicius Kato"
+    },
+    {
+      "data": "2026-09-04",
+      "tipo": "melhoria_item",
+      "camposAlterados": [
+        "explicacaoPorAlternativa"
+      ],
+      "motivo": "Lote de explicação por alternativa (Endoscopia Digestiva, 24 questões): adicionado comentário individual para cada alternativa, justificando por que está certa ou errada, com base na explicacao geral e nas referencias já existentes na questao. Nenhum fato clinico novo foi introduzido alem do ja respaldado pela questao. Checagem de proporcao de tamanho (correta <= 1,25x a maior errada) e de ausencia de referencia posicional feitas antes da aplicacao. estadoEditorial mantido em \"pendente_revisao_conteudo\" (ja estava nesse estado antes desta edicao, nao alterado por ela).",
+      "questaoId": "endoscopia-18",
+      "usoDeIA": "geracao_de_conteudo_editorial_pendente_validacao_humana",
+      "responsavel": "Vinicius Kato"
+    },
+    {
+      "data": "2026-09-04",
+      "tipo": "melhoria_item",
+      "camposAlterados": [
+        "explicacaoPorAlternativa"
+      ],
+      "motivo": "Lote de explicação por alternativa (Endoscopia Digestiva, 24 questões): adicionado comentário individual para cada alternativa, justificando por que está certa ou errada, com base na explicacao geral e nas referencias já existentes na questao. Nenhum fato clinico novo foi introduzido alem do ja respaldado pela questao. Checagem de proporcao de tamanho (correta <= 1,25x a maior errada) e de ausencia de referencia posicional feitas antes da aplicacao. estadoEditorial mantido em \"pendente_revisao_conteudo\" (ja estava nesse estado antes desta edicao, nao alterado por ela).",
+      "questaoId": "endoscopia-19",
+      "usoDeIA": "geracao_de_conteudo_editorial_pendente_validacao_humana",
+      "responsavel": "Vinicius Kato"
+    },
+    {
+      "data": "2026-09-04",
+      "tipo": "melhoria_item",
+      "camposAlterados": [
+        "explicacaoPorAlternativa"
+      ],
+      "motivo": "Lote de explicação por alternativa (Endoscopia Digestiva, 24 questões): adicionado comentário individual para cada alternativa, justificando por que está certa ou errada, com base na explicacao geral e nas referencias já existentes na questao. Nenhum fato clinico novo foi introduzido alem do ja respaldado pela questao. Checagem de proporcao de tamanho (correta <= 1,25x a maior errada) e de ausencia de referencia posicional feitas antes da aplicacao. estadoEditorial mantido em \"pendente_revisao_conteudo\" (ja estava nesse estado antes desta edicao, nao alterado por ela).",
+      "questaoId": "endoscopia-20",
+      "usoDeIA": "geracao_de_conteudo_editorial_pendente_validacao_humana",
+      "responsavel": "Vinicius Kato"
+    },
+    {
+      "data": "2026-09-04",
+      "tipo": "melhoria_item",
+      "camposAlterados": [
+        "explicacaoPorAlternativa"
+      ],
+      "motivo": "Lote de explicação por alternativa (Endoscopia Digestiva, 24 questões): adicionado comentário individual para cada alternativa, justificando por que está certa ou errada, com base na explicacao geral e nas referencias já existentes na questao. Nenhum fato clinico novo foi introduzido alem do ja respaldado pela questao. Checagem de proporcao de tamanho (correta <= 1,25x a maior errada) e de ausencia de referencia posicional feitas antes da aplicacao. estadoEditorial mantido em \"pendente_revisao_conteudo\" (ja estava nesse estado antes desta edicao, nao alterado por ela).",
+      "questaoId": "endoscopia-21",
+      "usoDeIA": "geracao_de_conteudo_editorial_pendente_validacao_humana",
+      "responsavel": "Vinicius Kato"
+    },
+    {
+      "data": "2026-09-04",
+      "tipo": "melhoria_item",
+      "camposAlterados": [
+        "explicacaoPorAlternativa"
+      ],
+      "motivo": "Lote de explicação por alternativa (Endoscopia Digestiva, 24 questões): adicionado comentário individual para cada alternativa, justificando por que está certa ou errada, com base na explicacao geral e nas referencias já existentes na questao. Nenhum fato clinico novo foi introduzido alem do ja respaldado pela questao. Checagem de proporcao de tamanho (correta <= 1,25x a maior errada) e de ausencia de referencia posicional feitas antes da aplicacao. estadoEditorial mantido em \"pendente_revisao_conteudo\" (ja estava nesse estado antes desta edicao, nao alterado por ela).",
+      "questaoId": "endoscopia-22",
+      "usoDeIA": "geracao_de_conteudo_editorial_pendente_validacao_humana",
+      "responsavel": "Vinicius Kato"
+    },
+    {
+      "data": "2026-09-04",
+      "tipo": "melhoria_item",
+      "camposAlterados": [
+        "explicacaoPorAlternativa"
+      ],
+      "motivo": "Lote de explicação por alternativa (Endoscopia Digestiva, 24 questões): adicionado comentário individual para cada alternativa, justificando por que está certa ou errada, com base na explicacao geral e nas referencias já existentes na questao. Nenhum fato clinico novo foi introduzido alem do ja respaldado pela questao. Checagem de proporcao de tamanho (correta <= 1,25x a maior errada) e de ausencia de referencia posicional feitas antes da aplicacao. estadoEditorial mantido em \"pendente_revisao_conteudo\" (ja estava nesse estado antes desta edicao, nao alterado por ela).",
+      "questaoId": "endoscopia-23",
+      "usoDeIA": "geracao_de_conteudo_editorial_pendente_validacao_humana",
+      "responsavel": "Vinicius Kato"
+    },
+    {
+      "data": "2026-09-04",
+      "tipo": "melhoria_item",
+      "camposAlterados": [
+        "explicacaoPorAlternativa"
+      ],
+      "motivo": "Lote de explicação por alternativa (Endoscopia Digestiva, 24 questões): adicionado comentário individual para cada alternativa, justificando por que está certa ou errada, com base na explicacao geral e nas referencias já existentes na questao. Nenhum fato clinico novo foi introduzido alem do ja respaldado pela questao. Checagem de proporcao de tamanho (correta <= 1,25x a maior errada) e de ausencia de referencia posicional feitas antes da aplicacao. estadoEditorial mantido em \"pendente_revisao_conteudo\" (ja estava nesse estado antes desta edicao, nao alterado por ela).",
+      "questaoId": "endoscopia-24",
+      "usoDeIA": "geracao_de_conteudo_editorial_pendente_validacao_humana",
+      "responsavel": "Vinicius Kato"
+    },
+    {
+      "data": "2026-09-04",
+      "tipo": "melhoria_item",
+      "camposAlterados": [
+        "explicacaoPorAlternativa"
+      ],
+      "motivo": "Lote de explicação por alternativa (Pneumologia, tema \"Tosse Crônica e Hemoptise\", 51 questões no total entre os dois temas): adicionado comentário individual para cada alternativa, justificando por que está certa ou errada, com base na explicacao geral e nas referencias já existentes na questao. Nenhum fato clinico novo foi introduzido alem do ja respaldado pela questao. Checagem de proporcao de tamanho (correta <= 1,25x a maior errada) e de ausencia de referencia posicional feitas antes da aplicacao. estadoEditorial mantido em \"aprovada\" (ja estava nesse estado antes desta edicao, nao alterado por ela).",
+      "questaoId": "tosse-hemoptise-01",
+      "usoDeIA": "geracao_de_conteudo_editorial_pendente_validacao_humana",
+      "responsavel": "Vinicius Kato"
+    },
+    {
+      "data": "2026-09-04",
+      "tipo": "melhoria_item",
+      "camposAlterados": [
+        "explicacaoPorAlternativa"
+      ],
+      "motivo": "Lote de explicação por alternativa (Pneumologia, tema \"Tosse Crônica e Hemoptise\", 51 questões no total entre os dois temas): adicionado comentário individual para cada alternativa, justificando por que está certa ou errada, com base na explicacao geral e nas referencias já existentes na questao. Nenhum fato clinico novo foi introduzido alem do ja respaldado pela questao. Checagem de proporcao de tamanho (correta <= 1,25x a maior errada) e de ausencia de referencia posicional feitas antes da aplicacao. estadoEditorial mantido em \"aprovada\" (ja estava nesse estado antes desta edicao, nao alterado por ela).",
+      "questaoId": "tosse-hemoptise-02",
+      "usoDeIA": "geracao_de_conteudo_editorial_pendente_validacao_humana",
+      "responsavel": "Vinicius Kato"
+    },
+    {
+      "data": "2026-09-04",
+      "tipo": "melhoria_item",
+      "camposAlterados": [
+        "explicacaoPorAlternativa"
+      ],
+      "motivo": "Lote de explicação por alternativa (Pneumologia, tema \"Tosse Crônica e Hemoptise\", 51 questões no total entre os dois temas): adicionado comentário individual para cada alternativa, justificando por que está certa ou errada, com base na explicacao geral e nas referencias já existentes na questao. Nenhum fato clinico novo foi introduzido alem do ja respaldado pela questao. Checagem de proporcao de tamanho (correta <= 1,25x a maior errada) e de ausencia de referencia posicional feitas antes da aplicacao. estadoEditorial mantido em \"aprovada\" (ja estava nesse estado antes desta edicao, nao alterado por ela).",
+      "questaoId": "tosse-hemoptise-03",
+      "usoDeIA": "geracao_de_conteudo_editorial_pendente_validacao_humana",
+      "responsavel": "Vinicius Kato"
+    },
+    {
+      "data": "2026-09-04",
+      "tipo": "melhoria_item",
+      "camposAlterados": [
+        "explicacaoPorAlternativa"
+      ],
+      "motivo": "Lote de explicação por alternativa (Pneumologia, tema \"Tosse Crônica e Hemoptise\", 51 questões no total entre os dois temas): adicionado comentário individual para cada alternativa, justificando por que está certa ou errada, com base na explicacao geral e nas referencias já existentes na questao. Nenhum fato clinico novo foi introduzido alem do ja respaldado pela questao. Checagem de proporcao de tamanho (correta <= 1,25x a maior errada) e de ausencia de referencia posicional feitas antes da aplicacao. estadoEditorial mantido em \"aprovada\" (ja estava nesse estado antes desta edicao, nao alterado por ela).",
+      "questaoId": "tosse-hemoptise-04",
+      "usoDeIA": "geracao_de_conteudo_editorial_pendente_validacao_humana",
+      "responsavel": "Vinicius Kato"
+    },
+    {
+      "data": "2026-09-04",
+      "tipo": "melhoria_item",
+      "camposAlterados": [
+        "explicacaoPorAlternativa"
+      ],
+      "motivo": "Lote de explicação por alternativa (Pneumologia, tema \"Tosse Crônica e Hemoptise\", 51 questões no total entre os dois temas): adicionado comentário individual para cada alternativa, justificando por que está certa ou errada, com base na explicacao geral e nas referencias já existentes na questao. Nenhum fato clinico novo foi introduzido alem do ja respaldado pela questao. Checagem de proporcao de tamanho (correta <= 1,25x a maior errada) e de ausencia de referencia posicional feitas antes da aplicacao. estadoEditorial mantido em \"aprovada\" (ja estava nesse estado antes desta edicao, nao alterado por ela).",
+      "questaoId": "tosse-hemoptise-05",
+      "usoDeIA": "geracao_de_conteudo_editorial_pendente_validacao_humana",
+      "responsavel": "Vinicius Kato"
+    },
+    {
+      "data": "2026-09-04",
+      "tipo": "melhoria_item",
+      "camposAlterados": [
+        "explicacaoPorAlternativa"
+      ],
+      "motivo": "Lote de explicação por alternativa (Pneumologia, tema \"Tosse Crônica e Hemoptise\", 51 questões no total entre os dois temas): adicionado comentário individual para cada alternativa, justificando por que está certa ou errada, com base na explicacao geral e nas referencias já existentes na questao. Nenhum fato clinico novo foi introduzido alem do ja respaldado pela questao. Checagem de proporcao de tamanho (correta <= 1,25x a maior errada) e de ausencia de referencia posicional feitas antes da aplicacao. estadoEditorial mantido em \"aprovada\" (ja estava nesse estado antes desta edicao, nao alterado por ela).",
+      "questaoId": "tosse-hemoptise-06",
+      "usoDeIA": "geracao_de_conteudo_editorial_pendente_validacao_humana",
+      "responsavel": "Vinicius Kato"
+    },
+    {
+      "data": "2026-09-04",
+      "tipo": "melhoria_item",
+      "camposAlterados": [
+        "explicacaoPorAlternativa"
+      ],
+      "motivo": "Lote de explicação por alternativa (Pneumologia, tema \"Tosse Crônica e Hemoptise\", 51 questões no total entre os dois temas): adicionado comentário individual para cada alternativa, justificando por que está certa ou errada, com base na explicacao geral e nas referencias já existentes na questao. Nenhum fato clinico novo foi introduzido alem do ja respaldado pela questao. Checagem de proporcao de tamanho (correta <= 1,25x a maior errada) e de ausencia de referencia posicional feitas antes da aplicacao. estadoEditorial mantido em \"pendente_revisao_conteudo\" (ja estava nesse estado antes desta edicao, nao alterado por ela).",
+      "questaoId": "tosse-hemoptise-07",
+      "usoDeIA": "geracao_de_conteudo_editorial_pendente_validacao_humana",
+      "responsavel": "Vinicius Kato"
+    },
+    {
+      "data": "2026-09-04",
+      "tipo": "melhoria_item",
+      "camposAlterados": [
+        "explicacaoPorAlternativa"
+      ],
+      "motivo": "Lote de explicação por alternativa (Pneumologia, tema \"Tosse Crônica e Hemoptise\", 51 questões no total entre os dois temas): adicionado comentário individual para cada alternativa, justificando por que está certa ou errada, com base na explicacao geral e nas referencias já existentes na questao. Nenhum fato clinico novo foi introduzido alem do ja respaldado pela questao. Checagem de proporcao de tamanho (correta <= 1,25x a maior errada) e de ausencia de referencia posicional feitas antes da aplicacao. estadoEditorial mantido em \"pendente_revisao_conteudo\" (ja estava nesse estado antes desta edicao, nao alterado por ela).",
+      "questaoId": "tosse-hemoptise-08",
+      "usoDeIA": "geracao_de_conteudo_editorial_pendente_validacao_humana",
+      "responsavel": "Vinicius Kato"
+    },
+    {
+      "data": "2026-09-04",
+      "tipo": "melhoria_item",
+      "camposAlterados": [
+        "explicacaoPorAlternativa"
+      ],
+      "motivo": "Lote de explicação por alternativa (Pneumologia, tema \"Tosse Crônica e Hemoptise\", 51 questões no total entre os dois temas): adicionado comentário individual para cada alternativa, justificando por que está certa ou errada, com base na explicacao geral e nas referencias já existentes na questao. Nenhum fato clinico novo foi introduzido alem do ja respaldado pela questao. Checagem de proporcao de tamanho (correta <= 1,25x a maior errada) e de ausencia de referencia posicional feitas antes da aplicacao. estadoEditorial mantido em \"pendente_revisao_conteudo\" (ja estava nesse estado antes desta edicao, nao alterado por ela).",
+      "questaoId": "tosse-hemoptise-09",
+      "usoDeIA": "geracao_de_conteudo_editorial_pendente_validacao_humana",
+      "responsavel": "Vinicius Kato"
+    },
+    {
+      "data": "2026-09-04",
+      "tipo": "melhoria_item",
+      "camposAlterados": [
+        "explicacaoPorAlternativa"
+      ],
+      "motivo": "Lote de explicação por alternativa (Pneumologia, tema \"Tosse Crônica e Hemoptise\", 51 questões no total entre os dois temas): adicionado comentário individual para cada alternativa, justificando por que está certa ou errada, com base na explicacao geral e nas referencias já existentes na questao. Nenhum fato clinico novo foi introduzido alem do ja respaldado pela questao. Checagem de proporcao de tamanho (correta <= 1,25x a maior errada) e de ausencia de referencia posicional feitas antes da aplicacao. estadoEditorial mantido em \"pendente_revisao_conteudo\" (ja estava nesse estado antes desta edicao, nao alterado por ela).",
+      "questaoId": "tosse-hemoptise-10",
+      "usoDeIA": "geracao_de_conteudo_editorial_pendente_validacao_humana",
+      "responsavel": "Vinicius Kato"
+    },
+    {
+      "data": "2026-09-04",
+      "tipo": "melhoria_item",
+      "camposAlterados": [
+        "explicacaoPorAlternativa"
+      ],
+      "motivo": "Lote de explicação por alternativa (Pneumologia, tema \"Tosse Crônica e Hemoptise\", 51 questões no total entre os dois temas): adicionado comentário individual para cada alternativa, justificando por que está certa ou errada, com base na explicacao geral e nas referencias já existentes na questao. Nenhum fato clinico novo foi introduzido alem do ja respaldado pela questao. Checagem de proporcao de tamanho (correta <= 1,25x a maior errada) e de ausencia de referencia posicional feitas antes da aplicacao. estadoEditorial mantido em \"pendente_revisao_conteudo\" (ja estava nesse estado antes desta edicao, nao alterado por ela).",
+      "questaoId": "tosse-hemoptise-11",
+      "usoDeIA": "geracao_de_conteudo_editorial_pendente_validacao_humana",
+      "responsavel": "Vinicius Kato"
+    },
+    {
+      "data": "2026-09-04",
+      "tipo": "melhoria_item",
+      "camposAlterados": [
+        "explicacaoPorAlternativa"
+      ],
+      "motivo": "Lote de explicação por alternativa (Pneumologia, tema \"Tosse Crônica e Hemoptise\", 51 questões no total entre os dois temas): adicionado comentário individual para cada alternativa, justificando por que está certa ou errada, com base na explicacao geral e nas referencias já existentes na questao. Nenhum fato clinico novo foi introduzido alem do ja respaldado pela questao. Checagem de proporcao de tamanho (correta <= 1,25x a maior errada) e de ausencia de referencia posicional feitas antes da aplicacao. estadoEditorial mantido em \"pendente_revisao_conteudo\" (ja estava nesse estado antes desta edicao, nao alterado por ela).",
+      "questaoId": "tosse-hemoptise-12",
+      "usoDeIA": "geracao_de_conteudo_editorial_pendente_validacao_humana",
+      "responsavel": "Vinicius Kato"
+    },
+    {
+      "data": "2026-09-04",
+      "tipo": "melhoria_item",
+      "camposAlterados": [
+        "explicacaoPorAlternativa"
+      ],
+      "motivo": "Lote de explicação por alternativa (Pneumologia, tema \"Tosse Crônica e Hemoptise\", 51 questões no total entre os dois temas): adicionado comentário individual para cada alternativa, justificando por que está certa ou errada, com base na explicacao geral e nas referencias já existentes na questao. Nenhum fato clinico novo foi introduzido alem do ja respaldado pela questao. Checagem de proporcao de tamanho (correta <= 1,25x a maior errada) e de ausencia de referencia posicional feitas antes da aplicacao. estadoEditorial mantido em \"pendente_revisao_conteudo\" (ja estava nesse estado antes desta edicao, nao alterado por ela).",
+      "questaoId": "tosse-hemoptise-13",
+      "usoDeIA": "geracao_de_conteudo_editorial_pendente_validacao_humana",
+      "responsavel": "Vinicius Kato"
+    },
+    {
+      "data": "2026-09-04",
+      "tipo": "melhoria_item",
+      "camposAlterados": [
+        "explicacaoPorAlternativa"
+      ],
+      "motivo": "Lote de explicação por alternativa (Pneumologia, tema \"Tosse Crônica e Hemoptise\", 51 questões no total entre os dois temas): adicionado comentário individual para cada alternativa, justificando por que está certa ou errada, com base na explicacao geral e nas referencias já existentes na questao. Nenhum fato clinico novo foi introduzido alem do ja respaldado pela questao. Checagem de proporcao de tamanho (correta <= 1,25x a maior errada) e de ausencia de referencia posicional feitas antes da aplicacao. estadoEditorial mantido em \"pendente_revisao_conteudo\" (ja estava nesse estado antes desta edicao, nao alterado por ela).",
+      "questaoId": "tosse-hemoptise-14",
+      "usoDeIA": "geracao_de_conteudo_editorial_pendente_validacao_humana",
+      "responsavel": "Vinicius Kato"
+    },
+    {
+      "data": "2026-09-04",
+      "tipo": "melhoria_item",
+      "camposAlterados": [
+        "explicacaoPorAlternativa"
+      ],
+      "motivo": "Lote de explicação por alternativa (Pneumologia, tema \"Tosse Crônica e Hemoptise\", 51 questões no total entre os dois temas): adicionado comentário individual para cada alternativa, justificando por que está certa ou errada, com base na explicacao geral e nas referencias já existentes na questao. Nenhum fato clinico novo foi introduzido alem do ja respaldado pela questao. Checagem de proporcao de tamanho (correta <= 1,25x a maior errada) e de ausencia de referencia posicional feitas antes da aplicacao. estadoEditorial mantido em \"pendente_revisao_conteudo\" (ja estava nesse estado antes desta edicao, nao alterado por ela).",
+      "questaoId": "tosse-hemoptise-15",
+      "usoDeIA": "geracao_de_conteudo_editorial_pendente_validacao_humana",
+      "responsavel": "Vinicius Kato"
+    },
+    {
+      "data": "2026-09-04",
+      "tipo": "melhoria_item",
+      "camposAlterados": [
+        "explicacaoPorAlternativa"
+      ],
+      "motivo": "Lote de explicação por alternativa (Pneumologia, tema \"Tosse Crônica e Hemoptise\", 51 questões no total entre os dois temas): adicionado comentário individual para cada alternativa, justificando por que está certa ou errada, com base na explicacao geral e nas referencias já existentes na questao. Nenhum fato clinico novo foi introduzido alem do ja respaldado pela questao. Checagem de proporcao de tamanho (correta <= 1,25x a maior errada) e de ausencia de referencia posicional feitas antes da aplicacao. estadoEditorial mantido em \"pendente_revisao_conteudo\" (ja estava nesse estado antes desta edicao, nao alterado por ela).",
+      "questaoId": "tosse-hemoptise-16",
+      "usoDeIA": "geracao_de_conteudo_editorial_pendente_validacao_humana",
+      "responsavel": "Vinicius Kato"
+    },
+    {
+      "data": "2026-09-04",
+      "tipo": "melhoria_item",
+      "camposAlterados": [
+        "explicacaoPorAlternativa"
+      ],
+      "motivo": "Lote de explicação por alternativa (Pneumologia, tema \"Tosse Crônica e Hemoptise\", 51 questões no total entre os dois temas): adicionado comentário individual para cada alternativa, justificando por que está certa ou errada, com base na explicacao geral e nas referencias já existentes na questao. Nenhum fato clinico novo foi introduzido alem do ja respaldado pela questao. Checagem de proporcao de tamanho (correta <= 1,25x a maior errada) e de ausencia de referencia posicional feitas antes da aplicacao. estadoEditorial mantido em \"pendente_revisao_conteudo\" (ja estava nesse estado antes desta edicao, nao alterado por ela).",
+      "questaoId": "tosse-hemoptise-17",
+      "usoDeIA": "geracao_de_conteudo_editorial_pendente_validacao_humana",
+      "responsavel": "Vinicius Kato"
+    },
+    {
+      "data": "2026-09-04",
+      "tipo": "melhoria_item",
+      "camposAlterados": [
+        "explicacaoPorAlternativa"
+      ],
+      "motivo": "Lote de explicação por alternativa (Pneumologia, tema \"Tosse Crônica e Hemoptise\", 51 questões no total entre os dois temas): adicionado comentário individual para cada alternativa, justificando por que está certa ou errada, com base na explicacao geral e nas referencias já existentes na questao. Nenhum fato clinico novo foi introduzido alem do ja respaldado pela questao. Checagem de proporcao de tamanho (correta <= 1,25x a maior errada) e de ausencia de referencia posicional feitas antes da aplicacao. estadoEditorial mantido em \"pendente_revisao_conteudo\" (ja estava nesse estado antes desta edicao, nao alterado por ela).",
+      "questaoId": "tosse-hemoptise-18",
+      "usoDeIA": "geracao_de_conteudo_editorial_pendente_validacao_humana",
+      "responsavel": "Vinicius Kato"
+    },
+    {
+      "data": "2026-09-04",
+      "tipo": "melhoria_item",
+      "camposAlterados": [
+        "explicacaoPorAlternativa"
+      ],
+      "motivo": "Lote de explicação por alternativa (Pneumologia, tema \"Tosse Crônica e Hemoptise\", 51 questões no total entre os dois temas): adicionado comentário individual para cada alternativa, justificando por que está certa ou errada, com base na explicacao geral e nas referencias já existentes na questao. Nenhum fato clinico novo foi introduzido alem do ja respaldado pela questao. Checagem de proporcao de tamanho (correta <= 1,25x a maior errada) e de ausencia de referencia posicional feitas antes da aplicacao. estadoEditorial mantido em \"pendente_revisao_conteudo\" (ja estava nesse estado antes desta edicao, nao alterado por ela).",
+      "questaoId": "tosse-hemoptise-19",
+      "usoDeIA": "geracao_de_conteudo_editorial_pendente_validacao_humana",
+      "responsavel": "Vinicius Kato"
+    },
+    {
+      "data": "2026-09-04",
+      "tipo": "melhoria_item",
+      "camposAlterados": [
+        "explicacaoPorAlternativa"
+      ],
+      "motivo": "Lote de explicação por alternativa (Pneumologia, tema \"Tosse Crônica e Hemoptise\", 51 questões no total entre os dois temas): adicionado comentário individual para cada alternativa, justificando por que está certa ou errada, com base na explicacao geral e nas referencias já existentes na questao. Nenhum fato clinico novo foi introduzido alem do ja respaldado pela questao. Checagem de proporcao de tamanho (correta <= 1,25x a maior errada) e de ausencia de referencia posicional feitas antes da aplicacao. estadoEditorial mantido em \"pendente_revisao_conteudo\" (ja estava nesse estado antes desta edicao, nao alterado por ela).",
+      "questaoId": "tosse-hemoptise-20",
+      "usoDeIA": "geracao_de_conteudo_editorial_pendente_validacao_humana",
+      "responsavel": "Vinicius Kato"
+    },
+    {
+      "data": "2026-09-04",
+      "tipo": "melhoria_item",
+      "camposAlterados": [
+        "explicacaoPorAlternativa"
+      ],
+      "motivo": "Lote de explicação por alternativa (Pneumologia, tema \"Tosse Crônica e Hemoptise\", 51 questões no total entre os dois temas): adicionado comentário individual para cada alternativa, justificando por que está certa ou errada, com base na explicacao geral e nas referencias já existentes na questao. Nenhum fato clinico novo foi introduzido alem do ja respaldado pela questao. Checagem de proporcao de tamanho (correta <= 1,25x a maior errada) e de ausencia de referencia posicional feitas antes da aplicacao. estadoEditorial mantido em \"pendente_revisao_conteudo\" (ja estava nesse estado antes desta edicao, nao alterado por ela).",
+      "questaoId": "tosse-hemoptise-21",
+      "usoDeIA": "geracao_de_conteudo_editorial_pendente_validacao_humana",
+      "responsavel": "Vinicius Kato"
+    },
+    {
+      "data": "2026-09-04",
+      "tipo": "melhoria_item",
+      "camposAlterados": [
+        "explicacaoPorAlternativa"
+      ],
+      "motivo": "Lote de explicação por alternativa (Pneumologia, tema \"Tosse Crônica e Hemoptise\", 51 questões no total entre os dois temas): adicionado comentário individual para cada alternativa, justificando por que está certa ou errada, com base na explicacao geral e nas referencias já existentes na questao. Nenhum fato clinico novo foi introduzido alem do ja respaldado pela questao. Checagem de proporcao de tamanho (correta <= 1,25x a maior errada) e de ausencia de referencia posicional feitas antes da aplicacao. estadoEditorial mantido em \"pendente_revisao_conteudo\" (ja estava nesse estado antes desta edicao, nao alterado por ela).",
+      "questaoId": "tosse-hemoptise-22",
+      "usoDeIA": "geracao_de_conteudo_editorial_pendente_validacao_humana",
+      "responsavel": "Vinicius Kato"
+    },
+    {
+      "data": "2026-09-04",
+      "tipo": "melhoria_item",
+      "camposAlterados": [
+        "explicacaoPorAlternativa"
+      ],
+      "motivo": "Lote de explicação por alternativa (Pneumologia, tema \"Tosse Crônica e Hemoptise\", 51 questões no total entre os dois temas): adicionado comentário individual para cada alternativa, justificando por que está certa ou errada, com base na explicacao geral e nas referencias já existentes na questao. Nenhum fato clinico novo foi introduzido alem do ja respaldado pela questao. Checagem de proporcao de tamanho (correta <= 1,25x a maior errada) e de ausencia de referencia posicional feitas antes da aplicacao. estadoEditorial mantido em \"pendente_revisao_conteudo\" (ja estava nesse estado antes desta edicao, nao alterado por ela).",
+      "questaoId": "tosse-hemoptise-23",
+      "usoDeIA": "geracao_de_conteudo_editorial_pendente_validacao_humana",
+      "responsavel": "Vinicius Kato"
+    },
+    {
+      "data": "2026-09-04",
+      "tipo": "melhoria_item",
+      "camposAlterados": [
+        "explicacaoPorAlternativa"
+      ],
+      "motivo": "Lote de explicação por alternativa (Pneumologia, tema \"Tosse Crônica e Hemoptise\", 51 questões no total entre os dois temas): adicionado comentário individual para cada alternativa, justificando por que está certa ou errada, com base na explicacao geral e nas referencias já existentes na questao. Nenhum fato clinico novo foi introduzido alem do ja respaldado pela questao. Checagem de proporcao de tamanho (correta <= 1,25x a maior errada) e de ausencia de referencia posicional feitas antes da aplicacao. estadoEditorial mantido em \"pendente_revisao_conteudo\" (ja estava nesse estado antes desta edicao, nao alterado por ela).",
+      "questaoId": "tosse-hemoptise-24",
+      "usoDeIA": "geracao_de_conteudo_editorial_pendente_validacao_humana",
+      "responsavel": "Vinicius Kato"
+    },
+    {
+      "data": "2026-09-04",
+      "tipo": "melhoria_item",
+      "camposAlterados": [
+        "explicacaoPorAlternativa"
+      ],
+      "motivo": "Lote de explicação por alternativa (Pneumologia, tema \"Espirometria e Função Pulmonar\", 51 questões no total entre os dois temas): adicionado comentário individual para cada alternativa, justificando por que está certa ou errada, com base na explicacao geral e nas referencias já existentes na questao. Nenhum fato clinico novo foi introduzido alem do ja respaldado pela questao. Checagem de proporcao de tamanho (correta <= 1,25x a maior errada) e de ausencia de referencia posicional feitas antes da aplicacao. estadoEditorial mantido em \"pendente_revisao_conteudo\" (ja estava nesse estado antes desta edicao, nao alterado por ela).",
+      "questaoId": "espirometria-01",
+      "usoDeIA": "geracao_de_conteudo_editorial_pendente_validacao_humana",
+      "responsavel": "Vinicius Kato"
+    },
+    {
+      "data": "2026-09-04",
+      "tipo": "melhoria_item",
+      "camposAlterados": [
+        "explicacaoPorAlternativa"
+      ],
+      "motivo": "Lote de explicação por alternativa (Pneumologia, tema \"Espirometria e Função Pulmonar\", 51 questões no total entre os dois temas): adicionado comentário individual para cada alternativa, justificando por que está certa ou errada, com base na explicacao geral e nas referencias já existentes na questao. Nenhum fato clinico novo foi introduzido alem do ja respaldado pela questao. Checagem de proporcao de tamanho (correta <= 1,25x a maior errada) e de ausencia de referencia posicional feitas antes da aplicacao. estadoEditorial mantido em \"pendente_revisao_conteudo\" (ja estava nesse estado antes desta edicao, nao alterado por ela).",
+      "questaoId": "espirometria-02",
+      "usoDeIA": "geracao_de_conteudo_editorial_pendente_validacao_humana",
+      "responsavel": "Vinicius Kato"
+    },
+    {
+      "data": "2026-09-04",
+      "tipo": "melhoria_item",
+      "camposAlterados": [
+        "explicacaoPorAlternativa"
+      ],
+      "motivo": "Lote de explicação por alternativa (Pneumologia, tema \"Espirometria e Função Pulmonar\", 51 questões no total entre os dois temas): adicionado comentário individual para cada alternativa, justificando por que está certa ou errada, com base na explicacao geral e nas referencias já existentes na questao. Nenhum fato clinico novo foi introduzido alem do ja respaldado pela questao. Checagem de proporcao de tamanho (correta <= 1,25x a maior errada) e de ausencia de referencia posicional feitas antes da aplicacao. estadoEditorial mantido em \"pendente_revisao_conteudo\" (ja estava nesse estado antes desta edicao, nao alterado por ela).",
+      "questaoId": "espirometria-03",
+      "usoDeIA": "geracao_de_conteudo_editorial_pendente_validacao_humana",
+      "responsavel": "Vinicius Kato"
+    },
+    {
+      "data": "2026-09-04",
+      "tipo": "melhoria_item",
+      "camposAlterados": [
+        "explicacaoPorAlternativa"
+      ],
+      "motivo": "Lote de explicação por alternativa (Pneumologia, tema \"Espirometria e Função Pulmonar\", 51 questões no total entre os dois temas): adicionado comentário individual para cada alternativa, justificando por que está certa ou errada, com base na explicacao geral e nas referencias já existentes na questao. Nenhum fato clinico novo foi introduzido alem do ja respaldado pela questao. Checagem de proporcao de tamanho (correta <= 1,25x a maior errada) e de ausencia de referencia posicional feitas antes da aplicacao. estadoEditorial mantido em \"pendente_revisao_conteudo\" (ja estava nesse estado antes desta edicao, nao alterado por ela).",
+      "questaoId": "espirometria-04",
+      "usoDeIA": "geracao_de_conteudo_editorial_pendente_validacao_humana",
+      "responsavel": "Vinicius Kato"
+    },
+    {
+      "data": "2026-09-04",
+      "tipo": "melhoria_item",
+      "camposAlterados": [
+        "explicacaoPorAlternativa"
+      ],
+      "motivo": "Lote de explicação por alternativa (Pneumologia, tema \"Espirometria e Função Pulmonar\", 51 questões no total entre os dois temas): adicionado comentário individual para cada alternativa, justificando por que está certa ou errada, com base na explicacao geral e nas referencias já existentes na questao. Nenhum fato clinico novo foi introduzido alem do ja respaldado pela questao. Checagem de proporcao de tamanho (correta <= 1,25x a maior errada) e de ausencia de referencia posicional feitas antes da aplicacao. estadoEditorial mantido em \"pendente_revisao_conteudo\" (ja estava nesse estado antes desta edicao, nao alterado por ela).",
+      "questaoId": "espirometria-05",
+      "usoDeIA": "geracao_de_conteudo_editorial_pendente_validacao_humana",
+      "responsavel": "Vinicius Kato"
+    },
+    {
+      "data": "2026-09-04",
+      "tipo": "melhoria_item",
+      "camposAlterados": [
+        "explicacaoPorAlternativa"
+      ],
+      "motivo": "Lote de explicação por alternativa (Pneumologia, tema \"Espirometria e Função Pulmonar\", 51 questões no total entre os dois temas): adicionado comentário individual para cada alternativa, justificando por que está certa ou errada, com base na explicacao geral e nas referencias já existentes na questao. Nenhum fato clinico novo foi introduzido alem do ja respaldado pela questao. Checagem de proporcao de tamanho (correta <= 1,25x a maior errada) e de ausencia de referencia posicional feitas antes da aplicacao. estadoEditorial mantido em \"pendente_revisao_conteudo\" (ja estava nesse estado antes desta edicao, nao alterado por ela).",
+      "questaoId": "espirometria-06",
+      "usoDeIA": "geracao_de_conteudo_editorial_pendente_validacao_humana",
+      "responsavel": "Vinicius Kato"
+    },
+    {
+      "data": "2026-09-04",
+      "tipo": "melhoria_item",
+      "camposAlterados": [
+        "explicacaoPorAlternativa"
+      ],
+      "motivo": "Lote de explicação por alternativa (Pneumologia, tema \"Espirometria e Função Pulmonar\", 51 questões no total entre os dois temas): adicionado comentário individual para cada alternativa, justificando por que está certa ou errada, com base na explicacao geral e nas referencias já existentes na questao. Nenhum fato clinico novo foi introduzido alem do ja respaldado pela questao. Checagem de proporcao de tamanho (correta <= 1,25x a maior errada) e de ausencia de referencia posicional feitas antes da aplicacao. estadoEditorial mantido em \"pendente_revisao_conteudo\" (ja estava nesse estado antes desta edicao, nao alterado por ela).",
+      "questaoId": "espirometria-07",
+      "usoDeIA": "geracao_de_conteudo_editorial_pendente_validacao_humana",
+      "responsavel": "Vinicius Kato"
+    },
+    {
+      "data": "2026-09-04",
+      "tipo": "melhoria_item",
+      "camposAlterados": [
+        "explicacaoPorAlternativa"
+      ],
+      "motivo": "Lote de explicação por alternativa (Pneumologia, tema \"Espirometria e Função Pulmonar\", 51 questões no total entre os dois temas): adicionado comentário individual para cada alternativa, justificando por que está certa ou errada, com base na explicacao geral e nas referencias já existentes na questao. Nenhum fato clinico novo foi introduzido alem do ja respaldado pela questao. Checagem de proporcao de tamanho (correta <= 1,25x a maior errada) e de ausencia de referencia posicional feitas antes da aplicacao. estadoEditorial mantido em \"pendente_revisao_conteudo\" (ja estava nesse estado antes desta edicao, nao alterado por ela).",
+      "questaoId": "espirometria-08",
+      "usoDeIA": "geracao_de_conteudo_editorial_pendente_validacao_humana",
+      "responsavel": "Vinicius Kato"
+    },
+    {
+      "data": "2026-09-04",
+      "tipo": "melhoria_item",
+      "camposAlterados": [
+        "explicacaoPorAlternativa"
+      ],
+      "motivo": "Lote de explicação por alternativa (Pneumologia, tema \"Espirometria e Função Pulmonar\", 51 questões no total entre os dois temas): adicionado comentário individual para cada alternativa, justificando por que está certa ou errada, com base na explicacao geral e nas referencias já existentes na questao. Nenhum fato clinico novo foi introduzido alem do ja respaldado pela questao. Checagem de proporcao de tamanho (correta <= 1,25x a maior errada) e de ausencia de referencia posicional feitas antes da aplicacao. estadoEditorial mantido em \"pendente_revisao_conteudo\" (ja estava nesse estado antes desta edicao, nao alterado por ela).",
+      "questaoId": "espirometria-09",
+      "usoDeIA": "geracao_de_conteudo_editorial_pendente_validacao_humana",
+      "responsavel": "Vinicius Kato"
+    },
+    {
+      "data": "2026-09-04",
+      "tipo": "melhoria_item",
+      "camposAlterados": [
+        "explicacaoPorAlternativa"
+      ],
+      "motivo": "Lote de explicação por alternativa (Pneumologia, tema \"Espirometria e Função Pulmonar\", 51 questões no total entre os dois temas): adicionado comentário individual para cada alternativa, justificando por que está certa ou errada, com base na explicacao geral e nas referencias já existentes na questao. Nenhum fato clinico novo foi introduzido alem do ja respaldado pela questao. Checagem de proporcao de tamanho (correta <= 1,25x a maior errada) e de ausencia de referencia posicional feitas antes da aplicacao. estadoEditorial mantido em \"pendente_revisao_conteudo\" (ja estava nesse estado antes desta edicao, nao alterado por ela).",
+      "questaoId": "espirometria-10",
+      "usoDeIA": "geracao_de_conteudo_editorial_pendente_validacao_humana",
+      "responsavel": "Vinicius Kato"
+    },
+    {
+      "data": "2026-09-04",
+      "tipo": "melhoria_item",
+      "camposAlterados": [
+        "explicacaoPorAlternativa"
+      ],
+      "motivo": "Lote de explicação por alternativa (Pneumologia, tema \"Espirometria e Função Pulmonar\", 51 questões no total entre os dois temas): adicionado comentário individual para cada alternativa, justificando por que está certa ou errada, com base na explicacao geral e nas referencias já existentes na questao. Nenhum fato clinico novo foi introduzido alem do ja respaldado pela questao. Checagem de proporcao de tamanho (correta <= 1,25x a maior errada) e de ausencia de referencia posicional feitas antes da aplicacao. estadoEditorial mantido em \"pendente_revisao_conteudo\" (ja estava nesse estado antes desta edicao, nao alterado por ela).",
+      "questaoId": "espirometria-11",
+      "usoDeIA": "geracao_de_conteudo_editorial_pendente_validacao_humana",
+      "responsavel": "Vinicius Kato"
+    },
+    {
+      "data": "2026-09-04",
+      "tipo": "melhoria_item",
+      "camposAlterados": [
+        "explicacaoPorAlternativa"
+      ],
+      "motivo": "Lote de explicação por alternativa (Pneumologia, tema \"Espirometria e Função Pulmonar\", 51 questões no total entre os dois temas): adicionado comentário individual para cada alternativa, justificando por que está certa ou errada, com base na explicacao geral e nas referencias já existentes na questao. Nenhum fato clinico novo foi introduzido alem do ja respaldado pela questao. Checagem de proporcao de tamanho (correta <= 1,25x a maior errada) e de ausencia de referencia posicional feitas antes da aplicacao. estadoEditorial mantido em \"pendente_revisao_conteudo\" (ja estava nesse estado antes desta edicao, nao alterado por ela).",
+      "questaoId": "espirometria-12",
+      "usoDeIA": "geracao_de_conteudo_editorial_pendente_validacao_humana",
+      "responsavel": "Vinicius Kato"
+    },
+    {
+      "data": "2026-09-04",
+      "tipo": "melhoria_item",
+      "camposAlterados": [
+        "explicacaoPorAlternativa"
+      ],
+      "motivo": "Lote de explicação por alternativa (Pneumologia, tema \"Espirometria e Função Pulmonar\", 51 questões no total entre os dois temas): adicionado comentário individual para cada alternativa, justificando por que está certa ou errada, com base na explicacao geral e nas referencias já existentes na questao. Nenhum fato clinico novo foi introduzido alem do ja respaldado pela questao. Checagem de proporcao de tamanho (correta <= 1,25x a maior errada) e de ausencia de referencia posicional feitas antes da aplicacao. estadoEditorial mantido em \"pendente_revisao_conteudo\" (ja estava nesse estado antes desta edicao, nao alterado por ela).",
+      "questaoId": "espirometria-13",
+      "usoDeIA": "geracao_de_conteudo_editorial_pendente_validacao_humana",
+      "responsavel": "Vinicius Kato"
+    },
+    {
+      "data": "2026-09-04",
+      "tipo": "melhoria_item",
+      "camposAlterados": [
+        "explicacaoPorAlternativa"
+      ],
+      "motivo": "Lote de explicação por alternativa (Pneumologia, tema \"Espirometria e Função Pulmonar\", 51 questões no total entre os dois temas): adicionado comentário individual para cada alternativa, justificando por que está certa ou errada, com base na explicacao geral e nas referencias já existentes na questao. Nenhum fato clinico novo foi introduzido alem do ja respaldado pela questao. Checagem de proporcao de tamanho (correta <= 1,25x a maior errada) e de ausencia de referencia posicional feitas antes da aplicacao. estadoEditorial mantido em \"pendente_revisao_conteudo\" (ja estava nesse estado antes desta edicao, nao alterado por ela).",
+      "questaoId": "espirometria-14",
+      "usoDeIA": "geracao_de_conteudo_editorial_pendente_validacao_humana",
+      "responsavel": "Vinicius Kato"
+    },
+    {
+      "data": "2026-09-04",
+      "tipo": "melhoria_item",
+      "camposAlterados": [
+        "explicacaoPorAlternativa"
+      ],
+      "motivo": "Lote de explicação por alternativa (Pneumologia, tema \"Espirometria e Função Pulmonar\", 51 questões no total entre os dois temas): adicionado comentário individual para cada alternativa, justificando por que está certa ou errada, com base na explicacao geral e nas referencias já existentes na questao. Nenhum fato clinico novo foi introduzido alem do ja respaldado pela questao. Checagem de proporcao de tamanho (correta <= 1,25x a maior errada) e de ausencia de referencia posicional feitas antes da aplicacao. estadoEditorial mantido em \"pendente_revisao_conteudo\" (ja estava nesse estado antes desta edicao, nao alterado por ela).",
+      "questaoId": "espirometria-15",
+      "usoDeIA": "geracao_de_conteudo_editorial_pendente_validacao_humana",
+      "responsavel": "Vinicius Kato"
+    },
+    {
+      "data": "2026-09-04",
+      "tipo": "melhoria_item",
+      "camposAlterados": [
+        "explicacaoPorAlternativa"
+      ],
+      "motivo": "Lote de explicação por alternativa (Pneumologia, tema \"Espirometria e Função Pulmonar\", 51 questões no total entre os dois temas): adicionado comentário individual para cada alternativa, justificando por que está certa ou errada, com base na explicacao geral e nas referencias já existentes na questao. Nenhum fato clinico novo foi introduzido alem do ja respaldado pela questao. Checagem de proporcao de tamanho (correta <= 1,25x a maior errada) e de ausencia de referencia posicional feitas antes da aplicacao. estadoEditorial mantido em \"pendente_revisao_conteudo\" (ja estava nesse estado antes desta edicao, nao alterado por ela).",
+      "questaoId": "espirometria-16",
+      "usoDeIA": "geracao_de_conteudo_editorial_pendente_validacao_humana",
+      "responsavel": "Vinicius Kato"
+    },
+    {
+      "data": "2026-09-04",
+      "tipo": "melhoria_item",
+      "camposAlterados": [
+        "explicacaoPorAlternativa"
+      ],
+      "motivo": "Lote de explicação por alternativa (Pneumologia, tema \"Espirometria e Função Pulmonar\", 51 questões no total entre os dois temas): adicionado comentário individual para cada alternativa, justificando por que está certa ou errada, com base na explicacao geral e nas referencias já existentes na questao. Nenhum fato clinico novo foi introduzido alem do ja respaldado pela questao. Checagem de proporcao de tamanho (correta <= 1,25x a maior errada) e de ausencia de referencia posicional feitas antes da aplicacao. estadoEditorial mantido em \"pendente_revisao_conteudo\" (ja estava nesse estado antes desta edicao, nao alterado por ela).",
+      "questaoId": "espirometria-17",
+      "usoDeIA": "geracao_de_conteudo_editorial_pendente_validacao_humana",
+      "responsavel": "Vinicius Kato"
+    },
+    {
+      "data": "2026-09-04",
+      "tipo": "melhoria_item",
+      "camposAlterados": [
+        "explicacaoPorAlternativa"
+      ],
+      "motivo": "Lote de explicação por alternativa (Pneumologia, tema \"Espirometria e Função Pulmonar\", 51 questões no total entre os dois temas): adicionado comentário individual para cada alternativa, justificando por que está certa ou errada, com base na explicacao geral e nas referencias já existentes na questao. Nenhum fato clinico novo foi introduzido alem do ja respaldado pela questao. Checagem de proporcao de tamanho (correta <= 1,25x a maior errada) e de ausencia de referencia posicional feitas antes da aplicacao. estadoEditorial mantido em \"pendente_revisao_conteudo\" (ja estava nesse estado antes desta edicao, nao alterado por ela).",
+      "questaoId": "espirometria-18",
+      "usoDeIA": "geracao_de_conteudo_editorial_pendente_validacao_humana",
+      "responsavel": "Vinicius Kato"
+    },
+    {
+      "data": "2026-09-04",
+      "tipo": "melhoria_item",
+      "camposAlterados": [
+        "explicacaoPorAlternativa"
+      ],
+      "motivo": "Lote de explicação por alternativa (Pneumologia, tema \"Espirometria e Função Pulmonar\", 51 questões no total entre os dois temas): adicionado comentário individual para cada alternativa, justificando por que está certa ou errada, com base na explicacao geral e nas referencias já existentes na questao. Nenhum fato clinico novo foi introduzido alem do ja respaldado pela questao. Checagem de proporcao de tamanho (correta <= 1,25x a maior errada) e de ausencia de referencia posicional feitas antes da aplicacao. estadoEditorial mantido em \"pendente_revisao_conteudo\" (ja estava nesse estado antes desta edicao, nao alterado por ela).",
+      "questaoId": "espirometria-19",
+      "usoDeIA": "geracao_de_conteudo_editorial_pendente_validacao_humana",
+      "responsavel": "Vinicius Kato"
+    },
+    {
+      "data": "2026-09-04",
+      "tipo": "melhoria_item",
+      "camposAlterados": [
+        "explicacaoPorAlternativa"
+      ],
+      "motivo": "Lote de explicação por alternativa (Pneumologia, tema \"Espirometria e Função Pulmonar\", 51 questões no total entre os dois temas): adicionado comentário individual para cada alternativa, justificando por que está certa ou errada, com base na explicacao geral e nas referencias já existentes na questao. Nenhum fato clinico novo foi introduzido alem do ja respaldado pela questao. Checagem de proporcao de tamanho (correta <= 1,25x a maior errada) e de ausencia de referencia posicional feitas antes da aplicacao. estadoEditorial mantido em \"pendente_revisao_conteudo\" (ja estava nesse estado antes desta edicao, nao alterado por ela).",
+      "questaoId": "espirometria-20",
+      "usoDeIA": "geracao_de_conteudo_editorial_pendente_validacao_humana",
+      "responsavel": "Vinicius Kato"
+    },
+    {
+      "data": "2026-09-04",
+      "tipo": "melhoria_item",
+      "camposAlterados": [
+        "explicacaoPorAlternativa"
+      ],
+      "motivo": "Lote de explicação por alternativa (Pneumologia, tema \"Espirometria e Função Pulmonar\", 51 questões no total entre os dois temas): adicionado comentário individual para cada alternativa, justificando por que está certa ou errada, com base na explicacao geral e nas referencias já existentes na questao. Nenhum fato clinico novo foi introduzido alem do ja respaldado pela questao. Checagem de proporcao de tamanho (correta <= 1,25x a maior errada) e de ausencia de referencia posicional feitas antes da aplicacao. estadoEditorial mantido em \"pendente_revisao_conteudo\" (ja estava nesse estado antes desta edicao, nao alterado por ela).",
+      "questaoId": "espirometria-21",
+      "usoDeIA": "geracao_de_conteudo_editorial_pendente_validacao_humana",
+      "responsavel": "Vinicius Kato"
+    },
+    {
+      "data": "2026-09-04",
+      "tipo": "melhoria_item",
+      "camposAlterados": [
+        "explicacaoPorAlternativa"
+      ],
+      "motivo": "Lote de explicação por alternativa (Pneumologia, tema \"Espirometria e Função Pulmonar\", 51 questões no total entre os dois temas): adicionado comentário individual para cada alternativa, justificando por que está certa ou errada, com base na explicacao geral e nas referencias já existentes na questao. Nenhum fato clinico novo foi introduzido alem do ja respaldado pela questao. Checagem de proporcao de tamanho (correta <= 1,25x a maior errada) e de ausencia de referencia posicional feitas antes da aplicacao. estadoEditorial mantido em \"pendente_revisao_conteudo\" (ja estava nesse estado antes desta edicao, nao alterado por ela).",
+      "questaoId": "espirometria-22",
+      "usoDeIA": "geracao_de_conteudo_editorial_pendente_validacao_humana",
+      "responsavel": "Vinicius Kato"
+    },
+    {
+      "data": "2026-09-04",
+      "tipo": "melhoria_item",
+      "camposAlterados": [
+        "explicacaoPorAlternativa"
+      ],
+      "motivo": "Lote de explicação por alternativa (Pneumologia, tema \"Espirometria e Função Pulmonar\", 51 questões no total entre os dois temas): adicionado comentário individual para cada alternativa, justificando por que está certa ou errada, com base na explicacao geral e nas referencias já existentes na questao. Nenhum fato clinico novo foi introduzido alem do ja respaldado pela questao. Checagem de proporcao de tamanho (correta <= 1,25x a maior errada) e de ausencia de referencia posicional feitas antes da aplicacao. estadoEditorial mantido em \"pendente_revisao_conteudo\" (ja estava nesse estado antes desta edicao, nao alterado por ela).",
+      "questaoId": "espirometria-23",
+      "usoDeIA": "geracao_de_conteudo_editorial_pendente_validacao_humana",
+      "responsavel": "Vinicius Kato"
+    },
+    {
+      "data": "2026-09-04",
+      "tipo": "melhoria_item",
+      "camposAlterados": [
+        "explicacaoPorAlternativa"
+      ],
+      "motivo": "Lote de explicação por alternativa (Pneumologia, tema \"Espirometria e Função Pulmonar\", 51 questões no total entre os dois temas): adicionado comentário individual para cada alternativa, justificando por que está certa ou errada, com base na explicacao geral e nas referencias já existentes na questao. Nenhum fato clinico novo foi introduzido alem do ja respaldado pela questao. Checagem de proporcao de tamanho (correta <= 1,25x a maior errada) e de ausencia de referencia posicional feitas antes da aplicacao. estadoEditorial mantido em \"pendente_revisao_conteudo\" (ja estava nesse estado antes desta edicao, nao alterado por ela).",
+      "questaoId": "espirometria-24",
+      "usoDeIA": "geracao_de_conteudo_editorial_pendente_validacao_humana",
+      "responsavel": "Vinicius Kato"
+    },
+    {
+      "data": "2026-09-04",
+      "tipo": "melhoria_item",
+      "camposAlterados": [
+        "explicacaoPorAlternativa"
+      ],
+      "motivo": "Lote de explicação por alternativa (Pneumologia, tema \"Espirometria e Função Pulmonar\", 51 questões no total entre os dois temas): adicionado comentário individual para cada alternativa, justificando por que está certa ou errada, com base na explicacao geral e nas referencias já existentes na questao. Nenhum fato clinico novo foi introduzido alem do ja respaldado pela questao. Checagem de proporcao de tamanho (correta <= 1,25x a maior errada) e de ausencia de referencia posicional feitas antes da aplicacao. estadoEditorial mantido em \"pendente_revisao_conteudo\" (ja estava nesse estado antes desta edicao, nao alterado por ela).",
+      "questaoId": "espirometria-25",
+      "usoDeIA": "geracao_de_conteudo_editorial_pendente_validacao_humana",
+      "responsavel": "Vinicius Kato"
+    },
+    {
+      "data": "2026-09-04",
+      "tipo": "melhoria_item",
+      "camposAlterados": [
+        "explicacaoPorAlternativa"
+      ],
+      "motivo": "Lote de explicação por alternativa (Pneumologia, tema \"Espirometria e Função Pulmonar\", 51 questões no total entre os dois temas): adicionado comentário individual para cada alternativa, justificando por que está certa ou errada, com base na explicacao geral e nas referencias já existentes na questao. Nenhum fato clinico novo foi introduzido alem do ja respaldado pela questao. Checagem de proporcao de tamanho (correta <= 1,25x a maior errada) e de ausencia de referencia posicional feitas antes da aplicacao. estadoEditorial mantido em \"pendente_revisao_conteudo\" (ja estava nesse estado antes desta edicao, nao alterado por ela).",
+      "questaoId": "espirometria-26",
+      "usoDeIA": "geracao_de_conteudo_editorial_pendente_validacao_humana",
+      "responsavel": "Vinicius Kato"
+    },
+    {
+      "data": "2026-09-04",
+      "tipo": "melhoria_item",
+      "camposAlterados": [
+        "explicacaoPorAlternativa"
+      ],
+      "motivo": "Lote de explicação por alternativa (Pneumologia, tema \"Espirometria e Função Pulmonar\", 51 questões no total entre os dois temas): adicionado comentário individual para cada alternativa, justificando por que está certa ou errada, com base na explicacao geral e nas referencias já existentes na questao. Nenhum fato clinico novo foi introduzido alem do ja respaldado pela questao. Checagem de proporcao de tamanho (correta <= 1,25x a maior errada) e de ausencia de referencia posicional feitas antes da aplicacao. estadoEditorial mantido em \"pendente_revisao_conteudo\" (ja estava nesse estado antes desta edicao, nao alterado por ela).",
+      "questaoId": "espirometria-27",
+      "usoDeIA": "geracao_de_conteudo_editorial_pendente_validacao_humana",
+      "responsavel": "Vinicius Kato"
+    },
+    {
+      "data": "2026-09-04",
+      "tipo": "melhoria_item",
+      "camposAlterados": [
+        "explicacaoPorAlternativa"
+      ],
+      "motivo": "Lote de explicação por alternativa (Infectologia, tema \"Endocardite Infecciosa\", parte 1 de 2 - endocardite-01 a 26): adicionado comentário individual para cada alternativa, justificando por que está certa ou errada, com base na explicacao geral e nas referencias já existentes na questao. Nenhum fato clinico novo foi introduzido alem do ja respaldado pela questao. Checagem de proporcao de tamanho (correta <= 1,25x a maior errada) e de ausencia de referencia posicional feitas antes da aplicacao. estadoEditorial mantido em \"aprovada\" (ja estava nesse estado antes desta edicao, nao alterado por ela).",
+      "questaoId": "endocardite-01",
+      "usoDeIA": "geracao_de_conteudo_editorial_pendente_validacao_humana",
+      "responsavel": "Vinicius Kato"
+    },
+    {
+      "data": "2026-09-04",
+      "tipo": "melhoria_item",
+      "camposAlterados": [
+        "explicacaoPorAlternativa"
+      ],
+      "motivo": "Lote de explicação por alternativa (Infectologia, tema \"Endocardite Infecciosa\", parte 1 de 2 - endocardite-01 a 26): adicionado comentário individual para cada alternativa, justificando por que está certa ou errada, com base na explicacao geral e nas referencias já existentes na questao. Nenhum fato clinico novo foi introduzido alem do ja respaldado pela questao. Checagem de proporcao de tamanho (correta <= 1,25x a maior errada) e de ausencia de referencia posicional feitas antes da aplicacao. estadoEditorial mantido em \"aprovada\" (ja estava nesse estado antes desta edicao, nao alterado por ela).",
+      "questaoId": "endocardite-02",
+      "usoDeIA": "geracao_de_conteudo_editorial_pendente_validacao_humana",
+      "responsavel": "Vinicius Kato"
+    },
+    {
+      "data": "2026-09-04",
+      "tipo": "melhoria_item",
+      "camposAlterados": [
+        "explicacaoPorAlternativa"
+      ],
+      "motivo": "Lote de explicação por alternativa (Infectologia, tema \"Endocardite Infecciosa\", parte 1 de 2 - endocardite-01 a 26): adicionado comentário individual para cada alternativa, justificando por que está certa ou errada, com base na explicacao geral e nas referencias já existentes na questao. Nenhum fato clinico novo foi introduzido alem do ja respaldado pela questao. Checagem de proporcao de tamanho (correta <= 1,25x a maior errada) e de ausencia de referencia posicional feitas antes da aplicacao. estadoEditorial mantido em \"aprovada\" (ja estava nesse estado antes desta edicao, nao alterado por ela).",
+      "questaoId": "endocardite-03",
+      "usoDeIA": "geracao_de_conteudo_editorial_pendente_validacao_humana",
+      "responsavel": "Vinicius Kato"
+    },
+    {
+      "data": "2026-09-04",
+      "tipo": "melhoria_item",
+      "camposAlterados": [
+        "explicacaoPorAlternativa"
+      ],
+      "motivo": "Lote de explicação por alternativa (Infectologia, tema \"Endocardite Infecciosa\", parte 1 de 2 - endocardite-01 a 26): adicionado comentário individual para cada alternativa, justificando por que está certa ou errada, com base na explicacao geral e nas referencias já existentes na questao. Nenhum fato clinico novo foi introduzido alem do ja respaldado pela questao. Checagem de proporcao de tamanho (correta <= 1,25x a maior errada) e de ausencia de referencia posicional feitas antes da aplicacao. estadoEditorial mantido em \"aprovada\" (ja estava nesse estado antes desta edicao, nao alterado por ela).",
+      "questaoId": "endocardite-04",
+      "usoDeIA": "geracao_de_conteudo_editorial_pendente_validacao_humana",
+      "responsavel": "Vinicius Kato"
+    },
+    {
+      "data": "2026-09-04",
+      "tipo": "melhoria_item",
+      "camposAlterados": [
+        "explicacaoPorAlternativa"
+      ],
+      "motivo": "Lote de explicação por alternativa (Infectologia, tema \"Endocardite Infecciosa\", parte 1 de 2 - endocardite-01 a 26): adicionado comentário individual para cada alternativa, justificando por que está certa ou errada, com base na explicacao geral e nas referencias já existentes na questao. Nenhum fato clinico novo foi introduzido alem do ja respaldado pela questao. Checagem de proporcao de tamanho (correta <= 1,25x a maior errada) e de ausencia de referencia posicional feitas antes da aplicacao. estadoEditorial mantido em \"aprovada\" (ja estava nesse estado antes desta edicao, nao alterado por ela).",
+      "questaoId": "endocardite-05",
+      "usoDeIA": "geracao_de_conteudo_editorial_pendente_validacao_humana",
+      "responsavel": "Vinicius Kato"
+    },
+    {
+      "data": "2026-09-04",
+      "tipo": "melhoria_item",
+      "camposAlterados": [
+        "explicacaoPorAlternativa"
+      ],
+      "motivo": "Lote de explicação por alternativa (Infectologia, tema \"Endocardite Infecciosa\", parte 1 de 2 - endocardite-01 a 26): adicionado comentário individual para cada alternativa, justificando por que está certa ou errada, com base na explicacao geral e nas referencias já existentes na questao. Nenhum fato clinico novo foi introduzido alem do ja respaldado pela questao. Checagem de proporcao de tamanho (correta <= 1,25x a maior errada) e de ausencia de referencia posicional feitas antes da aplicacao. estadoEditorial mantido em \"aprovada\" (ja estava nesse estado antes desta edicao, nao alterado por ela).",
+      "questaoId": "endocardite-06",
+      "usoDeIA": "geracao_de_conteudo_editorial_pendente_validacao_humana",
+      "responsavel": "Vinicius Kato"
+    },
+    {
+      "data": "2026-09-04",
+      "tipo": "melhoria_item",
+      "camposAlterados": [
+        "explicacaoPorAlternativa"
+      ],
+      "motivo": "Lote de explicação por alternativa (Infectologia, tema \"Endocardite Infecciosa\", parte 1 de 2 - endocardite-01 a 26): adicionado comentário individual para cada alternativa, justificando por que está certa ou errada, com base na explicacao geral e nas referencias já existentes na questao. Nenhum fato clinico novo foi introduzido alem do ja respaldado pela questao. Checagem de proporcao de tamanho (correta <= 1,25x a maior errada) e de ausencia de referencia posicional feitas antes da aplicacao. estadoEditorial mantido em \"aprovada\" (ja estava nesse estado antes desta edicao, nao alterado por ela).",
+      "questaoId": "endocardite-07",
+      "usoDeIA": "geracao_de_conteudo_editorial_pendente_validacao_humana",
+      "responsavel": "Vinicius Kato"
+    },
+    {
+      "data": "2026-09-04",
+      "tipo": "melhoria_item",
+      "camposAlterados": [
+        "explicacaoPorAlternativa"
+      ],
+      "motivo": "Lote de explicação por alternativa (Infectologia, tema \"Endocardite Infecciosa\", parte 1 de 2 - endocardite-01 a 26): adicionado comentário individual para cada alternativa, justificando por que está certa ou errada, com base na explicacao geral e nas referencias já existentes na questao. Nenhum fato clinico novo foi introduzido alem do ja respaldado pela questao. Checagem de proporcao de tamanho (correta <= 1,25x a maior errada) e de ausencia de referencia posicional feitas antes da aplicacao. estadoEditorial mantido em \"aprovada\" (ja estava nesse estado antes desta edicao, nao alterado por ela).",
+      "questaoId": "endocardite-08",
+      "usoDeIA": "geracao_de_conteudo_editorial_pendente_validacao_humana",
+      "responsavel": "Vinicius Kato"
+    },
+    {
+      "data": "2026-09-04",
+      "tipo": "melhoria_item",
+      "camposAlterados": [
+        "explicacaoPorAlternativa"
+      ],
+      "motivo": "Lote de explicação por alternativa (Infectologia, tema \"Endocardite Infecciosa\", parte 1 de 2 - endocardite-01 a 26): adicionado comentário individual para cada alternativa, justificando por que está certa ou errada, com base na explicacao geral e nas referencias já existentes na questao. Nenhum fato clinico novo foi introduzido alem do ja respaldado pela questao. Checagem de proporcao de tamanho (correta <= 1,25x a maior errada) e de ausencia de referencia posicional feitas antes da aplicacao. estadoEditorial mantido em \"aprovada\" (ja estava nesse estado antes desta edicao, nao alterado por ela).",
+      "questaoId": "endocardite-09",
+      "usoDeIA": "geracao_de_conteudo_editorial_pendente_validacao_humana",
+      "responsavel": "Vinicius Kato"
+    },
+    {
+      "data": "2026-09-04",
+      "tipo": "melhoria_item",
+      "camposAlterados": [
+        "explicacaoPorAlternativa"
+      ],
+      "motivo": "Lote de explicação por alternativa (Infectologia, tema \"Endocardite Infecciosa\", parte 1 de 2 - endocardite-01 a 26): adicionado comentário individual para cada alternativa, justificando por que está certa ou errada, com base na explicacao geral e nas referencias já existentes na questao. Nenhum fato clinico novo foi introduzido alem do ja respaldado pela questao. Checagem de proporcao de tamanho (correta <= 1,25x a maior errada) e de ausencia de referencia posicional feitas antes da aplicacao. estadoEditorial mantido em \"aprovada\" (ja estava nesse estado antes desta edicao, nao alterado por ela).",
+      "questaoId": "endocardite-10",
+      "usoDeIA": "geracao_de_conteudo_editorial_pendente_validacao_humana",
+      "responsavel": "Vinicius Kato"
+    },
+    {
+      "data": "2026-09-04",
+      "tipo": "melhoria_item",
+      "camposAlterados": [
+        "explicacaoPorAlternativa"
+      ],
+      "motivo": "Lote de explicação por alternativa (Infectologia, tema \"Endocardite Infecciosa\", parte 1 de 2 - endocardite-01 a 26): adicionado comentário individual para cada alternativa, justificando por que está certa ou errada, com base na explicacao geral e nas referencias já existentes na questao. Nenhum fato clinico novo foi introduzido alem do ja respaldado pela questao. Checagem de proporcao de tamanho (correta <= 1,25x a maior errada) e de ausencia de referencia posicional feitas antes da aplicacao. estadoEditorial mantido em \"aprovada\" (ja estava nesse estado antes desta edicao, nao alterado por ela).",
+      "questaoId": "endocardite-11",
+      "usoDeIA": "geracao_de_conteudo_editorial_pendente_validacao_humana",
+      "responsavel": "Vinicius Kato"
+    },
+    {
+      "data": "2026-09-04",
+      "tipo": "melhoria_item",
+      "camposAlterados": [
+        "explicacaoPorAlternativa"
+      ],
+      "motivo": "Lote de explicação por alternativa (Infectologia, tema \"Endocardite Infecciosa\", parte 1 de 2 - endocardite-01 a 26): adicionado comentário individual para cada alternativa, justificando por que está certa ou errada, com base na explicacao geral e nas referencias já existentes na questao. Nenhum fato clinico novo foi introduzido alem do ja respaldado pela questao. Checagem de proporcao de tamanho (correta <= 1,25x a maior errada) e de ausencia de referencia posicional feitas antes da aplicacao. estadoEditorial mantido em \"aprovada\" (ja estava nesse estado antes desta edicao, nao alterado por ela).",
+      "questaoId": "endocardite-12",
+      "usoDeIA": "geracao_de_conteudo_editorial_pendente_validacao_humana",
+      "responsavel": "Vinicius Kato"
+    },
+    {
+      "data": "2026-09-04",
+      "tipo": "melhoria_item",
+      "camposAlterados": [
+        "explicacaoPorAlternativa"
+      ],
+      "motivo": "Lote de explicação por alternativa (Infectologia, tema \"Endocardite Infecciosa\", parte 1 de 2 - endocardite-01 a 26): adicionado comentário individual para cada alternativa, justificando por que está certa ou errada, com base na explicacao geral e nas referencias já existentes na questao. Nenhum fato clinico novo foi introduzido alem do ja respaldado pela questao. Checagem de proporcao de tamanho (correta <= 1,25x a maior errada) e de ausencia de referencia posicional feitas antes da aplicacao. estadoEditorial mantido em \"aprovada\" (ja estava nesse estado antes desta edicao, nao alterado por ela).",
+      "questaoId": "endocardite-13",
+      "usoDeIA": "geracao_de_conteudo_editorial_pendente_validacao_humana",
+      "responsavel": "Vinicius Kato"
+    },
+    {
+      "data": "2026-09-04",
+      "tipo": "melhoria_item",
+      "camposAlterados": [
+        "explicacaoPorAlternativa"
+      ],
+      "motivo": "Lote de explicação por alternativa (Infectologia, tema \"Endocardite Infecciosa\", parte 1 de 2 - endocardite-01 a 26): adicionado comentário individual para cada alternativa, justificando por que está certa ou errada, com base na explicacao geral e nas referencias já existentes na questao. Nenhum fato clinico novo foi introduzido alem do ja respaldado pela questao. Checagem de proporcao de tamanho (correta <= 1,25x a maior errada) e de ausencia de referencia posicional feitas antes da aplicacao. estadoEditorial mantido em \"aprovada\" (ja estava nesse estado antes desta edicao, nao alterado por ela).",
+      "questaoId": "endocardite-14",
+      "usoDeIA": "geracao_de_conteudo_editorial_pendente_validacao_humana",
+      "responsavel": "Vinicius Kato"
+    },
+    {
+      "data": "2026-09-04",
+      "tipo": "melhoria_item",
+      "camposAlterados": [
+        "explicacaoPorAlternativa"
+      ],
+      "motivo": "Lote de explicação por alternativa (Infectologia, tema \"Endocardite Infecciosa\", parte 1 de 2 - endocardite-01 a 26): adicionado comentário individual para cada alternativa, justificando por que está certa ou errada, com base na explicacao geral e nas referencias já existentes na questao. Nenhum fato clinico novo foi introduzido alem do ja respaldado pela questao. Checagem de proporcao de tamanho (correta <= 1,25x a maior errada) e de ausencia de referencia posicional feitas antes da aplicacao. estadoEditorial mantido em \"aprovada\" (ja estava nesse estado antes desta edicao, nao alterado por ela).",
+      "questaoId": "endocardite-15",
+      "usoDeIA": "geracao_de_conteudo_editorial_pendente_validacao_humana",
+      "responsavel": "Vinicius Kato"
+    },
+    {
+      "data": "2026-09-04",
+      "tipo": "melhoria_item",
+      "camposAlterados": [
+        "explicacaoPorAlternativa"
+      ],
+      "motivo": "Lote de explicação por alternativa (Infectologia, tema \"Endocardite Infecciosa\", parte 1 de 2 - endocardite-01 a 26): adicionado comentário individual para cada alternativa, justificando por que está certa ou errada, com base na explicacao geral e nas referencias já existentes na questao. Nenhum fato clinico novo foi introduzido alem do ja respaldado pela questao. Checagem de proporcao de tamanho (correta <= 1,25x a maior errada) e de ausencia de referencia posicional feitas antes da aplicacao. estadoEditorial mantido em \"aprovada\" (ja estava nesse estado antes desta edicao, nao alterado por ela).",
+      "questaoId": "endocardite-16",
+      "usoDeIA": "geracao_de_conteudo_editorial_pendente_validacao_humana",
+      "responsavel": "Vinicius Kato"
+    },
+    {
+      "data": "2026-09-04",
+      "tipo": "melhoria_item",
+      "camposAlterados": [
+        "explicacaoPorAlternativa"
+      ],
+      "motivo": "Lote de explicação por alternativa (Infectologia, tema \"Endocardite Infecciosa\", parte 1 de 2 - endocardite-01 a 26): adicionado comentário individual para cada alternativa, justificando por que está certa ou errada, com base na explicacao geral e nas referencias já existentes na questao. Nenhum fato clinico novo foi introduzido alem do ja respaldado pela questao. Checagem de proporcao de tamanho (correta <= 1,25x a maior errada) e de ausencia de referencia posicional feitas antes da aplicacao. estadoEditorial mantido em \"aprovada\" (ja estava nesse estado antes desta edicao, nao alterado por ela).",
+      "questaoId": "endocardite-17",
+      "usoDeIA": "geracao_de_conteudo_editorial_pendente_validacao_humana",
+      "responsavel": "Vinicius Kato"
+    },
+    {
+      "data": "2026-09-04",
+      "tipo": "melhoria_item",
+      "camposAlterados": [
+        "explicacaoPorAlternativa"
+      ],
+      "motivo": "Lote de explicação por alternativa (Infectologia, tema \"Endocardite Infecciosa\", parte 1 de 2 - endocardite-01 a 26): adicionado comentário individual para cada alternativa, justificando por que está certa ou errada, com base na explicacao geral e nas referencias já existentes na questao. Nenhum fato clinico novo foi introduzido alem do ja respaldado pela questao. Checagem de proporcao de tamanho (correta <= 1,25x a maior errada) e de ausencia de referencia posicional feitas antes da aplicacao. estadoEditorial mantido em \"aprovada\" (ja estava nesse estado antes desta edicao, nao alterado por ela).",
+      "questaoId": "endocardite-18",
+      "usoDeIA": "geracao_de_conteudo_editorial_pendente_validacao_humana",
+      "responsavel": "Vinicius Kato"
+    },
+    {
+      "data": "2026-09-04",
+      "tipo": "melhoria_item",
+      "camposAlterados": [
+        "explicacaoPorAlternativa"
+      ],
+      "motivo": "Lote de explicação por alternativa (Infectologia, tema \"Endocardite Infecciosa\", parte 1 de 2 - endocardite-01 a 26): adicionado comentário individual para cada alternativa, justificando por que está certa ou errada, com base na explicacao geral e nas referencias já existentes na questao. Nenhum fato clinico novo foi introduzido alem do ja respaldado pela questao. Checagem de proporcao de tamanho (correta <= 1,25x a maior errada) e de ausencia de referencia posicional feitas antes da aplicacao. estadoEditorial mantido em \"aprovada\" (ja estava nesse estado antes desta edicao, nao alterado por ela).",
+      "questaoId": "endocardite-19",
+      "usoDeIA": "geracao_de_conteudo_editorial_pendente_validacao_humana",
+      "responsavel": "Vinicius Kato"
+    },
+    {
+      "data": "2026-09-04",
+      "tipo": "melhoria_item",
+      "camposAlterados": [
+        "explicacaoPorAlternativa"
+      ],
+      "motivo": "Lote de explicação por alternativa (Infectologia, tema \"Endocardite Infecciosa\", parte 1 de 2 - endocardite-01 a 26): adicionado comentário individual para cada alternativa, justificando por que está certa ou errada, com base na explicacao geral e nas referencias já existentes na questao. Nenhum fato clinico novo foi introduzido alem do ja respaldado pela questao. Checagem de proporcao de tamanho (correta <= 1,25x a maior errada) e de ausencia de referencia posicional feitas antes da aplicacao. estadoEditorial mantido em \"aprovada\" (ja estava nesse estado antes desta edicao, nao alterado por ela).",
+      "questaoId": "endocardite-20",
+      "usoDeIA": "geracao_de_conteudo_editorial_pendente_validacao_humana",
+      "responsavel": "Vinicius Kato"
+    },
+    {
+      "data": "2026-09-04",
+      "tipo": "melhoria_item",
+      "camposAlterados": [
+        "explicacaoPorAlternativa"
+      ],
+      "motivo": "Lote de explicação por alternativa (Infectologia, tema \"Endocardite Infecciosa\", parte 1 de 2 - endocardite-01 a 26): adicionado comentário individual para cada alternativa, justificando por que está certa ou errada, com base na explicacao geral e nas referencias já existentes na questao. Nenhum fato clinico novo foi introduzido alem do ja respaldado pela questao. Checagem de proporcao de tamanho (correta <= 1,25x a maior errada) e de ausencia de referencia posicional feitas antes da aplicacao. estadoEditorial mantido em \"aprovada\" (ja estava nesse estado antes desta edicao, nao alterado por ela).",
+      "questaoId": "endocardite-21",
+      "usoDeIA": "geracao_de_conteudo_editorial_pendente_validacao_humana",
+      "responsavel": "Vinicius Kato"
+    },
+    {
+      "data": "2026-09-04",
+      "tipo": "melhoria_item",
+      "camposAlterados": [
+        "explicacaoPorAlternativa"
+      ],
+      "motivo": "Lote de explicação por alternativa (Infectologia, tema \"Endocardite Infecciosa\", parte 1 de 2 - endocardite-01 a 26): adicionado comentário individual para cada alternativa, justificando por que está certa ou errada, com base na explicacao geral e nas referencias já existentes na questao. Nenhum fato clinico novo foi introduzido alem do ja respaldado pela questao. Checagem de proporcao de tamanho (correta <= 1,25x a maior errada) e de ausencia de referencia posicional feitas antes da aplicacao. estadoEditorial mantido em \"aprovada\" (ja estava nesse estado antes desta edicao, nao alterado por ela).",
+      "questaoId": "endocardite-22",
+      "usoDeIA": "geracao_de_conteudo_editorial_pendente_validacao_humana",
+      "responsavel": "Vinicius Kato"
+    },
+    {
+      "data": "2026-09-04",
+      "tipo": "melhoria_item",
+      "camposAlterados": [
+        "explicacaoPorAlternativa"
+      ],
+      "motivo": "Lote de explicação por alternativa (Infectologia, tema \"Endocardite Infecciosa\", parte 1 de 2 - endocardite-01 a 26): adicionado comentário individual para cada alternativa, justificando por que está certa ou errada, com base na explicacao geral e nas referencias já existentes na questao. Nenhum fato clinico novo foi introduzido alem do ja respaldado pela questao. Checagem de proporcao de tamanho (correta <= 1,25x a maior errada) e de ausencia de referencia posicional feitas antes da aplicacao. estadoEditorial mantido em \"aprovada\" (ja estava nesse estado antes desta edicao, nao alterado por ela).",
+      "questaoId": "endocardite-23",
+      "usoDeIA": "geracao_de_conteudo_editorial_pendente_validacao_humana",
+      "responsavel": "Vinicius Kato"
+    },
+    {
+      "data": "2026-09-04",
+      "tipo": "melhoria_item",
+      "camposAlterados": [
+        "explicacaoPorAlternativa"
+      ],
+      "motivo": "Lote de explicação por alternativa (Infectologia, tema \"Endocardite Infecciosa\", parte 1 de 2 - endocardite-01 a 26): adicionado comentário individual para cada alternativa, justificando por que está certa ou errada, com base na explicacao geral e nas referencias já existentes na questao. Nenhum fato clinico novo foi introduzido alem do ja respaldado pela questao. Checagem de proporcao de tamanho (correta <= 1,25x a maior errada) e de ausencia de referencia posicional feitas antes da aplicacao. estadoEditorial mantido em \"aprovada\" (ja estava nesse estado antes desta edicao, nao alterado por ela).",
+      "questaoId": "endocardite-24",
+      "usoDeIA": "geracao_de_conteudo_editorial_pendente_validacao_humana",
+      "responsavel": "Vinicius Kato"
+    },
+    {
+      "data": "2026-09-04",
+      "tipo": "melhoria_item",
+      "camposAlterados": [
+        "explicacaoPorAlternativa"
+      ],
+      "motivo": "Lote de explicação por alternativa (Infectologia, tema \"Endocardite Infecciosa\", parte 1 de 2 - endocardite-01 a 26): adicionado comentário individual para cada alternativa, justificando por que está certa ou errada, com base na explicacao geral e nas referencias já existentes na questao. Nenhum fato clinico novo foi introduzido alem do ja respaldado pela questao. Checagem de proporcao de tamanho (correta <= 1,25x a maior errada) e de ausencia de referencia posicional feitas antes da aplicacao. estadoEditorial mantido em \"aprovada\" (ja estava nesse estado antes desta edicao, nao alterado por ela).",
+      "questaoId": "endocardite-25",
+      "usoDeIA": "geracao_de_conteudo_editorial_pendente_validacao_humana",
+      "responsavel": "Vinicius Kato"
+    },
+    {
+      "data": "2026-09-04",
+      "tipo": "melhoria_item",
+      "camposAlterados": [
+        "explicacaoPorAlternativa"
+      ],
+      "motivo": "Lote de explicação por alternativa (Infectologia, tema \"Endocardite Infecciosa\", parte 1 de 2 - endocardite-01 a 26): adicionado comentário individual para cada alternativa, justificando por que está certa ou errada, com base na explicacao geral e nas referencias já existentes na questao. Nenhum fato clinico novo foi introduzido alem do ja respaldado pela questao. Checagem de proporcao de tamanho (correta <= 1,25x a maior errada) e de ausencia de referencia posicional feitas antes da aplicacao. estadoEditorial mantido em \"aprovada\" (ja estava nesse estado antes desta edicao, nao alterado por ela).",
+      "questaoId": "endocardite-26",
+      "usoDeIA": "geracao_de_conteudo_editorial_pendente_validacao_humana",
+      "responsavel": "Vinicius Kato"
+    },
+    {
+      "data": "2026-09-04",
+      "tipo": "melhoria_item",
+      "camposAlterados": [
+        "explicacaoPorAlternativa"
+      ],
+      "motivo": "Lote de explicação por alternativa (Infectologia, tema \"Endocardite Infecciosa\", parte 2 de 2 - endocardite-27 a 52): adicionado comentário individual para cada alternativa, com base na explicacao geral e nas referencias já existentes na questao. Nenhum fato clinico novo foi introduzido alem do ja respaldado pela questao. Nota: a primeira geração deste lote (mesmas 26 questões) foi rejeitada por reescrever/parafrasear as alternativas, causando desalinhamento entre indice e conteudo real em 16/26 questoes; regenerada com prompt reforcado exigindo correspondencia literal de indice/texto, validada 26/26 antes de aplicar. Checagem de proporcao de tamanho e ausencia de referencia posicional feitas antes da aplicacao. estadoEditorial mantido em \"aprovada\" (ja estava nesse estado antes desta edicao, nao alterado por ela).",
+      "questaoId": "endocardite-27",
+      "usoDeIA": "geracao_de_conteudo_editorial_pendente_validacao_humana",
+      "responsavel": "Vinicius Kato"
+    },
+    {
+      "data": "2026-09-04",
+      "tipo": "melhoria_item",
+      "camposAlterados": [
+        "explicacaoPorAlternativa"
+      ],
+      "motivo": "Lote de explicação por alternativa (Infectologia, tema \"Endocardite Infecciosa\", parte 2 de 2 - endocardite-27 a 52): adicionado comentário individual para cada alternativa, com base na explicacao geral e nas referencias já existentes na questao. Nenhum fato clinico novo foi introduzido alem do ja respaldado pela questao. Nota: a primeira geração deste lote (mesmas 26 questões) foi rejeitada por reescrever/parafrasear as alternativas, causando desalinhamento entre indice e conteudo real em 16/26 questoes; regenerada com prompt reforcado exigindo correspondencia literal de indice/texto, validada 26/26 antes de aplicar. Checagem de proporcao de tamanho e ausencia de referencia posicional feitas antes da aplicacao. estadoEditorial mantido em \"aprovada\" (ja estava nesse estado antes desta edicao, nao alterado por ela).",
+      "questaoId": "endocardite-28",
+      "usoDeIA": "geracao_de_conteudo_editorial_pendente_validacao_humana",
+      "responsavel": "Vinicius Kato"
+    },
+    {
+      "data": "2026-09-04",
+      "tipo": "melhoria_item",
+      "camposAlterados": [
+        "explicacaoPorAlternativa"
+      ],
+      "motivo": "Lote de explicação por alternativa (Infectologia, tema \"Endocardite Infecciosa\", parte 2 de 2 - endocardite-27 a 52): adicionado comentário individual para cada alternativa, com base na explicacao geral e nas referencias já existentes na questao. Nenhum fato clinico novo foi introduzido alem do ja respaldado pela questao. Nota: a primeira geração deste lote (mesmas 26 questões) foi rejeitada por reescrever/parafrasear as alternativas, causando desalinhamento entre indice e conteudo real em 16/26 questoes; regenerada com prompt reforcado exigindo correspondencia literal de indice/texto, validada 26/26 antes de aplicar. Checagem de proporcao de tamanho e ausencia de referencia posicional feitas antes da aplicacao. estadoEditorial mantido em \"aprovada\" (ja estava nesse estado antes desta edicao, nao alterado por ela).",
+      "questaoId": "endocardite-29",
+      "usoDeIA": "geracao_de_conteudo_editorial_pendente_validacao_humana",
+      "responsavel": "Vinicius Kato"
+    },
+    {
+      "data": "2026-09-04",
+      "tipo": "melhoria_item",
+      "camposAlterados": [
+        "explicacaoPorAlternativa"
+      ],
+      "motivo": "Lote de explicação por alternativa (Infectologia, tema \"Endocardite Infecciosa\", parte 2 de 2 - endocardite-27 a 52): adicionado comentário individual para cada alternativa, com base na explicacao geral e nas referencias já existentes na questao. Nenhum fato clinico novo foi introduzido alem do ja respaldado pela questao. Nota: a primeira geração deste lote (mesmas 26 questões) foi rejeitada por reescrever/parafrasear as alternativas, causando desalinhamento entre indice e conteudo real em 16/26 questoes; regenerada com prompt reforcado exigindo correspondencia literal de indice/texto, validada 26/26 antes de aplicar. Checagem de proporcao de tamanho e ausencia de referencia posicional feitas antes da aplicacao. estadoEditorial mantido em \"aprovada\" (ja estava nesse estado antes desta edicao, nao alterado por ela).",
+      "questaoId": "endocardite-30",
+      "usoDeIA": "geracao_de_conteudo_editorial_pendente_validacao_humana",
+      "responsavel": "Vinicius Kato"
+    },
+    {
+      "data": "2026-09-04",
+      "tipo": "melhoria_item",
+      "camposAlterados": [
+        "explicacaoPorAlternativa"
+      ],
+      "motivo": "Lote de explicação por alternativa (Infectologia, tema \"Endocardite Infecciosa\", parte 2 de 2 - endocardite-27 a 52): adicionado comentário individual para cada alternativa, com base na explicacao geral e nas referencias já existentes na questao. Nenhum fato clinico novo foi introduzido alem do ja respaldado pela questao. Nota: a primeira geração deste lote (mesmas 26 questões) foi rejeitada por reescrever/parafrasear as alternativas, causando desalinhamento entre indice e conteudo real em 16/26 questoes; regenerada com prompt reforcado exigindo correspondencia literal de indice/texto, validada 26/26 antes de aplicar. Checagem de proporcao de tamanho e ausencia de referencia posicional feitas antes da aplicacao. estadoEditorial mantido em \"aprovada\" (ja estava nesse estado antes desta edicao, nao alterado por ela).",
+      "questaoId": "endocardite-31",
+      "usoDeIA": "geracao_de_conteudo_editorial_pendente_validacao_humana",
+      "responsavel": "Vinicius Kato"
+    },
+    {
+      "data": "2026-09-04",
+      "tipo": "melhoria_item",
+      "camposAlterados": [
+        "explicacaoPorAlternativa"
+      ],
+      "motivo": "Lote de explicação por alternativa (Infectologia, tema \"Endocardite Infecciosa\", parte 2 de 2 - endocardite-27 a 52): adicionado comentário individual para cada alternativa, com base na explicacao geral e nas referencias já existentes na questao. Nenhum fato clinico novo foi introduzido alem do ja respaldado pela questao. Nota: a primeira geração deste lote (mesmas 26 questões) foi rejeitada por reescrever/parafrasear as alternativas, causando desalinhamento entre indice e conteudo real em 16/26 questoes; regenerada com prompt reforcado exigindo correspondencia literal de indice/texto, validada 26/26 antes de aplicar. Checagem de proporcao de tamanho e ausencia de referencia posicional feitas antes da aplicacao. estadoEditorial mantido em \"aprovada\" (ja estava nesse estado antes desta edicao, nao alterado por ela).",
+      "questaoId": "endocardite-32",
+      "usoDeIA": "geracao_de_conteudo_editorial_pendente_validacao_humana",
+      "responsavel": "Vinicius Kato"
+    },
+    {
+      "data": "2026-09-04",
+      "tipo": "melhoria_item",
+      "camposAlterados": [
+        "explicacaoPorAlternativa"
+      ],
+      "motivo": "Lote de explicação por alternativa (Infectologia, tema \"Endocardite Infecciosa\", parte 2 de 2 - endocardite-27 a 52): adicionado comentário individual para cada alternativa, com base na explicacao geral e nas referencias já existentes na questao. Nenhum fato clinico novo foi introduzido alem do ja respaldado pela questao. Nota: a primeira geração deste lote (mesmas 26 questões) foi rejeitada por reescrever/parafrasear as alternativas, causando desalinhamento entre indice e conteudo real em 16/26 questoes; regenerada com prompt reforcado exigindo correspondencia literal de indice/texto, validada 26/26 antes de aplicar. Checagem de proporcao de tamanho e ausencia de referencia posicional feitas antes da aplicacao. estadoEditorial mantido em \"aprovada\" (ja estava nesse estado antes desta edicao, nao alterado por ela).",
+      "questaoId": "endocardite-33",
+      "usoDeIA": "geracao_de_conteudo_editorial_pendente_validacao_humana",
+      "responsavel": "Vinicius Kato"
+    },
+    {
+      "data": "2026-09-04",
+      "tipo": "melhoria_item",
+      "camposAlterados": [
+        "explicacaoPorAlternativa"
+      ],
+      "motivo": "Lote de explicação por alternativa (Infectologia, tema \"Endocardite Infecciosa\", parte 2 de 2 - endocardite-27 a 52): adicionado comentário individual para cada alternativa, com base na explicacao geral e nas referencias já existentes na questao. Nenhum fato clinico novo foi introduzido alem do ja respaldado pela questao. Nota: a primeira geração deste lote (mesmas 26 questões) foi rejeitada por reescrever/parafrasear as alternativas, causando desalinhamento entre indice e conteudo real em 16/26 questoes; regenerada com prompt reforcado exigindo correspondencia literal de indice/texto, validada 26/26 antes de aplicar. Checagem de proporcao de tamanho e ausencia de referencia posicional feitas antes da aplicacao. estadoEditorial mantido em \"aprovada\" (ja estava nesse estado antes desta edicao, nao alterado por ela).",
+      "questaoId": "endocardite-34",
+      "usoDeIA": "geracao_de_conteudo_editorial_pendente_validacao_humana",
+      "responsavel": "Vinicius Kato"
+    },
+    {
+      "data": "2026-09-04",
+      "tipo": "melhoria_item",
+      "camposAlterados": [
+        "explicacaoPorAlternativa"
+      ],
+      "motivo": "Lote de explicação por alternativa (Infectologia, tema \"Endocardite Infecciosa\", parte 2 de 2 - endocardite-27 a 52): adicionado comentário individual para cada alternativa, com base na explicacao geral e nas referencias já existentes na questao. Nenhum fato clinico novo foi introduzido alem do ja respaldado pela questao. Nota: a primeira geração deste lote (mesmas 26 questões) foi rejeitada por reescrever/parafrasear as alternativas, causando desalinhamento entre indice e conteudo real em 16/26 questoes; regenerada com prompt reforcado exigindo correspondencia literal de indice/texto, validada 26/26 antes de aplicar. Checagem de proporcao de tamanho e ausencia de referencia posicional feitas antes da aplicacao. estadoEditorial mantido em \"aprovada\" (ja estava nesse estado antes desta edicao, nao alterado por ela).",
+      "questaoId": "endocardite-35",
+      "usoDeIA": "geracao_de_conteudo_editorial_pendente_validacao_humana",
+      "responsavel": "Vinicius Kato"
+    },
+    {
+      "data": "2026-09-04",
+      "tipo": "melhoria_item",
+      "camposAlterados": [
+        "explicacaoPorAlternativa"
+      ],
+      "motivo": "Lote de explicação por alternativa (Infectologia, tema \"Endocardite Infecciosa\", parte 2 de 2 - endocardite-27 a 52): adicionado comentário individual para cada alternativa, com base na explicacao geral e nas referencias já existentes na questao. Nenhum fato clinico novo foi introduzido alem do ja respaldado pela questao. Nota: a primeira geração deste lote (mesmas 26 questões) foi rejeitada por reescrever/parafrasear as alternativas, causando desalinhamento entre indice e conteudo real em 16/26 questoes; regenerada com prompt reforcado exigindo correspondencia literal de indice/texto, validada 26/26 antes de aplicar. Checagem de proporcao de tamanho e ausencia de referencia posicional feitas antes da aplicacao. estadoEditorial mantido em \"aprovada\" (ja estava nesse estado antes desta edicao, nao alterado por ela).",
+      "questaoId": "endocardite-36",
+      "usoDeIA": "geracao_de_conteudo_editorial_pendente_validacao_humana",
+      "responsavel": "Vinicius Kato"
+    },
+    {
+      "data": "2026-09-04",
+      "tipo": "melhoria_item",
+      "camposAlterados": [
+        "explicacaoPorAlternativa"
+      ],
+      "motivo": "Lote de explicação por alternativa (Infectologia, tema \"Endocardite Infecciosa\", parte 2 de 2 - endocardite-27 a 52): adicionado comentário individual para cada alternativa, com base na explicacao geral e nas referencias já existentes na questao. Nenhum fato clinico novo foi introduzido alem do ja respaldado pela questao. Nota: a primeira geração deste lote (mesmas 26 questões) foi rejeitada por reescrever/parafrasear as alternativas, causando desalinhamento entre indice e conteudo real em 16/26 questoes; regenerada com prompt reforcado exigindo correspondencia literal de indice/texto, validada 26/26 antes de aplicar. Checagem de proporcao de tamanho e ausencia de referencia posicional feitas antes da aplicacao. estadoEditorial mantido em \"aprovada\" (ja estava nesse estado antes desta edicao, nao alterado por ela).",
+      "questaoId": "endocardite-37",
+      "usoDeIA": "geracao_de_conteudo_editorial_pendente_validacao_humana",
+      "responsavel": "Vinicius Kato"
+    },
+    {
+      "data": "2026-09-04",
+      "tipo": "melhoria_item",
+      "camposAlterados": [
+        "explicacaoPorAlternativa"
+      ],
+      "motivo": "Lote de explicação por alternativa (Infectologia, tema \"Endocardite Infecciosa\", parte 2 de 2 - endocardite-27 a 52): adicionado comentário individual para cada alternativa, com base na explicacao geral e nas referencias já existentes na questao. Nenhum fato clinico novo foi introduzido alem do ja respaldado pela questao. Nota: a primeira geração deste lote (mesmas 26 questões) foi rejeitada por reescrever/parafrasear as alternativas, causando desalinhamento entre indice e conteudo real em 16/26 questoes; regenerada com prompt reforcado exigindo correspondencia literal de indice/texto, validada 26/26 antes de aplicar. Checagem de proporcao de tamanho e ausencia de referencia posicional feitas antes da aplicacao. estadoEditorial mantido em \"aprovada\" (ja estava nesse estado antes desta edicao, nao alterado por ela).",
+      "questaoId": "endocardite-38",
+      "usoDeIA": "geracao_de_conteudo_editorial_pendente_validacao_humana",
+      "responsavel": "Vinicius Kato"
+    },
+    {
+      "data": "2026-09-04",
+      "tipo": "melhoria_item",
+      "camposAlterados": [
+        "explicacaoPorAlternativa"
+      ],
+      "motivo": "Lote de explicação por alternativa (Infectologia, tema \"Endocardite Infecciosa\", parte 2 de 2 - endocardite-27 a 52): adicionado comentário individual para cada alternativa, com base na explicacao geral e nas referencias já existentes na questao. Nenhum fato clinico novo foi introduzido alem do ja respaldado pela questao. Nota: a primeira geração deste lote (mesmas 26 questões) foi rejeitada por reescrever/parafrasear as alternativas, causando desalinhamento entre indice e conteudo real em 16/26 questoes; regenerada com prompt reforcado exigindo correspondencia literal de indice/texto, validada 26/26 antes de aplicar. Checagem de proporcao de tamanho e ausencia de referencia posicional feitas antes da aplicacao. estadoEditorial mantido em \"aprovada\" (ja estava nesse estado antes desta edicao, nao alterado por ela).",
+      "questaoId": "endocardite-39",
+      "usoDeIA": "geracao_de_conteudo_editorial_pendente_validacao_humana",
+      "responsavel": "Vinicius Kato"
+    },
+    {
+      "data": "2026-09-04",
+      "tipo": "melhoria_item",
+      "camposAlterados": [
+        "explicacaoPorAlternativa"
+      ],
+      "motivo": "Lote de explicação por alternativa (Infectologia, tema \"Endocardite Infecciosa\", parte 2 de 2 - endocardite-27 a 52): adicionado comentário individual para cada alternativa, com base na explicacao geral e nas referencias já existentes na questao. Nenhum fato clinico novo foi introduzido alem do ja respaldado pela questao. Nota: a primeira geração deste lote (mesmas 26 questões) foi rejeitada por reescrever/parafrasear as alternativas, causando desalinhamento entre indice e conteudo real em 16/26 questoes; regenerada com prompt reforcado exigindo correspondencia literal de indice/texto, validada 26/26 antes de aplicar. Checagem de proporcao de tamanho e ausencia de referencia posicional feitas antes da aplicacao. estadoEditorial mantido em \"aprovada\" (ja estava nesse estado antes desta edicao, nao alterado por ela).",
+      "questaoId": "endocardite-40",
+      "usoDeIA": "geracao_de_conteudo_editorial_pendente_validacao_humana",
+      "responsavel": "Vinicius Kato"
+    },
+    {
+      "data": "2026-09-04",
+      "tipo": "melhoria_item",
+      "camposAlterados": [
+        "explicacaoPorAlternativa"
+      ],
+      "motivo": "Lote de explicação por alternativa (Infectologia, tema \"Endocardite Infecciosa\", parte 2 de 2 - endocardite-27 a 52): adicionado comentário individual para cada alternativa, com base na explicacao geral e nas referencias já existentes na questao. Nenhum fato clinico novo foi introduzido alem do ja respaldado pela questao. Nota: a primeira geração deste lote (mesmas 26 questões) foi rejeitada por reescrever/parafrasear as alternativas, causando desalinhamento entre indice e conteudo real em 16/26 questoes; regenerada com prompt reforcado exigindo correspondencia literal de indice/texto, validada 26/26 antes de aplicar. Checagem de proporcao de tamanho e ausencia de referencia posicional feitas antes da aplicacao. estadoEditorial mantido em \"aprovada\" (ja estava nesse estado antes desta edicao, nao alterado por ela).",
+      "questaoId": "endocardite-41",
+      "usoDeIA": "geracao_de_conteudo_editorial_pendente_validacao_humana",
+      "responsavel": "Vinicius Kato"
+    },
+    {
+      "data": "2026-09-04",
+      "tipo": "melhoria_item",
+      "camposAlterados": [
+        "explicacaoPorAlternativa"
+      ],
+      "motivo": "Lote de explicação por alternativa (Infectologia, tema \"Endocardite Infecciosa\", parte 2 de 2 - endocardite-27 a 52): adicionado comentário individual para cada alternativa, com base na explicacao geral e nas referencias já existentes na questao. Nenhum fato clinico novo foi introduzido alem do ja respaldado pela questao. Nota: a primeira geração deste lote (mesmas 26 questões) foi rejeitada por reescrever/parafrasear as alternativas, causando desalinhamento entre indice e conteudo real em 16/26 questoes; regenerada com prompt reforcado exigindo correspondencia literal de indice/texto, validada 26/26 antes de aplicar. Checagem de proporcao de tamanho e ausencia de referencia posicional feitas antes da aplicacao. estadoEditorial mantido em \"aprovada\" (ja estava nesse estado antes desta edicao, nao alterado por ela).",
+      "questaoId": "endocardite-42",
+      "usoDeIA": "geracao_de_conteudo_editorial_pendente_validacao_humana",
+      "responsavel": "Vinicius Kato"
+    },
+    {
+      "data": "2026-09-04",
+      "tipo": "melhoria_item",
+      "camposAlterados": [
+        "explicacaoPorAlternativa"
+      ],
+      "motivo": "Lote de explicação por alternativa (Infectologia, tema \"Endocardite Infecciosa\", parte 2 de 2 - endocardite-27 a 52): adicionado comentário individual para cada alternativa, com base na explicacao geral e nas referencias já existentes na questao. Nenhum fato clinico novo foi introduzido alem do ja respaldado pela questao. Nota: a primeira geração deste lote (mesmas 26 questões) foi rejeitada por reescrever/parafrasear as alternativas, causando desalinhamento entre indice e conteudo real em 16/26 questoes; regenerada com prompt reforcado exigindo correspondencia literal de indice/texto, validada 26/26 antes de aplicar. Checagem de proporcao de tamanho e ausencia de referencia posicional feitas antes da aplicacao. estadoEditorial mantido em \"aprovada\" (ja estava nesse estado antes desta edicao, nao alterado por ela).",
+      "questaoId": "endocardite-43",
+      "usoDeIA": "geracao_de_conteudo_editorial_pendente_validacao_humana",
+      "responsavel": "Vinicius Kato"
+    },
+    {
+      "data": "2026-09-04",
+      "tipo": "melhoria_item",
+      "camposAlterados": [
+        "explicacaoPorAlternativa"
+      ],
+      "motivo": "Lote de explicação por alternativa (Infectologia, tema \"Endocardite Infecciosa\", parte 2 de 2 - endocardite-27 a 52): adicionado comentário individual para cada alternativa, com base na explicacao geral e nas referencias já existentes na questao. Nenhum fato clinico novo foi introduzido alem do ja respaldado pela questao. Nota: a primeira geração deste lote (mesmas 26 questões) foi rejeitada por reescrever/parafrasear as alternativas, causando desalinhamento entre indice e conteudo real em 16/26 questoes; regenerada com prompt reforcado exigindo correspondencia literal de indice/texto, validada 26/26 antes de aplicar. Checagem de proporcao de tamanho e ausencia de referencia posicional feitas antes da aplicacao. estadoEditorial mantido em \"aprovada\" (ja estava nesse estado antes desta edicao, nao alterado por ela).",
+      "questaoId": "endocardite-44",
+      "usoDeIA": "geracao_de_conteudo_editorial_pendente_validacao_humana",
+      "responsavel": "Vinicius Kato"
+    },
+    {
+      "data": "2026-09-04",
+      "tipo": "melhoria_item",
+      "camposAlterados": [
+        "explicacaoPorAlternativa"
+      ],
+      "motivo": "Lote de explicação por alternativa (Infectologia, tema \"Endocardite Infecciosa\", parte 2 de 2 - endocardite-27 a 52): adicionado comentário individual para cada alternativa, com base na explicacao geral e nas referencias já existentes na questao. Nenhum fato clinico novo foi introduzido alem do ja respaldado pela questao. Nota: a primeira geração deste lote (mesmas 26 questões) foi rejeitada por reescrever/parafrasear as alternativas, causando desalinhamento entre indice e conteudo real em 16/26 questoes; regenerada com prompt reforcado exigindo correspondencia literal de indice/texto, validada 26/26 antes de aplicar. Checagem de proporcao de tamanho e ausencia de referencia posicional feitas antes da aplicacao. estadoEditorial mantido em \"aprovada\" (ja estava nesse estado antes desta edicao, nao alterado por ela).",
+      "questaoId": "endocardite-45",
+      "usoDeIA": "geracao_de_conteudo_editorial_pendente_validacao_humana",
+      "responsavel": "Vinicius Kato"
+    },
+    {
+      "data": "2026-09-04",
+      "tipo": "melhoria_item",
+      "camposAlterados": [
+        "explicacaoPorAlternativa"
+      ],
+      "motivo": "Lote de explicação por alternativa (Infectologia, tema \"Endocardite Infecciosa\", parte 2 de 2 - endocardite-27 a 52): adicionado comentário individual para cada alternativa, com base na explicacao geral e nas referencias já existentes na questao. Nenhum fato clinico novo foi introduzido alem do ja respaldado pela questao. Nota: a primeira geração deste lote (mesmas 26 questões) foi rejeitada por reescrever/parafrasear as alternativas, causando desalinhamento entre indice e conteudo real em 16/26 questoes; regenerada com prompt reforcado exigindo correspondencia literal de indice/texto, validada 26/26 antes de aplicar. Checagem de proporcao de tamanho e ausencia de referencia posicional feitas antes da aplicacao. estadoEditorial mantido em \"aprovada\" (ja estava nesse estado antes desta edicao, nao alterado por ela).",
+      "questaoId": "endocardite-46",
+      "usoDeIA": "geracao_de_conteudo_editorial_pendente_validacao_humana",
+      "responsavel": "Vinicius Kato"
+    },
+    {
+      "data": "2026-09-04",
+      "tipo": "melhoria_item",
+      "camposAlterados": [
+        "explicacaoPorAlternativa"
+      ],
+      "motivo": "Lote de explicação por alternativa (Infectologia, tema \"Endocardite Infecciosa\", parte 2 de 2 - endocardite-27 a 52): adicionado comentário individual para cada alternativa, com base na explicacao geral e nas referencias já existentes na questao. Nenhum fato clinico novo foi introduzido alem do ja respaldado pela questao. Nota: a primeira geração deste lote (mesmas 26 questões) foi rejeitada por reescrever/parafrasear as alternativas, causando desalinhamento entre indice e conteudo real em 16/26 questoes; regenerada com prompt reforcado exigindo correspondencia literal de indice/texto, validada 26/26 antes de aplicar. Checagem de proporcao de tamanho e ausencia de referencia posicional feitas antes da aplicacao. estadoEditorial mantido em \"aprovada\" (ja estava nesse estado antes desta edicao, nao alterado por ela).",
+      "questaoId": "endocardite-47",
+      "usoDeIA": "geracao_de_conteudo_editorial_pendente_validacao_humana",
+      "responsavel": "Vinicius Kato"
+    },
+    {
+      "data": "2026-09-04",
+      "tipo": "melhoria_item",
+      "camposAlterados": [
+        "explicacaoPorAlternativa"
+      ],
+      "motivo": "Lote de explicação por alternativa (Infectologia, tema \"Endocardite Infecciosa\", parte 2 de 2 - endocardite-27 a 52): adicionado comentário individual para cada alternativa, com base na explicacao geral e nas referencias já existentes na questao. Nenhum fato clinico novo foi introduzido alem do ja respaldado pela questao. Nota: a primeira geração deste lote (mesmas 26 questões) foi rejeitada por reescrever/parafrasear as alternativas, causando desalinhamento entre indice e conteudo real em 16/26 questoes; regenerada com prompt reforcado exigindo correspondencia literal de indice/texto, validada 26/26 antes de aplicar. Checagem de proporcao de tamanho e ausencia de referencia posicional feitas antes da aplicacao. estadoEditorial mantido em \"aprovada\" (ja estava nesse estado antes desta edicao, nao alterado por ela).",
+      "questaoId": "endocardite-48",
+      "usoDeIA": "geracao_de_conteudo_editorial_pendente_validacao_humana",
+      "responsavel": "Vinicius Kato"
+    },
+    {
+      "data": "2026-09-04",
+      "tipo": "melhoria_item",
+      "camposAlterados": [
+        "explicacaoPorAlternativa"
+      ],
+      "motivo": "Lote de explicação por alternativa (Infectologia, tema \"Endocardite Infecciosa\", parte 2 de 2 - endocardite-27 a 52): adicionado comentário individual para cada alternativa, com base na explicacao geral e nas referencias já existentes na questao. Nenhum fato clinico novo foi introduzido alem do ja respaldado pela questao. Nota: a primeira geração deste lote (mesmas 26 questões) foi rejeitada por reescrever/parafrasear as alternativas, causando desalinhamento entre indice e conteudo real em 16/26 questoes; regenerada com prompt reforcado exigindo correspondencia literal de indice/texto, validada 26/26 antes de aplicar. Checagem de proporcao de tamanho e ausencia de referencia posicional feitas antes da aplicacao. estadoEditorial mantido em \"aprovada\" (ja estava nesse estado antes desta edicao, nao alterado por ela).",
+      "questaoId": "endocardite-49",
+      "usoDeIA": "geracao_de_conteudo_editorial_pendente_validacao_humana",
+      "responsavel": "Vinicius Kato"
+    },
+    {
+      "data": "2026-09-04",
+      "tipo": "melhoria_item",
+      "camposAlterados": [
+        "explicacaoPorAlternativa"
+      ],
+      "motivo": "Lote de explicação por alternativa (Infectologia, tema \"Endocardite Infecciosa\", parte 2 de 2 - endocardite-27 a 52): adicionado comentário individual para cada alternativa, com base na explicacao geral e nas referencias já existentes na questao. Nenhum fato clinico novo foi introduzido alem do ja respaldado pela questao. Nota: a primeira geração deste lote (mesmas 26 questões) foi rejeitada por reescrever/parafrasear as alternativas, causando desalinhamento entre indice e conteudo real em 16/26 questoes; regenerada com prompt reforcado exigindo correspondencia literal de indice/texto, validada 26/26 antes de aplicar. Checagem de proporcao de tamanho e ausencia de referencia posicional feitas antes da aplicacao. estadoEditorial mantido em \"aprovada\" (ja estava nesse estado antes desta edicao, nao alterado por ela).",
+      "questaoId": "endocardite-50",
+      "usoDeIA": "geracao_de_conteudo_editorial_pendente_validacao_humana",
+      "responsavel": "Vinicius Kato"
+    },
+    {
+      "data": "2026-09-04",
+      "tipo": "melhoria_item",
+      "camposAlterados": [
+        "explicacaoPorAlternativa"
+      ],
+      "motivo": "Lote de explicação por alternativa (Infectologia, tema \"Endocardite Infecciosa\", parte 2 de 2 - endocardite-27 a 52): adicionado comentário individual para cada alternativa, com base na explicacao geral e nas referencias já existentes na questao. Nenhum fato clinico novo foi introduzido alem do ja respaldado pela questao. Nota: a primeira geração deste lote (mesmas 26 questões) foi rejeitada por reescrever/parafrasear as alternativas, causando desalinhamento entre indice e conteudo real em 16/26 questoes; regenerada com prompt reforcado exigindo correspondencia literal de indice/texto, validada 26/26 antes de aplicar. Checagem de proporcao de tamanho e ausencia de referencia posicional feitas antes da aplicacao. estadoEditorial mantido em \"aprovada\" (ja estava nesse estado antes desta edicao, nao alterado por ela).",
+      "questaoId": "endocardite-51",
+      "usoDeIA": "geracao_de_conteudo_editorial_pendente_validacao_humana",
+      "responsavel": "Vinicius Kato"
+    },
+    {
+      "data": "2026-09-04",
+      "tipo": "melhoria_item",
+      "camposAlterados": [
+        "explicacaoPorAlternativa"
+      ],
+      "motivo": "Lote de explicação por alternativa (Infectologia, tema \"Endocardite Infecciosa\", parte 2 de 2 - endocardite-27 a 52): adicionado comentário individual para cada alternativa, com base na explicacao geral e nas referencias já existentes na questao. Nenhum fato clinico novo foi introduzido alem do ja respaldado pela questao. Nota: a primeira geração deste lote (mesmas 26 questões) foi rejeitada por reescrever/parafrasear as alternativas, causando desalinhamento entre indice e conteudo real em 16/26 questoes; regenerada com prompt reforcado exigindo correspondencia literal de indice/texto, validada 26/26 antes de aplicar. Checagem de proporcao de tamanho e ausencia de referencia posicional feitas antes da aplicacao. estadoEditorial mantido em \"aprovada\" (ja estava nesse estado antes desta edicao, nao alterado por ela).",
+      "questaoId": "endocardite-52",
+      "usoDeIA": "geracao_de_conteudo_editorial_pendente_validacao_humana",
+      "responsavel": "Vinicius Kato"
     }
   ],
   "updatedAt": "2026-08-31",
@@ -2156,6 +4015,216 @@
       "referencias": [],
       "usoDeIA": "correcao_estrutural_por_ia_sem_validacao_humana_do_conteudo",
       "questaoId": "tumores-snc-68"
+    },
+    {
+      "data": "2026-09-01",
+      "tipo": "melhoria_item",
+      "camposAlterados": [
+        "pergunta",
+        "imagem",
+        "imagemLegenda",
+        "imagemMeta",
+        "versaoEditorial",
+        "estadoEditorial"
+      ],
+      "motivo": "Inclusão da imagem necessária à compreensão do item e reescrita do enunciado para torná-lo autossuficiente, sem depender de referência externa ao 'material'. Imagem proveniente da palestra-fonte; direitos autorais permanecem pendentes de verificação.",
+      "referencias": [
+        "zicarelli2026-aula-tumores-snc",
+        "ostrom2023-cbtrus-epidemiology"
+      ],
+      "usoDeIA": "curadoria_editorial_e_integracao_de_imagem_sem_validacao_humana",
+      "questaoId": "tumores-snc-01"
+    },
+    {
+      "data": "2026-09-01",
+      "tipo": "melhoria_item",
+      "camposAlterados": [
+        "pergunta",
+        "imagem",
+        "imagemLegenda",
+        "imagemMeta",
+        "versaoEditorial",
+        "estadoEditorial"
+      ],
+      "motivo": "Inclusão da imagem necessária à compreensão do item e reescrita do enunciado para torná-lo autossuficiente, sem depender de referência externa ao 'material'. Imagem proveniente da palestra-fonte; direitos autorais permanecem pendentes de verificação.",
+      "referencias": [
+        "zicarelli2026-aula-tumores-snc"
+      ],
+      "usoDeIA": "curadoria_editorial_e_integracao_de_imagem_sem_validacao_humana",
+      "questaoId": "tumores-snc-22"
+    },
+    {
+      "data": "2026-09-01",
+      "tipo": "melhoria_item",
+      "camposAlterados": [
+        "pergunta",
+        "imagem",
+        "imagemLegenda",
+        "imagemMeta",
+        "versaoEditorial",
+        "estadoEditorial"
+      ],
+      "motivo": "Inclusão da imagem necessária à compreensão do item e reescrita do enunciado para torná-lo autossuficiente, sem depender de referência externa ao 'material'. Imagem proveniente da palestra-fonte; direitos autorais permanecem pendentes de verificação.",
+      "referencias": [
+        "zicarelli2026-aula-tumores-snc"
+      ],
+      "usoDeIA": "curadoria_editorial_e_integracao_de_imagem_sem_validacao_humana",
+      "questaoId": "tumores-snc-23"
+    },
+    {
+      "data": "2026-09-01",
+      "tipo": "melhoria_item",
+      "camposAlterados": [
+        "pergunta",
+        "imagem",
+        "imagemLegenda",
+        "imagemMeta",
+        "versaoEditorial",
+        "estadoEditorial"
+      ],
+      "motivo": "Inclusão da imagem necessária à compreensão do item e reescrita do enunciado para torná-lo autossuficiente, sem depender de referência externa ao 'material'. Imagem proveniente da palestra-fonte; direitos autorais permanecem pendentes de verificação.",
+      "referencias": [
+        "zicarelli2026-aula-tumores-snc",
+        "louis2021-who-cns5"
+      ],
+      "usoDeIA": "curadoria_editorial_e_integracao_de_imagem_sem_validacao_humana",
+      "questaoId": "tumores-snc-31"
+    },
+    {
+      "data": "2026-09-01",
+      "tipo": "melhoria_item",
+      "camposAlterados": [
+        "pergunta",
+        "imagem",
+        "imagemLegenda",
+        "imagemMeta",
+        "versaoEditorial",
+        "estadoEditorial"
+      ],
+      "motivo": "Inclusão da imagem necessária à compreensão do item e reescrita do enunciado para torná-lo autossuficiente, sem depender de referência externa ao 'material'. Imagem proveniente da palestra-fonte; direitos autorais permanecem pendentes de verificação.",
+      "referencias": [
+        "zicarelli2026-aula-tumores-snc",
+        "deangelis2001-nejm-brain-tumors"
+      ],
+      "usoDeIA": "curadoria_editorial_e_integracao_de_imagem_sem_validacao_humana",
+      "questaoId": "tumores-snc-43"
+    },
+    {
+      "data": "2026-09-01",
+      "tipo": "melhoria_item",
+      "camposAlterados": [
+        "pergunta",
+        "imagem",
+        "imagemLegenda",
+        "imagemMeta",
+        "versaoEditorial",
+        "estadoEditorial"
+      ],
+      "motivo": "Inclusão da imagem necessária à compreensão do item e reescrita do enunciado para torná-lo autossuficiente, sem depender de referência externa ao 'material'. Imagem proveniente da palestra-fonte; direitos autorais permanecem pendentes de verificação.",
+      "referencias": [
+        "zicarelli2026-aula-tumores-snc",
+        "simpson1957-meningioma-recurrence",
+        "louis2021-who-cns5"
+      ],
+      "usoDeIA": "curadoria_editorial_e_integracao_de_imagem_sem_validacao_humana",
+      "questaoId": "tumores-snc-45"
+    },
+    {
+      "data": "2026-09-01",
+      "tipo": "melhoria_item",
+      "camposAlterados": [
+        "pergunta",
+        "imagem",
+        "imagemLegenda",
+        "imagemMeta",
+        "versaoEditorial",
+        "estadoEditorial"
+      ],
+      "motivo": "Inclusão da imagem necessária à compreensão do item e reescrita do enunciado para torná-lo autossuficiente, sem depender de referência externa ao 'material'. Imagem proveniente da palestra-fonte; direitos autorais permanecem pendentes de verificação.",
+      "referencias": [
+        "zicarelli2026-aula-tumores-snc",
+        "simpson1957-meningioma-recurrence",
+        "louis2021-who-cns5"
+      ],
+      "usoDeIA": "curadoria_editorial_e_integracao_de_imagem_sem_validacao_humana",
+      "questaoId": "tumores-snc-48"
+    },
+    {
+      "data": "2026-09-01",
+      "tipo": "melhoria_item",
+      "camposAlterados": [
+        "pergunta",
+        "imagem",
+        "imagemLegenda",
+        "imagemMeta",
+        "versaoEditorial",
+        "estadoEditorial"
+      ],
+      "motivo": "Inclusão da imagem necessária à compreensão do item e reescrita do enunciado para torná-lo autossuficiente, sem depender de referência externa ao 'material'. Imagem proveniente da palestra-fonte; direitos autorais permanecem pendentes de verificação.",
+      "referencias": [
+        "zicarelli2026-aula-tumores-snc",
+        "goldbrunner2020-eano-vestibular-schwannoma"
+      ],
+      "usoDeIA": "curadoria_editorial_e_integracao_de_imagem_sem_validacao_humana",
+      "questaoId": "tumores-snc-52"
+    },
+    {
+      "data": "2026-09-01",
+      "tipo": "melhoria_item",
+      "camposAlterados": [
+        "pergunta",
+        "imagem",
+        "imagemLegenda",
+        "imagemMeta",
+        "versaoEditorial",
+        "estadoEditorial"
+      ],
+      "motivo": "Inclusão da imagem necessária à compreensão do item e reescrita do enunciado para torná-lo autossuficiente, sem depender de referência externa ao 'material'. Imagem proveniente da palestra-fonte; direitos autorais permanecem pendentes de verificação.",
+      "referencias": [
+        "zicarelli2026-aula-tumores-snc",
+        "muller2019-craniopharyngioma-nrdp",
+        "louis2021-who-cns5"
+      ],
+      "usoDeIA": "curadoria_editorial_e_integracao_de_imagem_sem_validacao_humana",
+      "questaoId": "tumores-snc-61"
+    },
+    {
+      "data": "2026-09-01",
+      "tipo": "melhoria_item",
+      "camposAlterados": [
+        "pergunta",
+        "imagem",
+        "imagemLegenda",
+        "imagemMeta",
+        "versaoEditorial",
+        "estadoEditorial"
+      ],
+      "motivo": "Inclusão da imagem necessária à compreensão do item e reescrita do enunciado para torná-lo autossuficiente, sem depender de referência externa ao 'material'. Imagem proveniente da palestra-fonte; direitos autorais permanecem pendentes de verificação.",
+      "referencias": [
+        "zicarelli2026-aula-tumores-snc",
+        "louis2021-who-cns5"
+      ],
+      "usoDeIA": "curadoria_editorial_e_integracao_de_imagem_sem_validacao_humana",
+      "questaoId": "tumores-snc-64"
+    },
+    {
+      "data": "2026-09-01",
+      "tipo": "melhoria_item",
+      "camposAlterados": [
+        "pergunta",
+        "imagem",
+        "imagemLegenda",
+        "imagemMeta",
+        "versaoEditorial",
+        "estadoEditorial"
+      ],
+      "motivo": "Inclusão da imagem necessária à compreensão do item e reescrita do enunciado para torná-lo autossuficiente, sem depender de referência externa ao 'material'. Imagem proveniente da palestra-fonte; direitos autorais permanecem pendentes de verificação.",
+      "referencias": [
+        "zicarelli2026-aula-tumores-snc",
+        "louis2021-who-cns5"
+      ],
+      "usoDeIA": "curadoria_editorial_e_integracao_de_imagem_sem_validacao_humana",
+      "questaoId": "tumores-snc-70"
     }
   ]
 }

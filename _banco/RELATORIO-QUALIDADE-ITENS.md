@@ -1,6 +1,6 @@
 # Relatório heurístico de qualidade dos itens
 
-Gerado em **2026-08-31**. As regras abaixo são triagem inspirada no NBME; não substituem revisão humana nem provam defeito no item.
+Gerado em **2026-09-01**. As regras abaixo são triagem inspirada no NBME; não substituem revisão humana nem provam defeito no item.
 
 ## Distribuição do gabarito
 
