@@ -3935,6 +3935,237 @@
       "questaoId": "tumores-snc-49",
       "usoDeIA": "geracao_de_conteudo_editorial_direta_por_sessao_de_controle_pendente_validacao_humana",
       "responsavel": "Vinicius Kato"
+    },
+    {
+      "data": "2026-09-04",
+      "tipo": "melhoria_item",
+      "camposAlterados": [
+        "explicacaoPorAlternativa"
+      ],
+      "motivo": "Lote de explicação por alternativa (Tumores do Sistema Nervoso Central, 21 questões, tumores-snc-50): adicionado comentário individual para cada alternativa, justificando por que está certa ou errada, com base na explicacao geral e nas referencias já existentes na questao. Conteúdo gerado diretamente por esta sessão de controle (Claude Code), sem uso do Google AI Studio, e validado antes da aplicação (correspondência entre indice do comentario e o campo correta da questao, proporcao de tamanho do comentario da alternativa correta em relacao aos das erradas, e ausencia de referencia posicional do tipo 'alternativa 2'/'respectivamente'). Nenhum fato clinico novo foi introduzido alem do ja respaldado pela questao. estadoEditorial mantido em \"pendente_revisao_conteudo\" (ja estava nesse estado antes desta edicao, nao alterado por ela).",
+      "questaoId": "tumores-snc-50",
+      "usoDeIA": "geracao_de_conteudo_editorial_direta_por_sessao_de_controle_pendente_validacao_humana",
+      "responsavel": "Vinicius Kato"
+    },
+    {
+      "data": "2026-09-04",
+      "tipo": "melhoria_item",
+      "camposAlterados": [
+        "explicacaoPorAlternativa"
+      ],
+      "motivo": "Lote de explicação por alternativa (Tumores do Sistema Nervoso Central, 21 questões, tumores-snc-51): adicionado comentário individual para cada alternativa, justificando por que está certa ou errada, com base na explicacao geral e nas referencias já existentes na questao. Conteúdo gerado diretamente por esta sessão de controle (Claude Code), sem uso do Google AI Studio, e validado antes da aplicação (correspondência entre indice do comentario e o campo correta da questao, proporcao de tamanho do comentario da alternativa correta em relacao aos das erradas, e ausencia de referencia posicional do tipo 'alternativa 2'/'respectivamente'). Nenhum fato clinico novo foi introduzido alem do ja respaldado pela questao. estadoEditorial mantido em \"pendente_revisao_conteudo\" (ja estava nesse estado antes desta edicao, nao alterado por ela).",
+      "questaoId": "tumores-snc-51",
+      "usoDeIA": "geracao_de_conteudo_editorial_direta_por_sessao_de_controle_pendente_validacao_humana",
+      "responsavel": "Vinicius Kato"
+    },
+    {
+      "data": "2026-09-04",
+      "tipo": "melhoria_item",
+      "camposAlterados": [
+        "explicacaoPorAlternativa"
+      ],
+      "motivo": "Lote de explicação por alternativa (Tumores do Sistema Nervoso Central, 21 questões, tumores-snc-52): adicionado comentário individual para cada alternativa, justificando por que está certa ou errada, com base na explicacao geral e nas referencias já existentes na questao. Conteúdo gerado diretamente por esta sessão de controle (Claude Code), sem uso do Google AI Studio, e validado antes da aplicação (correspondência entre indice do comentario e o campo correta da questao, proporcao de tamanho do comentario da alternativa correta em relacao aos das erradas, e ausencia de referencia posicional do tipo 'alternativa 2'/'respectivamente'). Nenhum fato clinico novo foi introduzido alem do ja respaldado pela questao. estadoEditorial mantido em \"em_revisao\" (ja estava nesse estado antes desta edicao, nao alterado por ela).",
+      "questaoId": "tumores-snc-52",
+      "usoDeIA": "geracao_de_conteudo_editorial_direta_por_sessao_de_controle_pendente_validacao_humana",
+      "responsavel": "Vinicius Kato"
+    },
+    {
+      "data": "2026-09-04",
+      "tipo": "melhoria_item",
+      "camposAlterados": [
+        "explicacaoPorAlternativa"
+      ],
+      "motivo": "Lote de explicação por alternativa (Tumores do Sistema Nervoso Central, 21 questões, tumores-snc-53): adicionado comentário individual para cada alternativa, justificando por que está certa ou errada, com base na explicacao geral e nas referencias já existentes na questao. Conteúdo gerado diretamente por esta sessão de controle (Claude Code), sem uso do Google AI Studio, e validado antes da aplicação (correspondência entre indice do comentario e o campo correta da questao, proporcao de tamanho do comentario da alternativa correta em relacao aos das erradas, e ausencia de referencia posicional do tipo 'alternativa 2'/'respectivamente'). Nenhum fato clinico novo foi introduzido alem do ja respaldado pela questao. estadoEditorial mantido em \"pendente_revisao_conteudo\" (ja estava nesse estado antes desta edicao, nao alterado por ela).",
+      "questaoId": "tumores-snc-53",
+      "usoDeIA": "geracao_de_conteudo_editorial_direta_por_sessao_de_controle_pendente_validacao_humana",
+      "responsavel": "Vinicius Kato"
+    },
+    {
+      "data": "2026-09-04",
+      "tipo": "melhoria_item",
+      "camposAlterados": [
+        "explicacaoPorAlternativa"
+      ],
+      "motivo": "Lote de explicação por alternativa (Tumores do Sistema Nervoso Central, 21 questões, tumores-snc-54): adicionado comentário individual para cada alternativa, justificando por que está certa ou errada, com base na explicacao geral e nas referencias já existentes na questao. Conteúdo gerado diretamente por esta sessão de controle (Claude Code), sem uso do Google AI Studio, e validado antes da aplicação (correspondência entre indice do comentario e o campo correta da questao, proporcao de tamanho do comentario da alternativa correta em relacao aos das erradas, e ausencia de referencia posicional do tipo 'alternativa 2'/'respectivamente'). Nenhum fato clinico novo foi introduzido alem do ja respaldado pela questao. estadoEditorial mantido em \"pendente_revisao_conteudo\" (ja estava nesse estado antes desta edicao, nao alterado por ela).",
+      "questaoId": "tumores-snc-54",
+      "usoDeIA": "geracao_de_conteudo_editorial_direta_por_sessao_de_controle_pendente_validacao_humana",
+      "responsavel": "Vinicius Kato"
+    },
+    {
+      "data": "2026-09-04",
+      "tipo": "melhoria_item",
+      "camposAlterados": [
+        "explicacaoPorAlternativa"
+      ],
+      "motivo": "Lote de explicação por alternativa (Tumores do Sistema Nervoso Central, 21 questões, tumores-snc-55): adicionado comentário individual para cada alternativa, justificando por que está certa ou errada, com base na explicacao geral e nas referencias já existentes na questao. Conteúdo gerado diretamente por esta sessão de controle (Claude Code), sem uso do Google AI Studio, e validado antes da aplicação (correspondência entre indice do comentario e o campo correta da questao, proporcao de tamanho do comentario da alternativa correta em relacao aos das erradas, e ausencia de referencia posicional do tipo 'alternativa 2'/'respectivamente'). Nenhum fato clinico novo foi introduzido alem do ja respaldado pela questao. estadoEditorial mantido em \"pendente_revisao_conteudo\" (ja estava nesse estado antes desta edicao, nao alterado por ela).",
+      "questaoId": "tumores-snc-55",
+      "usoDeIA": "geracao_de_conteudo_editorial_direta_por_sessao_de_controle_pendente_validacao_humana",
+      "responsavel": "Vinicius Kato"
+    },
+    {
+      "data": "2026-09-04",
+      "tipo": "melhoria_item",
+      "camposAlterados": [
+        "explicacaoPorAlternativa"
+      ],
+      "motivo": "Lote de explicação por alternativa (Tumores do Sistema Nervoso Central, 21 questões, tumores-snc-56): adicionado comentário individual para cada alternativa, justificando por que está certa ou errada, com base na explicacao geral e nas referencias já existentes na questao. Conteúdo gerado diretamente por esta sessão de controle (Claude Code), sem uso do Google AI Studio, e validado antes da aplicação (correspondência entre indice do comentario e o campo correta da questao, proporcao de tamanho do comentario da alternativa correta em relacao aos das erradas, e ausencia de referencia posicional do tipo 'alternativa 2'/'respectivamente'). Nenhum fato clinico novo foi introduzido alem do ja respaldado pela questao. estadoEditorial mantido em \"pendente_revisao_conteudo\" (ja estava nesse estado antes desta edicao, nao alterado por ela).",
+      "questaoId": "tumores-snc-56",
+      "usoDeIA": "geracao_de_conteudo_editorial_direta_por_sessao_de_controle_pendente_validacao_humana",
+      "responsavel": "Vinicius Kato"
+    },
+    {
+      "data": "2026-09-04",
+      "tipo": "melhoria_item",
+      "camposAlterados": [
+        "explicacaoPorAlternativa"
+      ],
+      "motivo": "Lote de explicação por alternativa (Tumores do Sistema Nervoso Central, 21 questões, tumores-snc-57): adicionado comentário individual para cada alternativa, justificando por que está certa ou errada, com base na explicacao geral e nas referencias já existentes na questao. Conteúdo gerado diretamente por esta sessão de controle (Claude Code), sem uso do Google AI Studio, e validado antes da aplicação (correspondência entre indice do comentario e o campo correta da questao, proporcao de tamanho do comentario da alternativa correta em relacao aos das erradas, e ausencia de referencia posicional do tipo 'alternativa 2'/'respectivamente'). Nenhum fato clinico novo foi introduzido alem do ja respaldado pela questao. estadoEditorial mantido em \"pendente_revisao_conteudo\" (ja estava nesse estado antes desta edicao, nao alterado por ela).",
+      "questaoId": "tumores-snc-57",
+      "usoDeIA": "geracao_de_conteudo_editorial_direta_por_sessao_de_controle_pendente_validacao_humana",
+      "responsavel": "Vinicius Kato"
+    },
+    {
+      "data": "2026-09-04",
+      "tipo": "melhoria_item",
+      "camposAlterados": [
+        "explicacaoPorAlternativa"
+      ],
+      "motivo": "Lote de explicação por alternativa (Tumores do Sistema Nervoso Central, 21 questões, tumores-snc-58): adicionado comentário individual para cada alternativa, justificando por que está certa ou errada, com base na explicacao geral e nas referencias já existentes na questao. Conteúdo gerado diretamente por esta sessão de controle (Claude Code), sem uso do Google AI Studio, e validado antes da aplicação (correspondência entre indice do comentario e o campo correta da questao, proporcao de tamanho do comentario da alternativa correta em relacao aos das erradas, e ausencia de referencia posicional do tipo 'alternativa 2'/'respectivamente'). Nenhum fato clinico novo foi introduzido alem do ja respaldado pela questao. estadoEditorial mantido em \"pendente_revisao_conteudo\" (ja estava nesse estado antes desta edicao, nao alterado por ela).",
+      "questaoId": "tumores-snc-58",
+      "usoDeIA": "geracao_de_conteudo_editorial_direta_por_sessao_de_controle_pendente_validacao_humana",
+      "responsavel": "Vinicius Kato"
+    },
+    {
+      "data": "2026-09-04",
+      "tipo": "melhoria_item",
+      "camposAlterados": [
+        "explicacaoPorAlternativa"
+      ],
+      "motivo": "Lote de explicação por alternativa (Tumores do Sistema Nervoso Central, 21 questões, tumores-snc-59): adicionado comentário individual para cada alternativa, justificando por que está certa ou errada, com base na explicacao geral e nas referencias já existentes na questao. Conteúdo gerado diretamente por esta sessão de controle (Claude Code), sem uso do Google AI Studio, e validado antes da aplicação (correspondência entre indice do comentario e o campo correta da questao, proporcao de tamanho do comentario da alternativa correta em relacao aos das erradas, e ausencia de referencia posicional do tipo 'alternativa 2'/'respectivamente'). Nenhum fato clinico novo foi introduzido alem do ja respaldado pela questao. estadoEditorial mantido em \"pendente_revisao_conteudo\" (ja estava nesse estado antes desta edicao, nao alterado por ela).",
+      "questaoId": "tumores-snc-59",
+      "usoDeIA": "geracao_de_conteudo_editorial_direta_por_sessao_de_controle_pendente_validacao_humana",
+      "responsavel": "Vinicius Kato"
+    },
+    {
+      "data": "2026-09-04",
+      "tipo": "melhoria_item",
+      "camposAlterados": [
+        "explicacaoPorAlternativa"
+      ],
+      "motivo": "Lote de explicação por alternativa (Tumores do Sistema Nervoso Central, 21 questões, tumores-snc-60): adicionado comentário individual para cada alternativa, justificando por que está certa ou errada, com base na explicacao geral e nas referencias já existentes na questao. Conteúdo gerado diretamente por esta sessão de controle (Claude Code), sem uso do Google AI Studio, e validado antes da aplicação (correspondência entre indice do comentario e o campo correta da questao, proporcao de tamanho do comentario da alternativa correta em relacao aos das erradas, e ausencia de referencia posicional do tipo 'alternativa 2'/'respectivamente'). Nenhum fato clinico novo foi introduzido alem do ja respaldado pela questao. estadoEditorial mantido em \"pendente_revisao_conteudo\" (ja estava nesse estado antes desta edicao, nao alterado por ela).",
+      "questaoId": "tumores-snc-60",
+      "usoDeIA": "geracao_de_conteudo_editorial_direta_por_sessao_de_controle_pendente_validacao_humana",
+      "responsavel": "Vinicius Kato"
+    },
+    {
+      "data": "2026-09-04",
+      "tipo": "melhoria_item",
+      "camposAlterados": [
+        "explicacaoPorAlternativa"
+      ],
+      "motivo": "Lote de explicação por alternativa (Tumores do Sistema Nervoso Central, 21 questões, tumores-snc-61): adicionado comentário individual para cada alternativa, justificando por que está certa ou errada, com base na explicacao geral e nas referencias já existentes na questao. Conteúdo gerado diretamente por esta sessão de controle (Claude Code), sem uso do Google AI Studio, e validado antes da aplicação (correspondência entre indice do comentario e o campo correta da questao, proporcao de tamanho do comentario da alternativa correta em relacao aos das erradas, e ausencia de referencia posicional do tipo 'alternativa 2'/'respectivamente'). Nenhum fato clinico novo foi introduzido alem do ja respaldado pela questao. estadoEditorial mantido em \"em_revisao\" (ja estava nesse estado antes desta edicao, nao alterado por ela).",
+      "questaoId": "tumores-snc-61",
+      "usoDeIA": "geracao_de_conteudo_editorial_direta_por_sessao_de_controle_pendente_validacao_humana",
+      "responsavel": "Vinicius Kato"
+    },
+    {
+      "data": "2026-09-04",
+      "tipo": "melhoria_item",
+      "camposAlterados": [
+        "explicacaoPorAlternativa"
+      ],
+      "motivo": "Lote de explicação por alternativa (Tumores do Sistema Nervoso Central, 21 questões, tumores-snc-62): adicionado comentário individual para cada alternativa, justificando por que está certa ou errada, com base na explicacao geral e nas referencias já existentes na questao. Conteúdo gerado diretamente por esta sessão de controle (Claude Code), sem uso do Google AI Studio, e validado antes da aplicação (correspondência entre indice do comentario e o campo correta da questao, proporcao de tamanho do comentario da alternativa correta em relacao aos das erradas, e ausencia de referencia posicional do tipo 'alternativa 2'/'respectivamente'). Nenhum fato clinico novo foi introduzido alem do ja respaldado pela questao. estadoEditorial mantido em \"pendente_revisao_conteudo\" (ja estava nesse estado antes desta edicao, nao alterado por ela).",
+      "questaoId": "tumores-snc-62",
+      "usoDeIA": "geracao_de_conteudo_editorial_direta_por_sessao_de_controle_pendente_validacao_humana",
+      "responsavel": "Vinicius Kato"
+    },
+    {
+      "data": "2026-09-04",
+      "tipo": "melhoria_item",
+      "camposAlterados": [
+        "explicacaoPorAlternativa"
+      ],
+      "motivo": "Lote de explicação por alternativa (Tumores do Sistema Nervoso Central, 21 questões, tumores-snc-63): adicionado comentário individual para cada alternativa, justificando por que está certa ou errada, com base na explicacao geral e nas referencias já existentes na questao. Conteúdo gerado diretamente por esta sessão de controle (Claude Code), sem uso do Google AI Studio, e validado antes da aplicação (correspondência entre indice do comentario e o campo correta da questao, proporcao de tamanho do comentario da alternativa correta em relacao aos das erradas, e ausencia de referencia posicional do tipo 'alternativa 2'/'respectivamente'). Nenhum fato clinico novo foi introduzido alem do ja respaldado pela questao. estadoEditorial mantido em \"pendente_revisao_conteudo\" (ja estava nesse estado antes desta edicao, nao alterado por ela).",
+      "questaoId": "tumores-snc-63",
+      "usoDeIA": "geracao_de_conteudo_editorial_direta_por_sessao_de_controle_pendente_validacao_humana",
+      "responsavel": "Vinicius Kato"
+    },
+    {
+      "data": "2026-09-04",
+      "tipo": "melhoria_item",
+      "camposAlterados": [
+        "explicacaoPorAlternativa"
+      ],
+      "motivo": "Lote de explicação por alternativa (Tumores do Sistema Nervoso Central, 21 questões, tumores-snc-64): adicionado comentário individual para cada alternativa, justificando por que está certa ou errada, com base na explicacao geral e nas referencias já existentes na questao. Conteúdo gerado diretamente por esta sessão de controle (Claude Code), sem uso do Google AI Studio, e validado antes da aplicação (correspondência entre indice do comentario e o campo correta da questao, proporcao de tamanho do comentario da alternativa correta em relacao aos das erradas, e ausencia de referencia posicional do tipo 'alternativa 2'/'respectivamente'). Nenhum fato clinico novo foi introduzido alem do ja respaldado pela questao. estadoEditorial mantido em \"em_revisao\" (ja estava nesse estado antes desta edicao, nao alterado por ela).",
+      "questaoId": "tumores-snc-64",
+      "usoDeIA": "geracao_de_conteudo_editorial_direta_por_sessao_de_controle_pendente_validacao_humana",
+      "responsavel": "Vinicius Kato"
+    },
+    {
+      "data": "2026-09-04",
+      "tipo": "melhoria_item",
+      "camposAlterados": [
+        "explicacaoPorAlternativa"
+      ],
+      "motivo": "Lote de explicação por alternativa (Tumores do Sistema Nervoso Central, 21 questões, tumores-snc-65): adicionado comentário individual para cada alternativa, justificando por que está certa ou errada, com base na explicacao geral e nas referencias já existentes na questao. Conteúdo gerado diretamente por esta sessão de controle (Claude Code), sem uso do Google AI Studio, e validado antes da aplicação (correspondência entre indice do comentario e o campo correta da questao, proporcao de tamanho do comentario da alternativa correta em relacao aos das erradas, e ausencia de referencia posicional do tipo 'alternativa 2'/'respectivamente'). Nenhum fato clinico novo foi introduzido alem do ja respaldado pela questao. estadoEditorial mantido em \"pendente_revisao_conteudo\" (ja estava nesse estado antes desta edicao, nao alterado por ela).",
+      "questaoId": "tumores-snc-65",
+      "usoDeIA": "geracao_de_conteudo_editorial_direta_por_sessao_de_controle_pendente_validacao_humana",
+      "responsavel": "Vinicius Kato"
+    },
+    {
+      "data": "2026-09-04",
+      "tipo": "melhoria_item",
+      "camposAlterados": [
+        "explicacaoPorAlternativa"
+      ],
+      "motivo": "Lote de explicação por alternativa (Tumores do Sistema Nervoso Central, 21 questões, tumores-snc-66): adicionado comentário individual para cada alternativa, justificando por que está certa ou errada, com base na explicacao geral e nas referencias já existentes na questao. Conteúdo gerado diretamente por esta sessão de controle (Claude Code), sem uso do Google AI Studio, e validado antes da aplicação (correspondência entre indice do comentario e o campo correta da questao, proporcao de tamanho do comentario da alternativa correta em relacao aos das erradas, e ausencia de referencia posicional do tipo 'alternativa 2'/'respectivamente'). Nenhum fato clinico novo foi introduzido alem do ja respaldado pela questao. estadoEditorial mantido em \"pendente_revisao_conteudo\" (ja estava nesse estado antes desta edicao, nao alterado por ela).",
+      "questaoId": "tumores-snc-66",
+      "usoDeIA": "geracao_de_conteudo_editorial_direta_por_sessao_de_controle_pendente_validacao_humana",
+      "responsavel": "Vinicius Kato"
+    },
+    {
+      "data": "2026-09-04",
+      "tipo": "melhoria_item",
+      "camposAlterados": [
+        "explicacaoPorAlternativa"
+      ],
+      "motivo": "Lote de explicação por alternativa (Tumores do Sistema Nervoso Central, 21 questões, tumores-snc-67): adicionado comentário individual para cada alternativa, justificando por que está certa ou errada, com base na explicacao geral e nas referencias já existentes na questao. Conteúdo gerado diretamente por esta sessão de controle (Claude Code), sem uso do Google AI Studio, e validado antes da aplicação (correspondência entre indice do comentario e o campo correta da questao, proporcao de tamanho do comentario da alternativa correta em relacao aos das erradas, e ausencia de referencia posicional do tipo 'alternativa 2'/'respectivamente'). Nenhum fato clinico novo foi introduzido alem do ja respaldado pela questao. estadoEditorial mantido em \"pendente_revisao_conteudo\" (ja estava nesse estado antes desta edicao, nao alterado por ela).",
+      "questaoId": "tumores-snc-67",
+      "usoDeIA": "geracao_de_conteudo_editorial_direta_por_sessao_de_controle_pendente_validacao_humana",
+      "responsavel": "Vinicius Kato"
+    },
+    {
+      "data": "2026-09-04",
+      "tipo": "melhoria_item",
+      "camposAlterados": [
+        "explicacaoPorAlternativa"
+      ],
+      "motivo": "Lote de explicação por alternativa (Tumores do Sistema Nervoso Central, 21 questões, tumores-snc-68): adicionado comentário individual para cada alternativa, justificando por que está certa ou errada, com base na explicacao geral e nas referencias já existentes na questao. Conteúdo gerado diretamente por esta sessão de controle (Claude Code), sem uso do Google AI Studio, e validado antes da aplicação (correspondência entre indice do comentario e o campo correta da questao, proporcao de tamanho do comentario da alternativa correta em relacao aos das erradas, e ausencia de referencia posicional do tipo 'alternativa 2'/'respectivamente'). Nenhum fato clinico novo foi introduzido alem do ja respaldado pela questao. estadoEditorial mantido em \"pendente_revisao_conteudo\" (ja estava nesse estado antes desta edicao, nao alterado por ela).",
+      "questaoId": "tumores-snc-68",
+      "usoDeIA": "geracao_de_conteudo_editorial_direta_por_sessao_de_controle_pendente_validacao_humana",
+      "responsavel": "Vinicius Kato"
+    },
+    {
+      "data": "2026-09-04",
+      "tipo": "melhoria_item",
+      "camposAlterados": [
+        "explicacaoPorAlternativa"
+      ],
+      "motivo": "Lote de explicação por alternativa (Tumores do Sistema Nervoso Central, 21 questões, tumores-snc-69): adicionado comentário individual para cada alternativa, justificando por que está certa ou errada, com base na explicacao geral e nas referencias já existentes na questao. Conteúdo gerado diretamente por esta sessão de controle (Claude Code), sem uso do Google AI Studio, e validado antes da aplicação (correspondência entre indice do comentario e o campo correta da questao, proporcao de tamanho do comentario da alternativa correta em relacao aos das erradas, e ausencia de referencia posicional do tipo 'alternativa 2'/'respectivamente'). Nenhum fato clinico novo foi introduzido alem do ja respaldado pela questao. estadoEditorial mantido em \"pendente_revisao_conteudo\" (ja estava nesse estado antes desta edicao, nao alterado por ela).",
+      "questaoId": "tumores-snc-69",
+      "usoDeIA": "geracao_de_conteudo_editorial_direta_por_sessao_de_controle_pendente_validacao_humana",
+      "responsavel": "Vinicius Kato"
+    },
+    {
+      "data": "2026-09-04",
+      "tipo": "melhoria_item",
+      "camposAlterados": [
+        "explicacaoPorAlternativa"
+      ],
+      "motivo": "Lote de explicação por alternativa (Tumores do Sistema Nervoso Central, 21 questões, tumores-snc-70): adicionado comentário individual para cada alternativa, justificando por que está certa ou errada, com base na explicacao geral e nas referencias já existentes na questao. Conteúdo gerado diretamente por esta sessão de controle (Claude Code), sem uso do Google AI Studio, e validado antes da aplicação (correspondência entre indice do comentario e o campo correta da questao, proporcao de tamanho do comentario da alternativa correta em relacao aos das erradas, e ausencia de referencia posicional do tipo 'alternativa 2'/'respectivamente'). Nenhum fato clinico novo foi introduzido alem do ja respaldado pela questao. estadoEditorial mantido em \"em_revisao\" (ja estava nesse estado antes desta edicao, nao alterado por ela).",
+      "questaoId": "tumores-snc-70",
+      "usoDeIA": "geracao_de_conteudo_editorial_direta_por_sessao_de_controle_pendente_validacao_humana",
+      "responsavel": "Vinicius Kato"
     }
   ],
   "updatedAt": "2026-08-31",

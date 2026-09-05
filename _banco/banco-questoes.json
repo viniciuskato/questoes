@@ -30472,7 +30472,34 @@
         "testeDeOcultacao": null,
         "unicaMelhorResposta": null,
         "equidadeRevisada": null
-      }
+      },
+      "explicacaoPorAlternativa": [
+        {
+          "indice": 0,
+          "correta": true,
+          "comentario": "O material descreve o schwannoma vestibular com lesão no ângulo pontocerebelar, origem coerente com seu surgimento no ramo vestibular do VIII par craniano nessa topografia."
+        },
+        {
+          "indice": 1,
+          "correta": false,
+          "comentario": "A fossa posterior de linha média é a localização típica do meduloblastoma no material, não do schwannoma vestibular, que se origina lateralmente no ângulo pontocerebelar."
+        },
+        {
+          "indice": 2,
+          "correta": false,
+          "comentario": "A região selar é a localização de PitNETs e craniofaringiomas no material, tumores de origem hipofisária ou da bolsa de Rathke, não do schwannoma vestibular."
+        },
+        {
+          "indice": 3,
+          "correta": false,
+          "comentario": "O hemisfério cerebelar lateral é a localização mais comum do astrocitoma pilocítico no material, tumor intra-axial distinto do schwannoma, que é extra-axial no ângulo pontocerebelar."
+        },
+        {
+          "indice": 4,
+          "correta": false,
+          "comentario": "O lobo temporal não consta no material como localização do schwannoma vestibular, tumor que se origina do VIII par no ângulo pontocerebelar."
+        }
+      ]
     },
     {
       "id": "tumores-snc-51",
@@ -30553,7 +30580,34 @@
         "testeDeOcultacao": null,
         "unicaMelhorResposta": null,
         "equidadeRevisada": null
-      }
+      },
+      "explicacaoPorAlternativa": [
+        {
+          "indice": 0,
+          "correta": true,
+          "comentario": "Reproduz a tríade descrita no material: perda auditiva neurossensorial unilateral de alta frequência, zumbido agudo ipsilateral e desequilíbrio leve com tontura, sendo a vertigem rotatória incomum."
+        },
+        {
+          "indice": 1,
+          "correta": false,
+          "comentario": "Descreve cefaleia, vômitos em jato e papiledema, sinais de hipertensão intracraniana no material, não a tríade específica do schwannoma vestibular."
+        },
+        {
+          "indice": 2,
+          "correta": false,
+          "comentario": "Descreve amenorreia, galactorreia e hemianopsia bitemporal, manifestações de PitNETs no material, não do schwannoma vestibular."
+        },
+        {
+          "indice": 3,
+          "correta": false,
+          "comentario": "Descreve abulia, demência e alterações de personalidade, manifestações de lesão do lobo frontal no material, sem relação com o schwannoma vestibular."
+        },
+        {
+          "indice": 4,
+          "correta": false,
+          "comentario": "Descreve alucinações auditivas, déjà-vu e alterações de memória, manifestações de lesão do lobo temporal no material, distintas da tríade otológica do schwannoma."
+        }
+      ]
     },
     {
       "id": "tumores-snc-52",
@@ -30655,7 +30709,34 @@
         "statusDireitos": "pendente_verificacao",
         "observacoes": "Uso educacional interno. A fotografia do slide não contém identificadores de paciente; a autoria/licença da imagem técnica incorporada ao slide não foi confirmada de forma independente.",
         "tipo": "fotomicrografia_real"
-      }
+      },
+      "explicacaoPorAlternativa": [
+        {
+          "indice": 0,
+          "correta": true,
+          "comentario": "Reproduz a descrição do material: zonas hipercelulares compactas (Antoni A) com corpos de Verocay e áreas frouxas (Antoni B), os dois padrões histológicos clássicos do schwannoma vestibular."
+        },
+        {
+          "indice": 1,
+          "correta": false,
+          "comentario": "Descreve padrão bifásico com fibras de Rosenthal, achado histológico do astrocitoma pilocítico no material, não do schwannoma vestibular."
+        },
+        {
+          "indice": 2,
+          "correta": false,
+          "comentario": "Descreve retículo estrelado com queratina úmida e cristais de colesterol, achado do craniofaringioma adamantinomatoso no material, não do schwannoma vestibular."
+        },
+        {
+          "indice": 3,
+          "correta": false,
+          "comentario": "Descreve halo em 'ovo frito' com vasos em 'tela de galinheiro', achado histológico do oligodendroglioma no material, não do schwannoma vestibular."
+        },
+        {
+          "indice": 4,
+          "correta": false,
+          "comentario": "Descreve necrose em paliçada com proliferação microvascular, achados histológicos do glioblastoma no material, tumor de grau muito mais alto que o schwannoma vestibular."
+        }
+      ]
     },
     {
       "id": "tumores-snc-53",
@@ -30740,7 +30821,34 @@
         "testeDeOcultacao": null,
         "unicaMelhorResposta": null,
         "equidadeRevisada": null
-      }
+      },
+      "explicacaoPorAlternativa": [
+        {
+          "indice": 0,
+          "correta": true,
+          "comentario": "Reproduz o critério do material: observação/vigilância é indicada para tumores pequenos (<1,5 cm), estáveis, ou em pacientes idosos."
+        },
+        {
+          "indice": 1,
+          "correta": false,
+          "comentario": "Contraria o material, que reserva a vigilância a tumores pequenos e estáveis, não a tumores sintomáticos de qualquer tamanho, que exigem intervenção."
+        },
+        {
+          "indice": 2,
+          "correta": false,
+          "comentario": "Restringe a indicação ao comprometimento do nervo facial, critério não descrito no material para a escolha de vigilância no schwannoma vestibular."
+        },
+        {
+          "indice": 3,
+          "correta": false,
+          "comentario": "Atribui à vigilância o papel reservado no material à radiocirurgia estereotáxica, indicada especificamente para tumores de médio porte."
+        },
+        {
+          "indice": 4,
+          "correta": false,
+          "comentario": "Inverte a indicação: o material reserva a vigilância a tumores pequenos e estáveis, não a tumores grandes, que exigem intervenção cirúrgica."
+        }
+      ]
     },
     {
       "id": "tumores-snc-54",
@@ -30825,7 +30933,34 @@
         "testeDeOcultacao": null,
         "unicaMelhorResposta": null,
         "equidadeRevisada": null
-      }
+      },
+      "explicacaoPorAlternativa": [
+        {
+          "indice": 0,
+          "correta": true,
+          "comentario": "A perda auditiva neurossensorial unilateral de alta frequência com zumbido ipsilateral é descrita no material como típica do schwannoma vestibular, favorecendo esse diagnóstico frente ao meningioma."
+        },
+        {
+          "indice": 1,
+          "correta": false,
+          "comentario": "A captação homogênea com cauda dural é achado radiológico típico do meningioma no material, não um achado que distinga o schwannoma vestibular dessa mesma topografia."
+        },
+        {
+          "indice": 2,
+          "correta": false,
+          "comentario": "A base de implantação larga na dura-máter é achado radiológico do meningioma no material, favorecendo esse diagnóstico, não o de schwannoma vestibular."
+        },
+        {
+          "indice": 3,
+          "correta": false,
+          "comentario": "O achado incidental assintomático em idoso é citado no material para meningiomas pequenos, não como característica que distingue o schwannoma vestibular."
+        },
+        {
+          "indice": 4,
+          "correta": false,
+          "comentario": "A origem nas células da capa aracnoide é descrita no material para o meningioma, não para o schwannoma vestibular, que se origina das células de Schwann."
+        }
+      ]
     },
     {
       "id": "tumores-snc-55",
@@ -30908,7 +31043,34 @@
         "testeDeOcultacao": null,
         "unicaMelhorResposta": null,
         "equidadeRevisada": null
-      }
+      },
+      "explicacaoPorAlternativa": [
+        {
+          "indice": 0,
+          "correta": true,
+          "comentario": "Reproduz corretamente a descrição do material: o padrão Antoni B corresponde às áreas frouxas na histologia do schwannoma vestibular."
+        },
+        {
+          "indice": 1,
+          "correta": false,
+          "comentario": "Contraria o material, que descreve a vertigem rotatória clássica como incomum, sendo o desequilíbrio leve com tontura a manifestação vestibular mais frequente (61%)."
+        },
+        {
+          "indice": 2,
+          "correta": false,
+          "comentario": "Inverte o dado do material, que descreve a perda auditiva do schwannoma vestibular como predominantemente de alta frequência, não de baixa frequência."
+        },
+        {
+          "indice": 3,
+          "correta": false,
+          "comentario": "Contraria o material, que indica vigilância (não radiocirurgia) como conduta preferencial para tumores pequenos e estáveis, reservando a radiocirurgia para tumores de médio porte."
+        },
+        {
+          "indice": 4,
+          "correta": false,
+          "comentario": "Inverte as definições histológicas do material: é o Antoni A que corresponde às zonas compactas, e o Antoni B às áreas frouxas, não o inverso."
+        }
+      ]
     },
     {
       "id": "tumores-snc-56",
@@ -30992,7 +31154,34 @@
         "testeDeOcultacao": null,
         "unicaMelhorResposta": null,
         "equidadeRevisada": null
-      }
+      },
+      "explicacaoPorAlternativa": [
+        {
+          "indice": 0,
+          "correta": true,
+          "comentario": "Reproduz os exemplos de PitNETs funcionantes citados no material: prolactinomas, causando amenorreia e galactorreia, e adenomas de ACTH, causando doença de Cushing."
+        },
+        {
+          "indice": 1,
+          "correta": false,
+          "comentario": "Cita o craniofaringioma, tumor distinto originado na bolsa de Rathke no material, e não classificado como PitNET (tumor neuroendócrino hipofisário)."
+        },
+        {
+          "indice": 2,
+          "correta": false,
+          "comentario": "Cita meningiomas e schwannomas selares, tumores extra-axiais não classificados como PitNETs funcionantes no material."
+        },
+        {
+          "indice": 3,
+          "correta": false,
+          "comentario": "Cita astrocitomas pilocíticos do hipotálamo, tumores gliais que o material não classifica entre os PitNETs funcionantes."
+        },
+        {
+          "indice": 4,
+          "correta": false,
+          "comentario": "Cita meduloblastomas ectópicos, tumor embrionário de fossa posterior no material, sem relação com os PitNETs funcionantes da região selar."
+        }
+      ]
     },
     {
       "id": "tumores-snc-57",
@@ -31076,7 +31265,34 @@
         "testeDeOcultacao": null,
         "unicaMelhorResposta": null,
         "equidadeRevisada": null
-      }
+      },
+      "explicacaoPorAlternativa": [
+        {
+          "indice": 0,
+          "correta": true,
+          "comentario": "Reproduz a descrição do material: os PitNETs não funcionantes manifestam-se tardiamente por compressão do quiasma óptico, causando a clássica hemianopsia bitemporal."
+        },
+        {
+          "indice": 1,
+          "correta": false,
+          "comentario": "Descreve amenorreia e galactorreia precoces, manifestações do PitNET funcionante secretor de prolactina no material, não do PitNET não funcionante."
+        },
+        {
+          "indice": 2,
+          "correta": false,
+          "comentario": "Descreve a doença de Cushing por hipersecreção de ACTH, manifestação do PitNET funcionante corticotrófico no material, não do não funcionante."
+        },
+        {
+          "indice": 3,
+          "correta": false,
+          "comentario": "Descreve diplopia por VI par, sinal de hipertensão intracraniana no material, sem relação com a manifestação tardia dos PitNETs não funcionantes."
+        },
+        {
+          "indice": 4,
+          "correta": false,
+          "comentario": "Descreve ataxia troncular e apendicular, manifestação de lesão de fossa posterior no material, sem relação com os PitNETs da região selar."
+        }
+      ]
     },
     {
       "id": "tumores-snc-58",
@@ -31158,7 +31374,34 @@
         "testeDeOcultacao": null,
         "unicaMelhorResposta": null,
         "equidadeRevisada": null
-      }
+      },
+      "explicacaoPorAlternativa": [
+        {
+          "indice": 0,
+          "correta": true,
+          "comentario": "Reproduz a descrição do material: o craniofaringioma adamantinomatoso é mais comum em crianças, cístico, com conteúdo em 'óleo de motor' e calcificações proeminentes à TC."
+        },
+        {
+          "indice": 1,
+          "correta": false,
+          "comentario": "Descreve predomínio em adultos com lesão sólida, perfil que o material atribui ao craniofaringioma papilar, não ao adamantinomatoso."
+        },
+        {
+          "indice": 2,
+          "correta": false,
+          "comentario": "Atribui a mutação BRAF p.V600E ao adamantinomatoso, quando o material afirma explicitamente a ausência dessa mutação nesse subtipo, associando-a ao papilar."
+        },
+        {
+          "indice": 3,
+          "correta": false,
+          "comentario": "Atribui origem nas células da capa aracnoide, célula de origem do meningioma no material, não do craniofaringioma, que se origina na bolsa de Rathke."
+        },
+        {
+          "indice": 4,
+          "correta": false,
+          "comentario": "Descreve células de Schwann dispostas em Antoni A/B, achado histológico do schwannoma no material, sem relação com o craniofaringioma."
+        }
+      ]
     },
     {
       "id": "tumores-snc-59",
@@ -31240,7 +31483,34 @@
         "testeDeOcultacao": null,
         "unicaMelhorResposta": null,
         "equidadeRevisada": null
-      }
+      },
+      "explicacaoPorAlternativa": [
+        {
+          "indice": 0,
+          "correta": false,
+          "comentario": "Descreve predomínio em crianças com componente cístico, perfil que o material atribui ao craniofaringioma adamantinomatoso, não ao papilar."
+        },
+        {
+          "indice": 1,
+          "correta": true,
+          "comentario": "Reproduz a descrição do material: o craniofaringioma papilar ocorre quase exclusivamente em adultos, com lesão predominantemente sólida."
+        },
+        {
+          "indice": 2,
+          "correta": false,
+          "comentario": "Restringe o tumor a idosos acima de 80 anos com calcificações extensas, faixa etária e achado não descritos no material para o craniofaringioma papilar."
+        },
+        {
+          "indice": 3,
+          "correta": false,
+          "comentario": "Localiza o tumor na fossa posterior, junto ao teto do quarto ventrículo, quando o craniofaringioma é tumor da região selar, não da fossa posterior."
+        },
+        {
+          "indice": 4,
+          "correta": false,
+          "comentario": "Associa o tumor à neurofibromatose tipo 1 e ao hipotálamo, associação que o material reserva ao astrocitoma pilocítico, não ao craniofaringioma papilar."
+        }
+      ]
     },
     {
       "id": "tumores-snc-60",
@@ -31326,7 +31596,34 @@
         "testeDeOcultacao": null,
         "unicaMelhorResposta": null,
         "equidadeRevisada": null
-      }
+      },
+      "explicacaoPorAlternativa": [
+        {
+          "indice": 0,
+          "correta": true,
+          "comentario": "Reproduz os achados desejáveis do adamantinomatoso listados no material: imunorreatividade nuclear para β-catenina, mutação em CTNNB1 e ausência de mutação BRAF p.V600E."
+        },
+        {
+          "indice": 1,
+          "correta": false,
+          "comentario": "Atribui a mutação em CTNNB1 ao subtipo papilar, quando o material a lista como achado do adamantinomatoso, não do papilar."
+        },
+        {
+          "indice": 2,
+          "correta": false,
+          "comentario": "Afirma presença obrigatória de BRAF p.V600E no adamantinomatoso, quando o material descreve exatamente o oposto: ausência dessa mutação nesse subtipo."
+        },
+        {
+          "indice": 3,
+          "correta": false,
+          "comentario": "Afirma que os dois subtipos compartilham os mesmos critérios moleculares essenciais, quando o material os diferencia por marcadores distintos entre adamantinomatoso e papilar."
+        },
+        {
+          "indice": 4,
+          "correta": false,
+          "comentario": "Atribui a retenção nuclear de ATRX ao craniofaringioma adamantinomatoso, quando o material a descreve como achado desejável do oligodendroglioma, tumor não relacionado."
+        }
+      ]
     },
     {
       "id": "tumores-snc-61",
@@ -31427,7 +31724,34 @@
         "statusDireitos": "pendente_verificacao",
         "observacoes": "Uso educacional interno. A fotografia do slide não contém identificadores de paciente; a autoria/licença da imagem técnica incorporada ao slide não foi confirmada de forma independente.",
         "tipo": "painel_clinico_misto"
-      }
+      },
+      "explicacaoPorAlternativa": [
+        {
+          "indice": 0,
+          "correta": true,
+          "comentario": "O material associa a hemianopsia bitemporal à compressão do quiasma óptico por tumores selares, citando os PitNETs não funcionantes como causa tardia típica desse achado."
+        },
+        {
+          "indice": 1,
+          "correta": false,
+          "comentario": "O meduloblastoma causa hidrocefalia obstrutiva por localização na fossa posterior, mecanismo e topografia diferentes da compressão quiasmática selar descrita no caso."
+        },
+        {
+          "indice": 2,
+          "correta": false,
+          "comentario": "O meningioma de convexidade parafalcino não é relacionado no material à compressão do quiasma óptico, mecanismo específico dos tumores da região selar."
+        },
+        {
+          "indice": 3,
+          "correta": false,
+          "comentario": "O comprometimento do VI par craniano causa diplopia no material, não hemianopsia bitemporal, e o schwannoma vestibular localiza-se no ângulo pontocerebelar, não na região selar."
+        },
+        {
+          "indice": 4,
+          "correta": false,
+          "comentario": "A hemianopsia bitemporal decorre de lesão quiasmática/selar no material, não de infiltração occipital, tornando essa hipótese incoerente com a campimetria descrita."
+        }
+      ]
     },
     {
       "id": "tumores-snc-62",
@@ -31513,7 +31837,34 @@
         "testeDeOcultacao": null,
         "unicaMelhorResposta": null,
         "equidadeRevisada": null
-      }
+      },
+      "explicacaoPorAlternativa": [
+        {
+          "indice": 0,
+          "correta": true,
+          "comentario": "Reproduz o critério citado no material: a expressão de Ki-67 (MIB1) é utilizada como indicador da proliferação tumoral no adenoma hipofisário."
+        },
+        {
+          "indice": 1,
+          "correta": false,
+          "comentario": "Contraria o material, que classifica a destruição da estrutura acinar normal como achado histológico essencial, não irrelevante, para o diagnóstico."
+        },
+        {
+          "indice": 2,
+          "correta": false,
+          "comentario": "Inverte a classificação do material, que lista o rompimento da fibra de reticulina como achado desejável, não como critério essencial."
+        },
+        {
+          "indice": 3,
+          "correta": false,
+          "comentario": "Contraria o material, que baseia justamente a subclassificação dos PitNETs na imunorreatividade para hormônios hipofisários e/ou fatores de transcrição."
+        },
+        {
+          "indice": 4,
+          "correta": false,
+          "comentario": "Contraria o material, que cita as citoqueratinas de baixo peso molecular como achado especialmente relevante para tumores somatotróficos e corticotróficos."
+        }
+      ]
     },
     {
       "id": "tumores-snc-63",
@@ -31596,7 +31947,34 @@
         "testeDeOcultacao": null,
         "unicaMelhorResposta": null,
         "equidadeRevisada": null
-      }
+      },
+      "explicacaoPorAlternativa": [
+        {
+          "indice": 0,
+          "correta": true,
+          "comentario": "Reproduz a classificação do material: o meduloblastoma é Grau 4 da WHO, típico da primeira década de vida, com curso clínico curto, de semanas."
+        },
+        {
+          "indice": 1,
+          "correta": false,
+          "comentario": "Atribui Grau 1 e curso lento ao longo de anos, perfil oposto ao descrito no material, que classifica o meduloblastoma como Grau 4 de curso agudo."
+        },
+        {
+          "indice": 2,
+          "correta": false,
+          "comentario": "Atribui Grau 2 e predomínio em adultos jovens, quando o material classifica o meduloblastoma como Grau 4, típico da primeira década de vida."
+        },
+        {
+          "indice": 3,
+          "correta": false,
+          "comentario": "Atribui Grau 3 e apresentação na terceira década, quando o material especifica Grau 4 e apresentação típica na primeira década."
+        },
+        {
+          "indice": 4,
+          "correta": false,
+          "comentario": "Restringe o tumor a pacientes acima de 60 anos, faixa etária incompatível com a primeira década de vida descrita no material como típica do meduloblastoma."
+        }
+      ]
     },
     {
       "id": "tumores-snc-64",
@@ -31696,7 +32074,34 @@
         "statusDireitos": "pendente_verificacao",
         "observacoes": "Uso educacional interno. A fotografia do slide não contém identificadores de paciente; a autoria/licença da imagem técnica incorporada ao slide não foi confirmada de forma independente.",
         "tipo": "imagem_clinica_real"
-      }
+      },
+      "explicacaoPorAlternativa": [
+        {
+          "indice": 0,
+          "correta": false,
+          "comentario": "O material não descreve o astrocitoma pilocítico em relação à origem ventricular do teto ou assoalho, não sendo o diferencial citado para essa característica específica do meduloblastoma."
+        },
+        {
+          "indice": 1,
+          "correta": true,
+          "comentario": "O material afirma explicitamente que o meduloblastoma surge do teto do quarto ventrículo, ao contrário dos ependimomas, que surgem do assoalho."
+        },
+        {
+          "indice": 2,
+          "correta": false,
+          "comentario": "O craniofaringioma origina-se na bolsa de Rathke, na região selar, no material — sem relação com o teto ou assoalho do quarto ventrículo da fossa posterior."
+        },
+        {
+          "indice": 3,
+          "correta": false,
+          "comentario": "O schwannoma vestibular origina-se no ângulo pontocerebelar no material, topografia distinta do quarto ventrículo, sem relação com o diferencial teto/assoalho."
+        },
+        {
+          "indice": 4,
+          "correta": false,
+          "comentario": "O meningioma origina-se na dura-máter (capa aracnoide) no material, estrutura extra-axial sem relação com a origem ventricular do meduloblastoma."
+        }
+      ]
     },
     {
       "id": "tumores-snc-65",
@@ -31779,7 +32184,34 @@
         "testeDeOcultacao": null,
         "unicaMelhorResposta": null,
         "equidadeRevisada": null
-      }
+      },
+      "explicacaoPorAlternativa": [
+        {
+          "indice": 0,
+          "correta": true,
+          "comentario": "Reproduz a descrição do material: o meduloblastoma causa hidrocefalia obstrutiva aguda e tem alta propensão à disseminação liquórica precoce pelo neuroeixo, com metástases em gota."
+        },
+        {
+          "indice": 1,
+          "correta": false,
+          "comentario": "Descreve disseminação hematogênica isolada para pulmão e fígado, via não descrita no material como propensão precoce do meduloblastoma, que dissemina-se principalmente pelo líquor."
+        },
+        {
+          "indice": 2,
+          "correta": false,
+          "comentario": "Restringe a disseminação à contiguidade local sem envolvimento liquórico, contrariando a semeadura extramedular pelo neuroeixo descrita no material."
+        },
+        {
+          "indice": 3,
+          "correta": false,
+          "comentario": "Nega a hidrocefalia, contrariando a localização do meduloblastoma no teto do quarto ventrículo, que obstrui o fluxo liquórico e causa hidrocefalia obstrutiva aguda."
+        },
+        {
+          "indice": 4,
+          "correta": false,
+          "comentario": "Atribui às metástases ósseas a via predominante de disseminação, quando o material descreve a semeadura liquórica pelo neuroeixo como a via característica desse tumor."
+        }
+      ]
     },
     {
       "id": "tumores-snc-66",
@@ -31864,7 +32296,34 @@
         "testeDeOcultacao": null,
         "unicaMelhorResposta": null,
         "equidadeRevisada": null
-      }
+      },
+      "explicacaoPorAlternativa": [
+        {
+          "indice": 0,
+          "correta": true,
+          "comentario": "O astrocitoma pilocítico é cístico com nódulo mural e evolução lenta (criança 1); o meduloblastoma é massa sólida de linha média do teto do 4º ventrículo, com curso curto e hidrocefalia aguda (criança 2)."
+        },
+        {
+          "indice": 1,
+          "correta": false,
+          "comentario": "Inverte os dois diagnósticos: a lesão cística lateral com evolução em meses corresponde ao astrocitoma pilocítico, não ao meduloblastoma, que tem curso agudo e localização de linha média."
+        },
+        {
+          "indice": 2,
+          "correta": false,
+          "comentario": "Atribui craniofaringioma e schwannoma vestibular, tumores de região selar e ângulo pontocerebelar no material, incompatíveis com as apresentações de fossa posterior descritas nos dois casos."
+        },
+        {
+          "indice": 3,
+          "correta": false,
+          "comentario": "Atribui meningioma e glioblastoma, tumor extra-axial raro na infância e tumor tipicamente de adultos entre 55 e 85 anos, perfis incompatíveis com as duas crianças descritas."
+        },
+        {
+          "indice": 4,
+          "correta": false,
+          "comentario": "Atribui o mesmo diagnóstico às duas crianças, ignorando as diferenças de localização, aspecto radiológico e curso clínico entre os dois casos descritos."
+        }
+      ]
     },
     {
       "id": "tumores-snc-67",
@@ -31947,7 +32406,34 @@
         "testeDeOcultacao": null,
         "unicaMelhorResposta": null,
         "equidadeRevisada": null
-      }
+      },
+      "explicacaoPorAlternativa": [
+        {
+          "indice": 0,
+          "correta": true,
+          "comentario": "Reproduz a orientação do material: ressecção cirúrgica máxima segura seguida obrigatoriamente de radioterapia crânio-espinal e quimioterapia sistêmica adjuvante."
+        },
+        {
+          "indice": 1,
+          "correta": false,
+          "comentario": "Propõe vigilância ativa isolada, contrariando a obrigatoriedade de radioterapia crânio-espinal e quimioterapia adjuvante descrita no material para o meduloblastoma."
+        },
+        {
+          "indice": 2,
+          "correta": false,
+          "comentario": "Afirma contraindicação à quimioterapia sistêmica, quando o material a inclui como parte obrigatória do tratamento adjuvante desse tumor."
+        },
+        {
+          "indice": 3,
+          "correta": false,
+          "comentario": "Dispensa a ressecção cirúrgica mesmo havendo hidrocefalia obstrutiva, contrariando a indicação de ressecção máxima segura descrita no material mesmo nesse cenário."
+        },
+        {
+          "indice": 4,
+          "correta": false,
+          "comentario": "Restringe a radioterapia ao leito tumoral local, contrariando a extensão crânio-espinal justificada no material pela disseminação liquórica precoce do meduloblastoma."
+        }
+      ]
     },
     {
       "id": "tumores-snc-68",
@@ -32028,7 +32514,34 @@
         "testeDeOcultacao": null,
         "unicaMelhorResposta": null,
         "equidadeRevisada": null
-      }
+      },
+      "explicacaoPorAlternativa": [
+        {
+          "indice": 0,
+          "correta": true,
+          "comentario": "Reproduz as metas cirúrgicas listadas no material: obter diagnóstico patológico definitivo, aliviar a compressão local e realizar ressecção total macroscópica (GTR) sempre que seguro."
+        },
+        {
+          "indice": 1,
+          "correta": false,
+          "comentario": "Restringe o objetivo cirúrgico à biópsia, adiando a ressecção para um segundo tempo, quando o material indica a ressecção total como meta já no procedimento inicial quando segura."
+        },
+        {
+          "indice": 2,
+          "correta": false,
+          "comentario": "Propõe corticoterapia isolada sem indicação cirúrgica, contrariando a craniotomia/microcirurgia como principal terapia de escolha descrita no material."
+        },
+        {
+          "indice": 3,
+          "correta": false,
+          "comentario": "Propõe a cirurgia como substituta das terapias adjuvantes, quando o material descreve essas terapias como complementares, não dispensadas pela ressecção completa."
+        },
+        {
+          "indice": 4,
+          "correta": false,
+          "comentario": "Prioriza a descompressão isolada e reserva a ressecção para casos refratários, invertendo a meta cirúrgica de já buscar a ressecção total quando segura."
+        }
+      ]
     },
     {
       "id": "tumores-snc-69",
@@ -32109,7 +32622,34 @@
         "testeDeOcultacao": null,
         "unicaMelhorResposta": null,
         "equidadeRevisada": null
-      }
+      },
+      "explicacaoPorAlternativa": [
+        {
+          "indice": 0,
+          "correta": true,
+          "comentario": "Reproduz a definição do material: a vigilância ativa é reservada a tumores benignos, assintomáticos e pequenos, com RM de controle a cada 6 a 12 meses."
+        },
+        {
+          "indice": 1,
+          "correta": false,
+          "comentario": "Atribui a vigilância a tumores malignos de alto grau recém-diagnosticados, quando o material reserva a esses casos o regime de Stupp, não a observação isolada."
+        },
+        {
+          "indice": 2,
+          "correta": false,
+          "comentario": "Generaliza a vigilância a qualquer tumor sintomático, contrariando o material, que a restringe a tumores assintomáticos e pequenos."
+        },
+        {
+          "indice": 3,
+          "correta": false,
+          "comentario": "Atribui a vigilância a tumores inoperáveis como alternativa definitiva à radioterapia, quando o material indica terapias adjuvantes para esses casos, não observação isolada."
+        },
+        {
+          "indice": 4,
+          "correta": false,
+          "comentario": "Restringe a indicação a razões exclusivamente anestésicas, critério não descrito no material como base para a escolha de vigilância ativa."
+        }
+      ]
     },
     {
       "id": "tumores-snc-70",
@@ -32211,7 +32751,34 @@
         "statusDireitos": "pendente_verificacao",
         "observacoes": "Uso educacional interno. A fotografia do slide não contém identificadores de paciente; a autoria/licença da imagem técnica incorporada ao slide não foi confirmada de forma independente.",
         "tipo": "imagem_clinica_real"
-      }
+      },
+      "explicacaoPorAlternativa": [
+        {
+          "indice": 0,
+          "correta": true,
+          "comentario": "A lesão intra-axial infiltrativa com necrose central, realce em anel espesso e edema perilesional importante corresponde exatamente à descrição do material para o glioblastoma."
+        },
+        {
+          "indice": 1,
+          "correta": false,
+          "comentario": "O meningioma é extra-axial, com captação homogênea e cauda dural no material, achados diferentes da necrose central e do realce em anel da lesão intra-axial descrita."
+        },
+        {
+          "indice": 2,
+          "correta": false,
+          "comentario": "O schwannoma vestibular localiza-se no ângulo pontocerebelar no material, sem o padrão de necrose central e realce em anel da lesão intra-axial infiltrativa descrita."
+        },
+        {
+          "indice": 3,
+          "correta": false,
+          "comentario": "O astrocitoma pilocítico apresenta-se cístico com nódulo mural no material, padrão diferente da massa infiltrativa necrótica com realce em anel descrita no caso."
+        },
+        {
+          "indice": 4,
+          "correta": false,
+          "comentario": "O craniofaringioma adamantinomatoso é cístico, calcificado e de localização selar no material, incompatível com a lesão intra-axial com necrose central descrita."
+        }
+      ]
     },
     {
       "id": "tosse-hemoptise-07",
