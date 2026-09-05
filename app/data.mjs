@@ -1,3 +1,5 @@
+import { enrichQuestionWithConcepts } from "./concept-integration.mjs";
+
 export const SPEC_IDS = [
   "antimicrobianos-fundamentos", "disturbios-sodio-agua-feitas", "disturbios-sodio-agua",
   "endocardite-antibioticoterapia", "endocardite-feitas", "endocardite-revisao-desempenho",
@@ -63,7 +65,15 @@ export function selecionarQuestoes(banco, spec) {
 // presente, é repassado como `sessionMeta` e chega ao registro exportado
 // (ver `_shared/app.js`, saveRegistro) para distinguir sessão curada de
 // dinâmica sem quebrar o formato legado de registros antigos.
-export function toQuizData(spec, questions, fontesDocument, meta = null) {
+//
+// `conceptIntegration` é opcional e aditivo do mesmo jeito: quando presente
+// (já carregado por `loadConceptIntegrationSafe`, de app/concept-integration.mjs
+// — nunca um fetch daqui, toQuizData continua pura/síncrona), cada item
+// passa por `enrichQuestionWithConcepts`, que só anexa `centralConceptRef`/
+// `conceptRefs` quando a questão tem vínculo. Chamado do mesmo jeito pelas
+// três origens de sessão (quiz.mjs, sessao.mjs, lista.mjs) — nenhuma view
+// reconstrói essa relação por conta própria.
+export function toQuizData(spec, questions, fontesDocument, meta = null, conceptIntegration = null) {
   const fontes = fontesDocument.fontes || fontesDocument;
   const used = new Set(questions.flatMap(q => q.referencias || []));
   return {
@@ -71,7 +81,10 @@ export function toQuizData(spec, questions, fontesDocument, meta = null) {
     title: spec.title,
     description: spec.description || "",
     footnote: spec.footnote || "",
-    questions: questions.map(q => ({ id:q.id, tema:q.tema, cat:q.categoria, classificacao:q.classificacao, q:q.pergunta, img:q.imagem ? resolveImagePath(q.imagem) : (q.img || null), imgAlt:q.imagemLegenda || q.imagemMeta?.alt || q.imgAlt || "", options:q.alternativas, correct:q.correta, exp:q.explicacao, ref:q.referencias || [], itemVersion:q.versaoEditorial || 1, editorialState:q.estadoEditorial || null })),
+    questions: questions.map(q => {
+      const item = { id:q.id, tema:q.tema, cat:q.categoria, classificacao:q.classificacao, q:q.pergunta, img:q.imagem ? resolveImagePath(q.imagem) : (q.img || null), imgAlt:q.imagemLegenda || q.imagemMeta?.alt || q.imgAlt || "", options:q.alternativas, correct:q.correta, exp:q.explicacao, ref:q.referencias || [], itemVersion:q.versaoEditorial || 1, editorialState:q.estadoEditorial || null };
+      return conceptIntegration ? enrichQuestionWithConcepts(item, conceptIntegration) : item;
+    }),
     fontes: Object.fromEntries([...used].map(slug => [slug, fontes[slug] || slug])),
     sessionMeta: meta
   };

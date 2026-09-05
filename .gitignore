@@ -9,3 +9,8 @@ _banco/_archive/
 node_modules/
 Thumbs.db
 .DS_Store
+
+# Piloto de integração conceitual (Tumores do SNC) — overrides locais,
+# nunca no artefato publicável. Ver _banco/conceitos/PILOTO-TUMORES-SNC.md.
+_banco/conceitos/materiais-fontes.local.json
+_banco/conceitos/materiais-index.local.json

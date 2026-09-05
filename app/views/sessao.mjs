@@ -1,4 +1,5 @@
 import { loadBanco, loadFontes, toQuizData } from "../data.mjs";
+import { loadConceptIntegrationSafe } from "../concept-integration.mjs";
 import { resolveDynamicRoute, FILTER_FIELDS } from "../dynamic-session.mjs";
 import { quizShellHtml, escapeText } from "./quiz-shell.mjs";
 import { readCompletedQuestionIds } from "../store.mjs";
@@ -20,14 +21,14 @@ export function buildSizeNotice({ sizeReduced, eligibleCount, includedCount }) {
 }
 
 export async function renderSessaoView(root, { route, signal }) {
-  const banco = await loadBanco({ signal });
+  const [banco, conceptIntegration] = await Promise.all([loadBanco({ signal }), loadConceptIntegrationSafe({ signal })]);
   const excludeCompleted = route.query.get("excluirFeitas") === "1";
   const completedIds = excludeCompleted ? readCompletedQuestionIds() : new Set();
   const availableBanco = excludeCompleted ? { ...banco, questoes: banco.questoes.filter(q => !completedIds.has(q.id)) } : banco;
-  const { session, spec, included, eligibleCount, includedCount, sizeReduced, highlightIncluded } = resolveDynamicRoute(availableBanco, route.query);
+  const { session, spec, included, eligibleCount, includedCount, sizeReduced, highlightIncluded } = resolveDynamicRoute(availableBanco, route.query, conceptIntegration);
   const fontes = await loadFontes({ signal });
   const meta = { type: "dynamic", specId: null, filter: session.filter, eligibleCount, includedCount };
-  const quizData = toQuizData(spec, included, fontes, meta);
+  const quizData = toQuizData(spec, included, fontes, meta, conceptIntegration);
   const filtersHtml = `<div class="active-filters" role="note"><strong>Filtros ativos:</strong> ${escapeText(describeActiveFilters(session.filter))} <span class="muted">(${includedCount} de ${eligibleCount} questão(ões) elegível(is))</span></div>${buildSizeNotice({ sizeReduced, eligibleCount, includedCount })}<div id="session-announcer" class="visually-hidden" role="status" aria-live="polite"></div>`;
   root.innerHTML = quizShellHtml({ eyebrow: "Sessão dinâmica", backHref: "#/seletor", backLabel: "Voltar ao seletor", extraHtml: filtersHtml });
   window.QuestoesApp.initQuiz(quizData, root);

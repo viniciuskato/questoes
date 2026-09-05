@@ -3,6 +3,7 @@
 // (`quizShellHtml` + `window.QuestoesApp.initQuiz`); nada de renderização
 // própria aqui.
 import { loadBanco, loadFontes, toQuizData } from "../data.mjs";
+import { loadConceptIntegrationSafe } from "../concept-integration.mjs";
 import { decodeCapsulePayload, toCapsuleSpec, resolveCapsuleQuestions, capsuleSummary, CAPSULE_MODE_LABEL } from "../capsule.mjs";
 import { quizShellHtml, escapeText } from "./quiz-shell.mjs";
 
@@ -20,13 +21,13 @@ export function buildCapsuleInfoHtml(payload, summary) {
 
 export async function renderListaView(root, { route, signal }) {
   const payload = await decodeCapsulePayload(route.query.get("d"));
-  const banco = await loadBanco({ signal });
+  const [banco, conceptIntegration] = await Promise.all([loadBanco({ signal }), loadConceptIntegrationSafe({ signal })]);
   const { questions, missingIds } = resolveCapsuleQuestions(banco.questoes, payload);
   const fontes = await loadFontes({ signal });
   const spec = toCapsuleSpec(payload);
   const summary = capsuleSummary(payload);
   const meta = { type: "capsule", specId: spec.quizId, filter: null, eligibleCount: payload.questionIds.length, includedCount: questions.length, mode: payload.mode, order: payload.order, answerReveal: payload.answerReveal };
-  const quizData = toQuizData(spec, questions, fontes, meta);
+  const quizData = toQuizData(spec, questions, fontes, meta, conceptIntegration);
   quizData.order = payload.order;
   quizData.answerReveal = payload.answerReveal;
   const infoHtml = `${buildCapsuleInfoHtml(payload, summary)}${buildCapsuleMissingNotice(missingIds)}`;

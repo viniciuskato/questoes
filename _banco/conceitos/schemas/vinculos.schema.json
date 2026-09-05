@@ -1,0 +1,48 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "vinculos.schema.json",
+  "title": "Vínculos questão ↔ conceito",
+  "description": "Só a relação qId ↔ conceptId. Nunca contém âncora, URL ou materialId — isso pertence ao manifesto do material.",
+  "type": "object",
+  "required": ["schemaVersion", "vinculos"],
+  "additionalProperties": false,
+  "properties": {
+    "schemaVersion": { "const": 1 },
+    "vinculos": {
+      "type": "array",
+      "items": { "$ref": "#/definitions/vinculo" }
+    }
+  },
+  "definitions": {
+    "vinculo": {
+      "type": "object",
+      "required": ["qId", "conceptRefs"],
+      "additionalProperties": false,
+      "properties": {
+        "qId": { "type": "string", "minLength": 1 },
+        "conceptRefs": {
+          "type": "array",
+          "minItems": 1,
+          "items": { "$ref": "#/definitions/conceptRef" }
+        },
+        "distractorConceptRefs": {
+          "type": "object",
+          "description": "Índice de alternativa (string, 0-based) -> conceptId do erro conceitual que ela representa. Fundação do piloto — preenchido só em poucas questões de exemplo.",
+          "additionalProperties": { "type": "string" }
+        }
+      }
+    },
+    "conceptRef": {
+      "type": "object",
+      "required": ["conceptId", "papel"],
+      "additionalProperties": false,
+      "properties": {
+        "conceptId": { "type": "string" },
+        "papel": {
+          "type": "string",
+          "enum": ["central", "secundario", "distrator", "prerequisito"]
+        }
+      }
+    }
+  }
+}

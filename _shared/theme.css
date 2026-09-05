@@ -270,6 +270,9 @@ body[data-view="focus"] .refs {
 }
 .question-card.answered .explanation, .question-card.reviewing-open .explanation, .question-card.reviewing-choice .explanation { display: block; }
 .explanation strong { color: var(--text); }
+
+.concept-actions { display: none; margin-top: 0.6rem; flex-wrap: wrap; gap: 0.5rem; }
+.question-card.answered .concept-actions, .question-card.reviewing-open .concept-actions, .question-card.reviewing-choice .concept-actions { display: flex; }
 .ref-tag { color: var(--accent); font-weight: 600; }
 
 /* Cápsulas com "revelação de respostas só ao final" (#/lista): a resposta

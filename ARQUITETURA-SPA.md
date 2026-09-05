@@ -25,7 +25,7 @@ A busca global do Início consulta as 393 questões do banco: para as que perten
 
 ## Contrato da rota `#/sessao`
 
-Parâmetros aceitos (todos opcionais, exceto que ao menos algum filtro normalmente faz sentido): `area`, `disciplina`, `tema`, `subtema`, `complexidade`, `competencia`, `contexto`, `tag` (repetível), `tamanho` (`10`, `20`, `all`, ou inteiro positivo — padrão `all` se omitido), `highlight` (qId a priorizar/destacar). `app/dynamic-session.mjs` valida a forma da query antes de tocar no banco:
+Parâmetros aceitos (todos opcionais, exceto que ao menos algum filtro normalmente faz sentido): `area`, `disciplina`, `tema`, `subtema`, `complexidade`, `competencia`, `contexto`, `tag` (repetível), `conceptId`, `tamanho` (`10`, `20`, `all`, ou inteiro positivo — padrão `all` se omitido), `highlight` (qId a priorizar/destacar). `app/dynamic-session.mjs` valida a forma da query antes de tocar no banco:
 
 - parâmetro desconhecido → erro compreensível, nunca ignorado silenciosamente;
 - parâmetro de valor único informado mais de uma vez → erro (só `tag` é repetível);
@@ -36,6 +36,49 @@ Parâmetros aceitos (todos opcionais, exceto que ao menos algum filtro normalmen
 Todos esses erros chegam a `app/main.mjs` pela mesma rota de tratamento de erro de `#/quiz/:specId` (nada duplicado): a view lança, o router captura e renderiza `.route-state.error` com link de volta ao seletor.
 
 **Seleção do subconjunto (documentado por ser uma decisão de produto, não só técnica):** os filtros determinam o conjunto elegível (`selectEligible`); o `tamanho` corta esse conjunto pegando as **N primeiras questões elegíveis na ordem canônica do banco** (`pickSessionSubset`) — determinístico, sem aleatoriedade e sem seed. Isso é o que garante que a URL seja copiável e que abrir o mesmo link em nova aba, depois de F5, ou voltar/avançar no histórico produza sempre a mesma seleção. O motor de quiz (`_shared/app.js`) continua sendo o único responsável por embaralhar a **ordem de exibição** a cada abertura da sessão — isso não muda a mesma seleção seguinte a um reload, só a ordem em que as questões aparecem dentro dela. Quando `highlight` aponta para uma questão elegível que ficaria fora do corte, ela é trocada para dentro do subconjunto (sem duplicar) para que a busca sempre entregue a questão de origem.
+
+### `conceptId` — seleção por conceito (piloto de integração conceitual)
+
+`conceptId` é um mecanismo de elegibilidade paralelo aos campos de
+taxonomia, não mais um deles: quando presente, a elegibilidade não vem de
+`classificacao.*`, vem de `_banco/conceitos/vinculos-questoes-conceitos.json`
+— só entram questões cujo vínculo tem `papel: "central"` para aquele
+conceito (`selectConceptCentralQIds`). `secundario`/`distrator`/
+`prerequisito` nunca entram na seleção padrão. Título/descrição da sessão
+vêm de `_banco/conceitos/conceitos.json` (`titulo`/`descricao` do
+conceito) em vez da concatenação de campos de taxonomia.
+
+Exige a integração conceitual carregada e disponível
+(`app/concept-integration.mjs`, `loadConceptIntegrationSafe` — passada
+como terceiro argumento de `resolveDynamicRoute`): se os arquivos de
+conceito estiverem ausentes/malformados, a rota lança erro compreensível
+(nunca cai para taxonomia como fallback silencioso, nunca produz sessão
+vazia) — o mesmo tratamento de erro de `#/quiz/:specId` mostra o link de
+volta ao seletor. `conceptId` inexistente ou sem nenhuma questão central
+também lançam erro claro, pelo mesmo caminho.
+
+`serializeDynamicRoute` trata `filter.conceptId` simetricamente — uma
+sessão por conceito é copiável/comparável do mesmo jeito que uma por
+taxonomia.
+
+Documentação completa do piloto (schemas, geração do índice de materiais,
+política de URL, testes): `_banco/conceitos/PILOTO-TUMORES-SNC.md`.
+
+### Enriquecimento conceitual (independente da seleção)
+
+Além da seleção por `conceptId`, `toQuizData()` (`app/data.mjs`) aceita um
+5º parâmetro opcional `conceptIntegration`: quando presente, cada item
+passa por `enrichQuestionWithConcepts` (`app/concept-integration.mjs`),
+que anexa `centralConceptRef`/`conceptRefs` só às questões com vínculo —
+puramente aditivo, nunca decide quais questões entram na sessão. As três
+views que chamam `toQuizData` (`quiz.mjs`, `sessao.mjs`, `lista.mjs`)
+carregam a integração do mesmo jeito e passam o resultado pronto — nenhuma
+reconstrói a relação por conta própria. `toQuizData` continua pura e
+síncrona (nenhum fetch/I/O dentro dela). `_shared/app.js` usa
+`item.centralConceptRef` para mostrar "Treinar este conceito" (sempre,
+rota interna) e "Revisar este conceito" (só quando `reviewUrl` está
+resolvido) na correção de qualquer questão integrada, em qualquer tipo de
+sessão.
 
 Quando o conjunto elegível é menor que o `tamanho` pedido, a sessão usa todas as elegíveis e mostra um aviso (`.bridge-note`) explicando a redução — nunca falha nem trunca silenciosamente.
 

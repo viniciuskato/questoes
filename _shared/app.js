@@ -226,6 +226,32 @@ function renderQuiz() {
     exp.innerHTML = `<strong>Explicação:</strong> ${item.exp}` + (refNums ? ` <span class="ref-tag">[${refNums}]</span>` : "");
     card.appendChild(exp);
 
+    // Ações conceituais (piloto Tumores do SNC): só aparecem quando a
+    // integração conceitual anexou centralConceptRef a este item
+    // (app/data.mjs -> app/concept-integration.mjs). "Treinar" é uma rota
+    // interna (#/sessao?conceptId=), sempre disponível; "Revisar" depende
+    // de reviewUrl resolvido a partir de materiais-index.json — ausente
+    // quando o material ainda não tem URL publicada configurada.
+    if (item.centralConceptRef) {
+      const conceptActions = document.createElement("div");
+      conceptActions.className = "concept-actions";
+      const trainLink = document.createElement("a");
+      trainLink.className = "button-secondary";
+      trainLink.href = `#/sessao?conceptId=${encodeURIComponent(item.centralConceptRef.conceptId)}&tamanho=all`;
+      trainLink.textContent = "Treinar este conceito →";
+      conceptActions.appendChild(trainLink);
+      if (item.centralConceptRef.reviewUrl) {
+        const reviewLink = document.createElement("a");
+        reviewLink.className = "button-secondary";
+        reviewLink.href = item.centralConceptRef.reviewUrl;
+        reviewLink.target = "_blank";
+        reviewLink.rel = "noopener";
+        reviewLink.textContent = "Revisar este conceito →";
+        conceptActions.appendChild(reviewLink);
+      }
+      card.appendChild(conceptActions);
+    }
+
     const quality = document.createElement("div");
     quality.className = "quality-review";
     quality.innerHTML = `<div class="quality-label">Como está a qualidade desta questão?</div>

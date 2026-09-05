@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "derived": true,
+  "generatedAt": "2026-09-05T11:27:47.379Z",
+  "materials": [
+    {
+      "materialId": "mat-med-neuroonc-tumores-snc",
+      "tema": "Tumores do Sistema Nervoso Central",
+      "sourceManifest": "mat-med-neuroonc-tumores-snc",
+      "concepts": {
+        "med.neuroonc.epidemiologia": "s-epidemiologia",
+        "med.neuroonc.apresentacao-clinica": "s-apresentacao",
+        "med.neuroonc.hic": "s-hic",
+        "med.neuroonc.localizacao": "s-localizacao",
+        "med.neuroonc.classificacao-geral": "s-imagem",
+        "med.neuroonc.gliomas.classificacao-grau": "s-classificacao",
+        "med.neuroonc.astrocitoma-pilocitico": "s-astrocitoma-pilocitico",
+        "med.neuroonc.histologia-snc": "s-autoavaliacao",
+        "med.neuroonc.gliomas.astrocitoma-idh": "s-astrocitoma-idh",
+        "med.neuroonc.gliomas.oligodendroglioma": "s-oligodendroglioma",
+        "med.neuroonc.gliomas.glioblastoma": "s-glioblastoma",
+        "med.neuroonc.gliomas.tratamento-stupp": "s-regime-stupp",
+        "med.neuroonc.meninges-lce": "s-autoavaliacao",
+        "med.neuroonc.meningioma": "s-meningioma",
+        "med.neuroonc.schwannoma-vestibular": "s-schwannoma",
+        "med.neuroonc.regiao-selar.pitnet": "s-pitnet",
+        "med.neuroonc.regiao-selar.craniofaringioma": "s-craniofaringioma",
+        "med.neuroonc.meduloblastoma": "s-meduloblastoma",
+        "med.neuroonc.conduta-geral": "s-tratamento",
+        "med.neuroonc.integracao-clinico-radiologica": "s-imagem"
+      },
+      "urlPublicada": "https://viniciuskato.github.io/estudo-conceitos/Biblioteca/Medicina/Neurologia/Cl%C3%ADnica/tumores-do-sistema-nervoso-central.html"
+    }
+  ]
+}

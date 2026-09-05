@@ -1,0 +1,59 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "conceitos.schema.json",
+  "title": "Conceitos — identidade semântica",
+  "description": "Só identidade do conceito. Nunca contém qId, âncora ou URL — essas relações vivem em vinculos-questoes-conceitos.json e no manifesto do material.",
+  "type": "object",
+  "required": ["schemaVersion", "conceitos"],
+  "additionalProperties": false,
+  "properties": {
+    "schemaVersion": { "const": 1 },
+    "conceitos": {
+      "type": "array",
+      "items": { "$ref": "#/definitions/conceito" }
+    }
+  },
+  "definitions": {
+    "conceito": {
+      "type": "object",
+      "required": ["conceptId", "titulo", "descricao", "hierarquia", "estadoConceitual"],
+      "additionalProperties": false,
+      "properties": {
+        "conceptId": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9]*(\\.[a-z][a-z0-9-]*)+$",
+          "description": "Identificador estável, ex.: med.neuroonc.meningioma"
+        },
+        "titulo": { "type": "string", "minLength": 1 },
+        "descricao": { "type": "string", "minLength": 1 },
+        "hierarquia": {
+          "type": "array",
+          "items": { "type": "string" },
+          "minItems": 1
+        },
+        "aliases": {
+          "type": "array",
+          "items": { "type": "string" },
+          "default": []
+        },
+        "preRequisitos": {
+          "type": "array",
+          "items": { "type": "string" },
+          "description": "conceptIds",
+          "default": []
+        },
+        "conceitosRelacionados": {
+          "type": "array",
+          "items": { "type": "string" },
+          "description": "conceptIds",
+          "default": []
+        },
+        "estadoConceitual": {
+          "type": "string",
+          "enum": ["rascunho", "revisado"]
+        },
+        "observacoesEditoriais": { "type": "string", "default": "" }
+      }
+    }
+  }
+}

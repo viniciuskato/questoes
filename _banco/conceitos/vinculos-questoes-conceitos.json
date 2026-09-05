@@ -1,0 +1,669 @@
+{
+  "schemaVersion": 1,
+  "vinculos": [
+    {
+      "qId": "tumores-snc-01",
+      "conceptRefs": [
+        {
+          "conceptId": "med.neuroonc.epidemiologia",
+          "papel": "central"
+        }
+      ]
+    },
+    {
+      "qId": "tumores-snc-02",
+      "conceptRefs": [
+        {
+          "conceptId": "med.neuroonc.epidemiologia",
+          "papel": "central"
+        }
+      ]
+    },
+    {
+      "qId": "tumores-snc-03",
+      "conceptRefs": [
+        {
+          "conceptId": "med.neuroonc.epidemiologia",
+          "papel": "central"
+        }
+      ]
+    },
+    {
+      "qId": "tumores-snc-04",
+      "conceptRefs": [
+        {
+          "conceptId": "med.neuroonc.apresentacao-clinica",
+          "papel": "central"
+        }
+      ]
+    },
+    {
+      "qId": "tumores-snc-05",
+      "conceptRefs": [
+        {
+          "conceptId": "med.neuroonc.apresentacao-clinica",
+          "papel": "central"
+        }
+      ]
+    },
+    {
+      "qId": "tumores-snc-06",
+      "conceptRefs": [
+        {
+          "conceptId": "med.neuroonc.apresentacao-clinica",
+          "papel": "central"
+        }
+      ]
+    },
+    {
+      "qId": "tumores-snc-07",
+      "conceptRefs": [
+        {
+          "conceptId": "med.neuroonc.apresentacao-clinica",
+          "papel": "central"
+        }
+      ]
+    },
+    {
+      "qId": "tumores-snc-08",
+      "conceptRefs": [
+        {
+          "conceptId": "med.neuroonc.localizacao",
+          "papel": "central"
+        }
+      ]
+    },
+    {
+      "qId": "tumores-snc-09",
+      "conceptRefs": [
+        {
+          "conceptId": "med.neuroonc.localizacao",
+          "papel": "central"
+        }
+      ]
+    },
+    {
+      "qId": "tumores-snc-10",
+      "conceptRefs": [
+        {
+          "conceptId": "med.neuroonc.localizacao",
+          "papel": "central"
+        }
+      ]
+    },
+    {
+      "qId": "tumores-snc-11",
+      "conceptRefs": [
+        {
+          "conceptId": "med.neuroonc.localizacao",
+          "papel": "central"
+        }
+      ]
+    },
+    {
+      "qId": "tumores-snc-12",
+      "conceptRefs": [
+        {
+          "conceptId": "med.neuroonc.localizacao",
+          "papel": "central"
+        }
+      ]
+    },
+    {
+      "qId": "tumores-snc-13",
+      "conceptRefs": [
+        {
+          "conceptId": "med.neuroonc.localizacao",
+          "papel": "central"
+        }
+      ]
+    },
+    {
+      "qId": "tumores-snc-14",
+      "conceptRefs": [
+        {
+          "conceptId": "med.neuroonc.localizacao",
+          "papel": "central"
+        }
+      ]
+    },
+    {
+      "qId": "tumores-snc-15",
+      "conceptRefs": [
+        {
+          "conceptId": "med.neuroonc.hic",
+          "papel": "central"
+        }
+      ]
+    },
+    {
+      "qId": "tumores-snc-16",
+      "conceptRefs": [
+        {
+          "conceptId": "med.neuroonc.hic",
+          "papel": "central"
+        }
+      ]
+    },
+    {
+      "qId": "tumores-snc-17",
+      "conceptRefs": [
+        {
+          "conceptId": "med.neuroonc.hic",
+          "papel": "central"
+        }
+      ]
+    },
+    {
+      "qId": "tumores-snc-18",
+      "conceptRefs": [
+        {
+          "conceptId": "med.neuroonc.hic",
+          "papel": "central"
+        }
+      ]
+    },
+    {
+      "qId": "tumores-snc-19",
+      "conceptRefs": [
+        {
+          "conceptId": "med.neuroonc.classificacao-geral",
+          "papel": "central"
+        }
+      ]
+    },
+    {
+      "qId": "tumores-snc-20",
+      "conceptRefs": [
+        {
+          "conceptId": "med.neuroonc.classificacao-geral",
+          "papel": "central"
+        }
+      ]
+    },
+    {
+      "qId": "tumores-snc-21",
+      "conceptRefs": [
+        {
+          "conceptId": "med.neuroonc.classificacao-geral",
+          "papel": "central"
+        }
+      ]
+    },
+    {
+      "qId": "tumores-snc-22",
+      "conceptRefs": [
+        {
+          "conceptId": "med.neuroonc.histologia-snc",
+          "papel": "central"
+        }
+      ]
+    },
+    {
+      "qId": "tumores-snc-23",
+      "conceptRefs": [
+        {
+          "conceptId": "med.neuroonc.histologia-snc",
+          "papel": "central"
+        }
+      ]
+    },
+    {
+      "qId": "tumores-snc-24",
+      "conceptRefs": [
+        {
+          "conceptId": "med.neuroonc.gliomas.classificacao-grau",
+          "papel": "central"
+        }
+      ]
+    },
+    {
+      "qId": "tumores-snc-25",
+      "conceptRefs": [
+        {
+          "conceptId": "med.neuroonc.gliomas.classificacao-grau",
+          "papel": "central"
+        }
+      ]
+    },
+    {
+      "qId": "tumores-snc-26",
+      "conceptRefs": [
+        {
+          "conceptId": "med.neuroonc.gliomas.classificacao-grau",
+          "papel": "central"
+        }
+      ]
+    },
+    {
+      "qId": "tumores-snc-27",
+      "conceptRefs": [
+        {
+          "conceptId": "med.neuroonc.gliomas.classificacao-grau",
+          "papel": "central"
+        }
+      ]
+    },
+    {
+      "qId": "tumores-snc-28",
+      "conceptRefs": [
+        {
+          "conceptId": "med.neuroonc.astrocitoma-pilocitico",
+          "papel": "central"
+        }
+      ]
+    },
+    {
+      "qId": "tumores-snc-29",
+      "conceptRefs": [
+        {
+          "conceptId": "med.neuroonc.astrocitoma-pilocitico",
+          "papel": "central"
+        }
+      ]
+    },
+    {
+      "qId": "tumores-snc-30",
+      "conceptRefs": [
+        {
+          "conceptId": "med.neuroonc.astrocitoma-pilocitico",
+          "papel": "central"
+        }
+      ]
+    },
+    {
+      "qId": "tumores-snc-31",
+      "conceptRefs": [
+        {
+          "conceptId": "med.neuroonc.astrocitoma-pilocitico",
+          "papel": "central"
+        }
+      ]
+    },
+    {
+      "qId": "tumores-snc-32",
+      "conceptRefs": [
+        {
+          "conceptId": "med.neuroonc.gliomas.astrocitoma-idh",
+          "papel": "central"
+        }
+      ]
+    },
+    {
+      "qId": "tumores-snc-33",
+      "conceptRefs": [
+        {
+          "conceptId": "med.neuroonc.gliomas.oligodendroglioma",
+          "papel": "central"
+        }
+      ]
+    },
+    {
+      "qId": "tumores-snc-34",
+      "conceptRefs": [
+        {
+          "conceptId": "med.neuroonc.gliomas.glioblastoma",
+          "papel": "central"
+        }
+      ]
+    },
+    {
+      "qId": "tumores-snc-35",
+      "conceptRefs": [
+        {
+          "conceptId": "med.neuroonc.gliomas.oligodendroglioma",
+          "papel": "central"
+        }
+      ]
+    },
+    {
+      "qId": "tumores-snc-36",
+      "conceptRefs": [
+        {
+          "conceptId": "med.neuroonc.gliomas.glioblastoma",
+          "papel": "central"
+        }
+      ]
+    },
+    {
+      "qId": "tumores-snc-37",
+      "conceptRefs": [
+        {
+          "conceptId": "med.neuroonc.gliomas.astrocitoma-idh",
+          "papel": "central"
+        }
+      ]
+    },
+    {
+      "qId": "tumores-snc-38",
+      "conceptRefs": [
+        {
+          "conceptId": "med.neuroonc.gliomas.astrocitoma-idh",
+          "papel": "central"
+        }
+      ]
+    },
+    {
+      "qId": "tumores-snc-39",
+      "conceptRefs": [
+        {
+          "conceptId": "med.neuroonc.gliomas.tratamento-stupp",
+          "papel": "central"
+        },
+        {
+          "conceptId": "med.neuroonc.gliomas.glioblastoma",
+          "papel": "prerequisito"
+        }
+      ]
+    },
+    {
+      "qId": "tumores-snc-40",
+      "conceptRefs": [
+        {
+          "conceptId": "med.neuroonc.gliomas.tratamento-stupp",
+          "papel": "central"
+        }
+      ]
+    },
+    {
+      "qId": "tumores-snc-41",
+      "conceptRefs": [
+        {
+          "conceptId": "med.neuroonc.gliomas.tratamento-stupp",
+          "papel": "central"
+        }
+      ]
+    },
+    {
+      "qId": "tumores-snc-42",
+      "conceptRefs": [
+        {
+          "conceptId": "med.neuroonc.meninges-lce",
+          "papel": "central"
+        }
+      ]
+    },
+    {
+      "qId": "tumores-snc-43",
+      "conceptRefs": [
+        {
+          "conceptId": "med.neuroonc.meninges-lce",
+          "papel": "central"
+        }
+      ]
+    },
+    {
+      "qId": "tumores-snc-44",
+      "conceptRefs": [
+        {
+          "conceptId": "med.neuroonc.meningioma",
+          "papel": "central"
+        }
+      ]
+    },
+    {
+      "qId": "tumores-snc-45",
+      "conceptRefs": [
+        {
+          "conceptId": "med.neuroonc.meningioma",
+          "papel": "central"
+        }
+      ]
+    },
+    {
+      "qId": "tumores-snc-46",
+      "conceptRefs": [
+        {
+          "conceptId": "med.neuroonc.meningioma",
+          "papel": "central"
+        }
+      ]
+    },
+    {
+      "qId": "tumores-snc-47",
+      "conceptRefs": [
+        {
+          "conceptId": "med.neuroonc.meningioma",
+          "papel": "central"
+        }
+      ]
+    },
+    {
+      "qId": "tumores-snc-48",
+      "conceptRefs": [
+        {
+          "conceptId": "med.neuroonc.meningioma",
+          "papel": "central"
+        }
+      ]
+    },
+    {
+      "qId": "tumores-snc-49",
+      "conceptRefs": [
+        {
+          "conceptId": "med.neuroonc.meningioma",
+          "papel": "central"
+        }
+      ]
+    },
+    {
+      "qId": "tumores-snc-50",
+      "conceptRefs": [
+        {
+          "conceptId": "med.neuroonc.schwannoma-vestibular",
+          "papel": "central"
+        }
+      ]
+    },
+    {
+      "qId": "tumores-snc-51",
+      "conceptRefs": [
+        {
+          "conceptId": "med.neuroonc.schwannoma-vestibular",
+          "papel": "central"
+        }
+      ]
+    },
+    {
+      "qId": "tumores-snc-52",
+      "conceptRefs": [
+        {
+          "conceptId": "med.neuroonc.schwannoma-vestibular",
+          "papel": "central"
+        }
+      ]
+    },
+    {
+      "qId": "tumores-snc-53",
+      "conceptRefs": [
+        {
+          "conceptId": "med.neuroonc.schwannoma-vestibular",
+          "papel": "central"
+        }
+      ]
+    },
+    {
+      "qId": "tumores-snc-54",
+      "conceptRefs": [
+        {
+          "conceptId": "med.neuroonc.schwannoma-vestibular",
+          "papel": "central"
+        },
+        {
+          "conceptId": "med.neuroonc.meningioma",
+          "papel": "secundario"
+        }
+      ],
+      "distractorConceptRefs": {
+        "1": "med.neuroonc.meningioma",
+        "4": "med.neuroonc.meningioma"
+      }
+    },
+    {
+      "qId": "tumores-snc-55",
+      "conceptRefs": [
+        {
+          "conceptId": "med.neuroonc.schwannoma-vestibular",
+          "papel": "central"
+        }
+      ]
+    },
+    {
+      "qId": "tumores-snc-56",
+      "conceptRefs": [
+        {
+          "conceptId": "med.neuroonc.regiao-selar.pitnet",
+          "papel": "central"
+        }
+      ]
+    },
+    {
+      "qId": "tumores-snc-57",
+      "conceptRefs": [
+        {
+          "conceptId": "med.neuroonc.regiao-selar.pitnet",
+          "papel": "central"
+        }
+      ]
+    },
+    {
+      "qId": "tumores-snc-58",
+      "conceptRefs": [
+        {
+          "conceptId": "med.neuroonc.regiao-selar.craniofaringioma",
+          "papel": "central"
+        }
+      ]
+    },
+    {
+      "qId": "tumores-snc-59",
+      "conceptRefs": [
+        {
+          "conceptId": "med.neuroonc.regiao-selar.craniofaringioma",
+          "papel": "central"
+        }
+      ]
+    },
+    {
+      "qId": "tumores-snc-60",
+      "conceptRefs": [
+        {
+          "conceptId": "med.neuroonc.regiao-selar.craniofaringioma",
+          "papel": "central"
+        }
+      ]
+    },
+    {
+      "qId": "tumores-snc-61",
+      "conceptRefs": [
+        {
+          "conceptId": "med.neuroonc.regiao-selar.pitnet",
+          "papel": "central"
+        }
+      ]
+    },
+    {
+      "qId": "tumores-snc-62",
+      "conceptRefs": [
+        {
+          "conceptId": "med.neuroonc.regiao-selar.pitnet",
+          "papel": "central"
+        }
+      ]
+    },
+    {
+      "qId": "tumores-snc-63",
+      "conceptRefs": [
+        {
+          "conceptId": "med.neuroonc.meduloblastoma",
+          "papel": "central"
+        }
+      ]
+    },
+    {
+      "qId": "tumores-snc-64",
+      "conceptRefs": [
+        {
+          "conceptId": "med.neuroonc.meduloblastoma",
+          "papel": "central"
+        }
+      ]
+    },
+    {
+      "qId": "tumores-snc-65",
+      "conceptRefs": [
+        {
+          "conceptId": "med.neuroonc.meduloblastoma",
+          "papel": "central"
+        }
+      ]
+    },
+    {
+      "qId": "tumores-snc-66",
+      "conceptRefs": [
+        {
+          "conceptId": "med.neuroonc.meduloblastoma",
+          "papel": "central"
+        },
+        {
+          "conceptId": "med.neuroonc.astrocitoma-pilocitico",
+          "papel": "secundario"
+        }
+      ],
+      "distractorConceptRefs": {
+        "2": "med.neuroonc.regiao-selar.craniofaringioma",
+        "3": "med.neuroonc.meningioma"
+      }
+    },
+    {
+      "qId": "tumores-snc-67",
+      "conceptRefs": [
+        {
+          "conceptId": "med.neuroonc.meduloblastoma",
+          "papel": "central"
+        }
+      ]
+    },
+    {
+      "qId": "tumores-snc-68",
+      "conceptRefs": [
+        {
+          "conceptId": "med.neuroonc.conduta-geral",
+          "papel": "central"
+        }
+      ]
+    },
+    {
+      "qId": "tumores-snc-69",
+      "conceptRefs": [
+        {
+          "conceptId": "med.neuroonc.conduta-geral",
+          "papel": "central"
+        }
+      ]
+    },
+    {
+      "qId": "tumores-snc-70",
+      "conceptRefs": [
+        {
+          "conceptId": "med.neuroonc.integracao-clinico-radiologica",
+          "papel": "central"
+        },
+        {
+          "conceptId": "med.neuroonc.gliomas.glioblastoma",
+          "papel": "secundario"
+        },
+        {
+          "conceptId": "med.neuroonc.meningioma",
+          "papel": "secundario"
+        }
+      ],
+      "distractorConceptRefs": {
+        "1": "med.neuroonc.meningioma",
+        "2": "med.neuroonc.schwannoma-vestibular",
+        "3": "med.neuroonc.astrocitoma-pilocitico",
+        "4": "med.neuroonc.regiao-selar.craniofaringioma"
+      }
+    }
+  ]
+}

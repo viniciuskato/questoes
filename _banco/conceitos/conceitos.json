@@ -1,0 +1,225 @@
+{
+  "schemaVersion": 1,
+  "conceitos": [
+    {
+      "conceptId": "med.neuroonc.epidemiologia",
+      "titulo": "Epidemiologia dos tumores cerebrais primários",
+      "descricao": "Incidência geral e proporção entre tumores malignos e não malignos; idade média de apresentação por grupo histológico.",
+      "hierarquia": ["Medicina", "Neurocirurgia", "Tumores do Sistema Nervoso Central", "Epidemiologia"],
+      "aliases": ["incidência de tumores cerebrais", "CBTRUS"],
+      "preRequisitos": [],
+      "conceitosRelacionados": ["med.neuroonc.classificacao-geral"],
+      "estadoConceitual": "rascunho",
+      "observacoesEditoriais": "Percentuais refletem um registro populacional específico (provavelmente CBTRUS/EUA) — não generalizar sem qualificação, conforme o próprio material adverte."
+    },
+    {
+      "conceptId": "med.neuroonc.apresentacao-clinica",
+      "titulo": "Apresentação clínica geral e diagnóstico diferencial com AVC",
+      "descricao": "Tríade clássica de apresentação (cefaleia, déficit focal, crise convulsiva), diferenciação temporal com AVC e investigação de primeira crise convulsiva no adulto.",
+      "hierarquia": ["Medicina", "Neurocirurgia", "Tumores do Sistema Nervoso Central", "Apresentação Clínica Geral"],
+      "aliases": ["tríade clássica", "síndrome tumoral"],
+      "preRequisitos": [],
+      "conceitosRelacionados": ["med.neuroonc.hic", "med.neuroonc.localizacao"],
+      "estadoConceitual": "rascunho",
+      "observacoesEditoriais": "Percentuais exatos da tríade (68%/54%/26%) são de um conjunto de dados específico — o material adverte para não memorizar como valor absoluto."
+    },
+    {
+      "conceptId": "med.neuroonc.hic",
+      "titulo": "Hipertensão intracraniana (HIC)",
+      "descricao": "Mecanismos da HIC associada a tumor, fisiopatologia da cefaleia (dor origina-se na dura-máter e vasos, não no parênquima), diplopia por acometimento do VI par como sinal falso-localizatório, e sinais de alarme.",
+      "hierarquia": ["Medicina", "Neurocirurgia", "Tumores do Sistema Nervoso Central", "Hipertensão Intracraniana"],
+      "aliases": ["HIC", "cefaleia tumoral", "sinal falso-localizatório"],
+      "preRequisitos": ["med.neuroonc.apresentacao-clinica"],
+      "conceitosRelacionados": [],
+      "estadoConceitual": "rascunho",
+      "observacoesEditoriais": ""
+    },
+    {
+      "conceptId": "med.neuroonc.localizacao",
+      "titulo": "Localização neurológica e correlação anatomoclínica",
+      "descricao": "Manifestações clínicas associadas a lesões por lobo (frontal, temporal, parietal, occipital) e fossa posterior; diferenciação entre manifestações sobrepostas (ex.: apraxia frontal x parietal).",
+      "hierarquia": ["Medicina", "Neurocirurgia", "Tumores do Sistema Nervoso Central", "Localização Neurológica"],
+      "aliases": ["semiologia topográfica", "sinais de localização"],
+      "preRequisitos": [],
+      "conceitosRelacionados": ["med.neuroonc.apresentacao-clinica"],
+      "estadoConceitual": "rascunho",
+      "observacoesEditoriais": ""
+    },
+    {
+      "conceptId": "med.neuroonc.classificacao-geral",
+      "titulo": "Classificação geral dos tumores intracranianos",
+      "descricao": "Três categorias gerais de tumores intracranianos (intracerebrais/intra-axiais, extracerebrais/extra-axiais e metástases) e o raciocínio intra-axial × extra-axial como primeira pergunta diante de uma lesão à imagem.",
+      "hierarquia": ["Medicina", "Neurocirurgia", "Tumores do Sistema Nervoso Central", "Classificação Geral dos Tumores Intracranianos"],
+      "aliases": ["intra-axial x extra-axial", "tumores intracerebrais/extracerebrais"],
+      "preRequisitos": [],
+      "conceitosRelacionados": ["med.neuroonc.integracao-clinico-radiologica"],
+      "estadoConceitual": "rascunho",
+      "observacoesEditoriais": "O material não desenvolve em prosa própria a categoria 'metástases' fora do quadro de autoavaliação; a âncora aponta para a discussão mais próxima (intra-axial x extra-axial em 'Raciocínio por imagem')."
+    },
+    {
+      "conceptId": "med.neuroonc.gliomas.classificacao-grau",
+      "titulo": "Classificação de gliomas por grau (OMS)",
+      "descricao": "Graduação histológica clássica (Grau I-IV) e a transição para classificação integrada com marcadores moleculares na WHO CNS5 (2021); distinção entre grau e estágio.",
+      "hierarquia": ["Medicina", "Neurocirurgia", "Tumores do Sistema Nervoso Central", "Gliomas — Classificação por Grau"],
+      "aliases": ["WHO CNS5", "grau OMS", "grau x estágio"],
+      "preRequisitos": ["med.neuroonc.classificacao-geral"],
+      "conceitosRelacionados": ["med.neuroonc.gliomas.astrocitoma-idh", "med.neuroonc.gliomas.oligodendroglioma", "med.neuroonc.gliomas.glioblastoma"],
+      "estadoConceitual": "rascunho",
+      "observacoesEditoriais": ""
+    },
+    {
+      "conceptId": "med.neuroonc.astrocitoma-pilocitico",
+      "titulo": "Astrocitoma pilocítico",
+      "descricao": "Glioma circunscrito Grau 1, mais comum da infância; localização cerebelar/vias ópticas/hipotálamo; padrão radiológico cisto + nódulo mural; Fibras de Rosenthal; excelente prognóstico; diferencial com meduloblastoma na fossa posterior pediátrica.",
+      "hierarquia": ["Medicina", "Neurocirurgia", "Tumores do Sistema Nervoso Central", "Astrocitoma Pilocítico"],
+      "aliases": ["glioma pilocítico", "PA"],
+      "preRequisitos": ["med.neuroonc.gliomas.classificacao-grau"],
+      "conceitosRelacionados": ["med.neuroonc.meduloblastoma"],
+      "estadoConceitual": "rascunho",
+      "observacoesEditoriais": ""
+    },
+    {
+      "conceptId": "med.neuroonc.histologia-snc",
+      "titulo": "Histologia geral do sistema nervoso central",
+      "descricao": "Células e estruturas do SNC (incluindo o papel do astrócito na unidade neurovascular, em contato com neurônios e capilares).",
+      "hierarquia": ["Medicina", "Neurocirurgia", "Tumores do Sistema Nervoso Central", "Histologia do SNC"],
+      "aliases": ["unidade neurovascular", "células gliais"],
+      "preRequisitos": [],
+      "conceitosRelacionados": [],
+      "estadoConceitual": "rascunho",
+      "observacoesEditoriais": "Achado editorial: o material não tem seção de corpo dedicada a este tópico (previsto nos slides 14-16 do mapa da palestra, mas não desenvolvido em prosa) — a única cobertura existente é a própria pergunta de autoavaliação com imagem e gabarito. Registrado aqui, não corrigido neste piloto."
+    },
+    {
+      "conceptId": "med.neuroonc.gliomas.astrocitoma-idh",
+      "titulo": "Gliomas do adulto — astrocitoma IDH-mutante",
+      "descricao": "Astrocitoma IDH-mutante (grau 2-3): infiltrativo, prognóstico relativamente melhor, típico de pacientes mais jovens; panorama geral de gliomas difusos do adulto e sua abordagem por marcadores moleculares.",
+      "hierarquia": ["Medicina", "Neurocirurgia", "Tumores do Sistema Nervoso Central", "Gliomas do Adulto", "Astrocitoma IDH-mutante"],
+      "aliases": ["astrocitoma difuso do adulto", "IDH-mutante"],
+      "preRequisitos": ["med.neuroonc.gliomas.classificacao-grau"],
+      "conceitosRelacionados": ["med.neuroonc.gliomas.oligodendroglioma", "med.neuroonc.gliomas.glioblastoma"],
+      "estadoConceitual": "rascunho",
+      "observacoesEditoriais": "Inclui questões de panorama geral dos gliomas do adulto (tríade em caso clínico; critérios moleculares em geral) porque o material apresenta esse panorama na mesma seção do astrocitoma IDH-mutante, primeira subseção do bloco."
+    },
+    {
+      "conceptId": "med.neuroonc.gliomas.oligodendroglioma",
+      "titulo": "Oligodendroglioma IDH-mutante e codeletado 1p/19q",
+      "descricao": "Critérios diagnósticos essenciais e desejáveis; codeleção 1p/19q; padrão histológico ('ovo frito', vasculatura em 'tela de galinheiro'); prognóstico e resposta à terapia.",
+      "hierarquia": ["Medicina", "Neurocirurgia", "Tumores do Sistema Nervoso Central", "Gliomas do Adulto", "Oligodendroglioma"],
+      "aliases": ["1p/19q", "oligodendroglioma puro"],
+      "preRequisitos": ["med.neuroonc.gliomas.astrocitoma-idh"],
+      "conceitosRelacionados": ["med.neuroonc.gliomas.glioblastoma"],
+      "estadoConceitual": "rascunho",
+      "observacoesEditoriais": ""
+    },
+    {
+      "conceptId": "med.neuroonc.gliomas.glioblastoma",
+      "titulo": "Glioblastoma (GBM), IDH-tipo selvagem, Grau 4",
+      "descricao": "Critérios diagnósticos essenciais; marcadores moleculares (mutação de TERT, amplificação de EGFR); necrose em paliçada; prognóstico mais agressivo, típico de pacientes mais velhos.",
+      "hierarquia": ["Medicina", "Neurocirurgia", "Tumores do Sistema Nervoso Central", "Gliomas do Adulto", "Glioblastoma"],
+      "aliases": ["GBM", "IDH-tipo selvagem"],
+      "preRequisitos": ["med.neuroonc.gliomas.astrocitoma-idh"],
+      "conceitosRelacionados": ["med.neuroonc.gliomas.tratamento-stupp", "med.neuroonc.integracao-clinico-radiologica"],
+      "estadoConceitual": "rascunho",
+      "observacoesEditoriais": ""
+    },
+    {
+      "conceptId": "med.neuroonc.gliomas.tratamento-stupp",
+      "titulo": "Tratamento dos gliomas de alto grau — regime de Stupp",
+      "descricao": "Cirurgia citorredutora seguida do regime de Stupp (radioterapia + temozolomida concomitante e adjuvante); papel do status de metilação do promotor MGMT na resposta à temozolomida.",
+      "hierarquia": ["Medicina", "Neurocirurgia", "Tumores do Sistema Nervoso Central", "Tratamento dos Gliomas"],
+      "aliases": ["regime de Stupp", "MGMT", "temozolomida"],
+      "preRequisitos": ["med.neuroonc.gliomas.glioblastoma"],
+      "conceitosRelacionados": ["med.neuroonc.conduta-geral"],
+      "estadoConceitual": "rascunho",
+      "observacoesEditoriais": ""
+    },
+    {
+      "conceptId": "med.neuroonc.meninges-lce",
+      "titulo": "Meninges e líquido cerebroespinhal",
+      "descricao": "Camadas meníngeas (dura-máter, aracnoide, pia-máter) e função das granulações aracnóideas na absorção do líquor para o seio venoso.",
+      "hierarquia": ["Medicina", "Neurocirurgia", "Tumores do Sistema Nervoso Central", "Meninges e Líquido Cerebroespinhal"],
+      "aliases": ["granulação aracnóidea", "camadas meníngeas", "LCE"],
+      "preRequisitos": [],
+      "conceitosRelacionados": ["med.neuroonc.meningioma"],
+      "estadoConceitual": "rascunho",
+      "observacoesEditoriais": "Achado editorial: mesmo gap do material que med.neuroonc.histologia-snc — previsto no mapa (slides 25-28) mas sem seção de corpo própria; única cobertura é a autoavaliação (com imagem sem legenda numérica) e a pergunta sobre granulação aracnóidea. Registrado, não corrigido neste piloto."
+    },
+    {
+      "conceptId": "med.neuroonc.meningioma",
+      "titulo": "Meningioma",
+      "descricao": "Origem na aracnoide (não na dura-máter); tumor extra-axial mais comum; achados radiológicos típicos (cauda dural, base de implantação dural larga, realce homogêneo); Escala de Simpson de ressecção e sua relação com recidiva.",
+      "hierarquia": ["Medicina", "Neurocirurgia", "Tumores do Sistema Nervoso Central", "Meningioma"],
+      "aliases": ["cauda dural", "Escala de Simpson"],
+      "preRequisitos": ["med.neuroonc.classificacao-geral"],
+      "conceitosRelacionados": ["med.neuroonc.meninges-lce", "med.neuroonc.schwannoma-vestibular"],
+      "estadoConceitual": "rascunho",
+      "observacoesEditoriais": ""
+    },
+    {
+      "conceptId": "med.neuroonc.schwannoma-vestibular",
+      "titulo": "Schwannoma vestibular",
+      "descricao": "Origem nas células de Schwann do ramo vestibular do VIII nervo craniano; localização no ângulo pontocerebelar; tríade clínica; padrões histológicos Antoni A/B; conduta de vigilância versus radiocirurgia; diferenciação com meningioma do ângulo pontocerebelar.",
+      "hierarquia": ["Medicina", "Neurocirurgia", "Tumores do Sistema Nervoso Central", "Schwannoma Vestibular"],
+      "aliases": ["neurinoma do acústico", "Antoni A", "Antoni B"],
+      "preRequisitos": ["med.neuroonc.classificacao-geral"],
+      "conceitosRelacionados": ["med.neuroonc.meningioma", "med.neuroonc.conduta-geral"],
+      "estadoConceitual": "rascunho",
+      "observacoesEditoriais": "O limiar de tamanho para observação citado no material (1,5 cm) é um dado dependente de fonte/diretriz específica — o próprio material adverte que varia (algumas diretrizes usam 2 cm)."
+    },
+    {
+      "conceptId": "med.neuroonc.regiao-selar.pitnet",
+      "titulo": "PitNETs (tumores neuroendócrinos da hipófise)",
+      "descricao": "PitNETs funcionantes versus não funcionantes; hemianopsia bitemporal por compressão do quiasma óptico; critérios diagnósticos e Ki-67 como marcador de proliferação.",
+      "hierarquia": ["Medicina", "Neurocirurgia", "Tumores do Sistema Nervoso Central", "Região Selar", "PitNETs"],
+      "aliases": ["adenoma hipofisário", "hemianopsia bitemporal"],
+      "preRequisitos": [],
+      "conceitosRelacionados": ["med.neuroonc.regiao-selar.craniofaringioma"],
+      "estadoConceitual": "rascunho",
+      "observacoesEditoriais": "\"Adenoma hipofisário\" é o termo histórico; \"PitNET\" é o termo preferencial desde 2022, já usado pelo material."
+    },
+    {
+      "conceptId": "med.neuroonc.regiao-selar.craniofaringioma",
+      "titulo": "Craniofaringiomas",
+      "descricao": "Craniofaringioma adamantinomatoso (origem na bolsa de Rathke, mutação de CTNNB1) versus papilar (mutação de BRAF p.V600E); a \"regra dos 90%\" de calcificação.",
+      "hierarquia": ["Medicina", "Neurocirurgia", "Tumores do Sistema Nervoso Central", "Região Selar", "Craniofaringiomas"],
+      "aliases": ["bolsa de Rathke", "CTNNB1", "BRAF"],
+      "preRequisitos": [],
+      "conceitosRelacionados": ["med.neuroonc.regiao-selar.pitnet"],
+      "estadoConceitual": "rascunho",
+      "observacoesEditoriais": ""
+    },
+    {
+      "conceptId": "med.neuroonc.meduloblastoma",
+      "titulo": "Meduloblastoma",
+      "descricao": "Tumor cerebral maligno mais comum da infância; massa sólida de linha média na fossa posterior originada no teto do quarto ventrículo; alta propensão de disseminação liquórica precoce; diferenciação com astrocitoma pilocítico; tratamento com radioterapia crânio-espinal.",
+      "hierarquia": ["Medicina", "Neurocirurgia", "Tumores do Sistema Nervoso Central", "Meduloblastoma"],
+      "aliases": ["tumor de fossa posterior pediátrico maligno"],
+      "preRequisitos": ["med.neuroonc.gliomas.classificacao-grau"],
+      "conceitosRelacionados": ["med.neuroonc.astrocitoma-pilocitico"],
+      "estadoConceitual": "rascunho",
+      "observacoesEditoriais": "O material descreve apenas o grau histológico do meduloblastoma, sem os 4 subgrupos moleculares (WNT/SHH/Grupo 3/Grupo 4) — simplificação didática explicitamente sinalizada pelo próprio material, não um erro."
+    },
+    {
+      "conceptId": "med.neuroonc.conduta-geral",
+      "titulo": "Abordagem terapêutica geral",
+      "descricao": "Cirurgia (craniotomia/microcirurgia) como terapia de escolha e suas metas; vigilância ativa (\"watch and wait\") e fatores que modificam a conduta.",
+      "hierarquia": ["Medicina", "Neurocirurgia", "Tumores do Sistema Nervoso Central", "Abordagem Terapêutica Geral"],
+      "aliases": ["watch and wait", "vigilância ativa"],
+      "preRequisitos": [],
+      "conceitosRelacionados": ["med.neuroonc.gliomas.tratamento-stupp", "med.neuroonc.schwannoma-vestibular"],
+      "estadoConceitual": "rascunho",
+      "observacoesEditoriais": ""
+    },
+    {
+      "conceptId": "med.neuroonc.integracao-clinico-radiologica",
+      "titulo": "Integração clínico-radiológica",
+      "descricao": "Uso combinado de padrão de imagem (intra-axial x extra-axial, realce, necrose, edema) com raciocínio clínico para gerar hipótese diagnóstica diferencial entre tumores.",
+      "hierarquia": ["Medicina", "Neurocirurgia", "Tumores do Sistema Nervoso Central", "Integração Clínico-Radiológica"],
+      "aliases": ["raciocínio por imagem"],
+      "preRequisitos": ["med.neuroonc.classificacao-geral", "med.neuroonc.gliomas.glioblastoma", "med.neuroonc.meningioma"],
+      "conceitosRelacionados": [],
+      "estadoConceitual": "rascunho",
+      "observacoesEditoriais": ""
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "material-manifest.schema.json",
+  "title": "Manifesto canônico de material",
+  "description": "Vive ao lado do HTML do material (fonte canônica, não em Questões). Dono da relação materialId <-> conceptId <-> âncora.",
+  "type": "object",
+  "required": ["schemaVersion", "materialId", "titulo", "tipo", "area", "disciplina", "tema", "idioma", "estadoEditorial", "ultimaRevisao", "caminhoLocal", "conceptRefs"],
+  "additionalProperties": false,
+  "properties": {
+    "schemaVersion": { "const": 1 },
+    "materialId": { "type": "string", "pattern": "^mat-[a-z0-9-]+$" },
+    "titulo": { "type": "string", "minLength": 1 },
+    "tipo": { "type": "string", "enum": ["compendio", "mecanismo", "caso_clinico", "revisao_rapida", "diretriz", "prova"] },
+    "area": { "type": "string", "minLength": 1 },
+    "disciplina": { "type": "string", "minLength": 1 },
+    "tema": { "type": "string", "minLength": 1 },
+    "idioma": { "type": "string", "minLength": 2 },
+    "estadoEditorial": {
+      "type": "string",
+      "enum": ["pendente", "em_revisao", "aprovado", "requer_atualizacao", "suspenso", "retirado"]
+    },
+    "ultimaRevisao": { "type": "string", "format": "date" },
+    "caminhoLocal": { "type": "string", "minLength": 1 },
+    "urlPublicada": {
+      "type": "string",
+      "description": "Ausente/vazio = ainda não publicado. Nunca localhost/127.0.0.1/file:// quando presente.",
+      "pattern": "^$|^https://"
+    },
+    "versaoMapaConceitual": { "type": "integer", "minimum": 1 },
+    "conceptRefs": {
+      "type": "array",
+      "items": { "$ref": "#/definitions/conceptRef" }
+    },
+    "imagensRelevantes": {
+      "type": "array",
+      "items": { "type": "string" },
+      "default": []
+    },
+    "referenciasPrincipais": {
+      "type": "array",
+      "items": { "type": "string" },
+      "default": []
+    },
+    "avisosEditoriais": {
+      "type": "array",
+      "items": { "type": "string" },
+      "default": []
+    }
+  },
+  "definitions": {
+    "conceptRef": {
+      "type": "object",
+      "required": ["conceptId", "anchor", "role"],
+      "additionalProperties": false,
+      "properties": {
+        "conceptId": { "type": "string" },
+        "anchor": {
+          "type": "string",
+          "pattern": "^[a-zA-Z][a-zA-Z0-9_-]*$",
+          "description": "id de elemento no HTML, sem #"
+        },
+        "secondaryAnchors": {
+          "type": "array",
+          "items": { "type": "string" },
+          "default": []
+        },
+        "role": {
+          "type": "string",
+          "enum": ["leitura_principal", "leitura_complementar", "ilustracao"]
+        },
+        "observacoes": { "type": "string" }
+      }
+    }
+  }
+}

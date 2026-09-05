@@ -1,0 +1,43 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "materiais-index.schema.json",
+  "title": "Índice derivado de materiais (consumido pela SPA)",
+  "description": "Gerado por gerar-materiais-index.js a partir dos manifestos. Nunca editado à mão. Em modo publicável, nunca contém URL local.",
+  "type": "object",
+  "required": ["schemaVersion", "derived", "generatedAt", "materials"],
+  "additionalProperties": false,
+  "properties": {
+    "schemaVersion": { "const": 1 },
+    "derived": { "const": true },
+    "generatedAt": { "type": "string", "format": "date-time" },
+    "materials": {
+      "type": "array",
+      "items": { "$ref": "#/definitions/material" }
+    }
+  },
+  "definitions": {
+    "material": {
+      "type": "object",
+      "required": ["materialId", "tema", "sourceManifest", "concepts"],
+      "additionalProperties": false,
+      "properties": {
+        "materialId": { "type": "string" },
+        "tema": { "type": "string" },
+        "sourceManifest": {
+          "type": "string",
+          "description": "Identificador lógico do manifesto de origem (ex.: materialId), nunca um caminho absoluto pessoal."
+        },
+        "urlPublicada": {
+          "type": "string",
+          "description": "Ausente = URL pública ainda não configurada (não é erro). Nunca localhost/127.0.0.1/porta de dev/file://.",
+          "pattern": "^https://"
+        },
+        "concepts": {
+          "type": "object",
+          "description": "conceptId -> âncora (sem URL própria; a URL é a do material acima + '#' + anchor)",
+          "additionalProperties": { "type": "string" }
+        }
+      }
+    }
+  }
+}
