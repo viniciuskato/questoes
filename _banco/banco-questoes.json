@@ -26929,7 +26929,34 @@
         "testeDeOcultacao": null,
         "unicaMelhorResposta": null,
         "equidadeRevisada": null
-      }
+      },
+      "explicacaoPorAlternativa": [
+        {
+          "indice": 0,
+          "correta": true,
+          "comentario": "Na IC descompensada, a radiografia mostra cardiomegalia, sinais de hipertensão venocapilar e frequentemente derrame pleural."
+        },
+        {
+          "indice": 1,
+          "correta": false,
+          "comentario": "Hipertransparência pulmonar difusa sem cardiomegalia sugere enfisema/DPOC, não a congestão cardiogênica esperada."
+        },
+        {
+          "indice": 2,
+          "correta": false,
+          "comentario": "A IC descompensada tipicamente altera a radiografia (cardiomegalia, congestão); raramente é normal nesse quadro."
+        },
+        {
+          "indice": 3,
+          "correta": false,
+          "comentario": "Pneumotórax hipertensivo é achado agudo distinto, sem relação com o quadro de congestão sistêmica descrito."
+        },
+        {
+          "indice": 4,
+          "correta": false,
+          "comentario": "Consolidação lobar com broncograma sugere pneumonia, achado distinto da congestão cardiogênica descrita."
+        }
+      ]
     },
     {
       "id": "insuficiencia-cardiaca-caso-4-022",
@@ -27013,7 +27040,34 @@
         "testeDeOcultacao": null,
         "unicaMelhorResposta": null,
         "equidadeRevisada": null
-      }
+      },
+      "explicacaoPorAlternativa": [
+        {
+          "indice": 0,
+          "correta": false,
+          "comentario": "Ondas P sinusais regulares com QRS estreito e ritmo regular descrevem ritmo sinusal normal, não a fibrilação atrial."
+        },
+        {
+          "indice": 1,
+          "correta": true,
+          "comentario": "A FA caracteriza-se pela ausência de ondas P organizadas (ondas f caóticas) e por intervalos R-R irregularmente irregulares."
+        },
+        {
+          "indice": 2,
+          "correta": false,
+          "comentario": "Onda delta com PR curto descreve pré-excitação (Wolff-Parkinson-White), achado distinto da FA."
+        },
+        {
+          "indice": 3,
+          "correta": false,
+          "comentario": "Elevação difusa do ST sugere pericardite ou isquemia transmural, não é característica da fibrilação atrial."
+        },
+        {
+          "indice": 4,
+          "correta": false,
+          "comentario": "O prolongamento progressivo do PR até onda não conduzida descreve bloqueio AV Mobitz I, não a FA."
+        }
+      ]
     },
     {
       "id": "insuficiencia-cardiaca-caso-4-023",
@@ -27097,7 +27151,34 @@
         "testeDeOcultacao": null,
         "unicaMelhorResposta": null,
         "equidadeRevisada": null
-      }
+      },
+      "explicacaoPorAlternativa": [
+        {
+          "indice": 0,
+          "correta": false,
+          "comentario": "Perfil lipídico e PCR estratificam risco cardiovascular, mas não são prioritários diante do ajuste imediato dessas medicações."
+        },
+        {
+          "indice": 1,
+          "correta": false,
+          "comentario": "Hemograma e VHS investigam infecção, mas não são prioridade diante do risco de disfunção renal e eletrolítica dessas medicações."
+        },
+        {
+          "indice": 2,
+          "correta": true,
+          "comentario": "Função renal, eletrólitos, glicemia e nível de digoxina são prioritários, dado o risco de disfunção renal, distúrbios eletrolíticos e toxicidade digitálica."
+        },
+        {
+          "indice": 3,
+          "correta": false,
+          "comentario": "Hormônios tireoidianos investigam tireotoxicose como causa da FA, mas não são prioridade diante do ajuste dessas medicações."
+        },
+        {
+          "indice": 4,
+          "correta": false,
+          "comentario": "TP/RNI avaliam risco hemorrágico para anticoagulação, sem relação direta com o ajuste das medicações relatadas."
+        }
+      ]
     },
     {
       "id": "insuficiencia-cardiaca-caso-4-024",
@@ -27181,7 +27262,34 @@
         "testeDeOcultacao": null,
         "unicaMelhorResposta": null,
         "equidadeRevisada": null
-      }
+      },
+      "explicacaoPorAlternativa": [
+        {
+          "indice": 0,
+          "correta": false,
+          "comentario": "Folhetos espessados e calcificados sem alteração ventricular caracterizam doença primária da valva, não causa funcional."
+        },
+        {
+          "indice": 1,
+          "correta": false,
+          "comentario": "Vegetação móvel aderida ao folheto sugere endocardite infecciosa, causa orgânica distinta da funcional."
+        },
+        {
+          "indice": 2,
+          "correta": false,
+          "comentario": "Prolapso com ruptura de corda, sem dilatação ventricular, caracteriza causa orgânica primária, não funcional."
+        },
+        {
+          "indice": 3,
+          "correta": true,
+          "comentario": "A insuficiência mitral funcional tem folhetos normais, com refluxo por dilatação do anel e tração dos papilares em ventrículo dilatado."
+        },
+        {
+          "indice": 4,
+          "correta": false,
+          "comentario": "Estenose concomitante da valva mitral caracteriza doença orgânica associada, não o mecanismo funcional descrito."
+        }
+      ]
     },
     {
       "id": "insuficiencia-cardiaca-caso-4-025",
@@ -27263,7 +27371,34 @@
         "testeDeOcultacao": null,
         "unicaMelhorResposta": null,
         "equidadeRevisada": null
-      }
+      },
+      "explicacaoPorAlternativa": [
+        {
+          "indice": 0,
+          "correta": false,
+          "comentario": "Não existe ausência de pleura visceral no pulmão direito; essa premissa anatômica é falsa."
+        },
+        {
+          "indice": 1,
+          "correta": false,
+          "comentario": "As veias pulmonares não drenam para o sistema porta hepático; essa via de drenagem não existe."
+        },
+        {
+          "indice": 2,
+          "correta": false,
+          "comentario": "Não há diferença de complacência da valva pulmonar entre os lados que explique a predominância à direita."
+        },
+        {
+          "indice": 3,
+          "correta": true,
+          "comentario": "Fatores hidrostáticos e complacência pleural direita explicam a predominância; derrame isolado à esquerda pede outra investigação."
+        },
+        {
+          "indice": 4,
+          "correta": false,
+          "comentario": "O coração não comprime direta e exclusivamente o hemitórax direito; essa não é a explicação para a predominância."
+        }
+      ]
     },
     {
       "id": "insuficiencia-cardiaca-caso-4-026",
@@ -27345,7 +27480,34 @@
         "testeDeOcultacao": null,
         "unicaMelhorResposta": null,
         "equidadeRevisada": null
-      }
+      },
+      "explicacaoPorAlternativa": [
+        {
+          "indice": 0,
+          "correta": true,
+          "comentario": "A redução do murmúrio por derrame pleural corresponde, na radiografia, a velamento do seio costofrênico e opacidade homogênea na base pulmonar."
+        },
+        {
+          "indice": 1,
+          "correta": false,
+          "comentario": "Hipertransparência sem opacidade associada não corresponde ao achado esperado de derrame pleural nesse contexto."
+        },
+        {
+          "indice": 2,
+          "correta": false,
+          "comentario": "Cavitação de paredes espessas sugere doença cavitária crônica, achado distinto do derrame pleural esperado."
+        },
+        {
+          "indice": 3,
+          "correta": false,
+          "comentario": "Padrão reticulonodular difuso bilateral sugere doença intersticial fibrosante, não o achado localizado do derrame."
+        },
+        {
+          "indice": 4,
+          "correta": false,
+          "comentario": "A diminuição do murmúrio por derrame pleural tem, sim, correlato radiológico esperado (velamento do seio costofrênico)."
+        }
+      ]
     },
     {
       "id": "insuficiencia-cardiaca-caso-4-027",
@@ -27430,7 +27592,34 @@
         "testeDeOcultacao": null,
         "unicaMelhorResposta": null,
         "equidadeRevisada": null
-      }
+      },
+      "explicacaoPorAlternativa": [
+        {
+          "indice": 0,
+          "correta": false,
+          "comentario": "Os IECA têm benefício comprovado sobre mortalidade e progressão da doença, não apenas efeito sintomático imediato."
+        },
+        {
+          "indice": 1,
+          "correta": true,
+          "comentario": "Os IECA reduzem morbimortalidade ao bloquear o SRAA, atenuando vasoconstrição e retenção de sódio/água — benefício que exige uso contínuo."
+        },
+        {
+          "indice": 2,
+          "correta": false,
+          "comentario": "Os IECA não aumentam a frequência cardíaca basal; seu mecanismo é reduzir vasoconstrição e retenção hídrica."
+        },
+        {
+          "indice": 3,
+          "correta": false,
+          "comentario": "Os IECA não atuam sobre o nó sinoatrial nem controlam a resposta ventricular na FA; não é esse seu mecanismo."
+        },
+        {
+          "indice": 4,
+          "correta": false,
+          "comentario": "Os IECA não têm efeito diurético que substitua a furosemida; seu benefício vem do bloqueio hormonal do SRAA."
+        }
+      ]
     },
     {
       "id": "insuficiencia-cardiaca-caso-4-028",
@@ -27513,7 +27702,34 @@
         "testeDeOcultacao": null,
         "unicaMelhorResposta": null,
         "equidadeRevisada": null
-      }
+      },
+      "explicacaoPorAlternativa": [
+        {
+          "indice": 0,
+          "correta": false,
+          "comentario": "Betabloqueadores podem ser úteis mesmo na FA, com cautela; não devem ser evitados de forma categórica."
+        },
+        {
+          "indice": 1,
+          "correta": false,
+          "comentario": "Betabloqueadores baseados em evidência têm benefício comprovado no uso crônico, não apenas indicação para crises hipertensivas."
+        },
+        {
+          "indice": 2,
+          "correta": true,
+          "comentario": "Betabloqueadores de evidência reduzem morbimortalidade atenuando a ativação simpática, titulados progressivamente em pacientes estáveis."
+        },
+        {
+          "indice": 3,
+          "correta": false,
+          "comentario": "Betabloqueadores não devem ser iniciados em dose plena na primeira consulta; a titulação progressiva é essencial."
+        },
+        {
+          "indice": 4,
+          "correta": false,
+          "comentario": "Betabloqueadores não substituem diuréticos para controle de congestão; atuam por mecanismo distinto."
+        }
+      ]
     },
     {
       "id": "insuficiencia-cardiaca-caso-4-029",
@@ -27598,7 +27814,34 @@
         "testeDeOcultacao": null,
         "unicaMelhorResposta": null,
         "equidadeRevisada": null
-      }
+      },
+      "explicacaoPorAlternativa": [
+        {
+          "indice": 0,
+          "correta": false,
+          "comentario": "A espironolactona não tem relação com risco de hipoglicemia; sua monitorização relevante é potássio e função renal."
+        },
+        {
+          "indice": 1,
+          "correta": false,
+          "comentario": "A espironolactona não causa hipocalcemia; o risco eletrolítico relevante dessa classe é a hipercalemia."
+        },
+        {
+          "indice": 2,
+          "correta": false,
+          "comentario": "A espironolactona não tem efeito anticoagulante direto; seu risco relevante é eletrolítico, não hemorrágico."
+        },
+        {
+          "indice": 3,
+          "correta": true,
+          "comentario": "Antagonistas mineralocorticoides reduzem a excreção de potássio; com IECA/BRA, aumentam risco de hipercalemia, exigindo monitorização."
+        },
+        {
+          "indice": 4,
+          "correta": false,
+          "comentario": "Há, sim, monitorização laboratorial específica necessária (potássio e função renal) dado o risco de hipercalemia."
+        }
+      ]
     },
     {
       "id": "insuficiencia-cardiaca-caso-4-030",
@@ -27681,7 +27924,34 @@
         "testeDeOcultacao": null,
         "unicaMelhorResposta": null,
         "equidadeRevisada": null
-      }
+      },
+      "explicacaoPorAlternativa": [
+        {
+          "indice": 0,
+          "correta": false,
+          "comentario": "Não há evidência robusta de redução de mortalidade com diuréticos isoladamente; esse benefício é de IECA e outras terapias de GDMT."
+        },
+        {
+          "indice": 1,
+          "correta": false,
+          "comentario": "Os diuréticos de alça não bloqueiam o SRAA; seu mecanismo é a natriurese direta, diferente do IECA."
+        },
+        {
+          "indice": 2,
+          "correta": false,
+          "comentario": "Os diuréticos de alça não são a primeira escolha para controle de frequência na FA; esse papel é de betabloqueadores ou digoxina."
+        },
+        {
+          "indice": 3,
+          "correta": false,
+          "comentario": "Os diuréticos de alça não promovem remodelamento reverso por si só; seu efeito é sintomático, sobre o volume."
+        },
+        {
+          "indice": 4,
+          "correta": true,
+          "comentario": "Os diuréticos de alça promovem natriurese e redução do volume circulante, aliviando sintomas congestivos, sem substituir as terapias de GDMT."
+        }
+      ]
     },
     {
       "id": "insuficiencia-cardiaca-caso-4-031",
@@ -27765,7 +28035,34 @@
         "testeDeOcultacao": null,
         "unicaMelhorResposta": null,
         "equidadeRevisada": null
-      }
+      },
+      "explicacaoPorAlternativa": [
+        {
+          "indice": 0,
+          "correta": true,
+          "comentario": "A digoxina pode auxiliar no controle de frequência na FA em casos selecionados, mas tem margem estreita, com risco de toxicidade em uso irregular."
+        },
+        {
+          "indice": 1,
+          "correta": false,
+          "comentario": "A digoxina não reduz comprovadamente a mortalidade na IC nem deve ser a primeira escolha antes de IECA e betabloqueadores."
+        },
+        {
+          "indice": 2,
+          "correta": false,
+          "comentario": "A digoxina não é isenta de risco de toxicidade; sua margem terapêutica estreita exige monitorização."
+        },
+        {
+          "indice": 3,
+          "correta": false,
+          "comentario": "A digoxina não é contraindicação absoluta em todo paciente com FA associada à IC; pode ser útil em casos selecionados."
+        },
+        {
+          "indice": 4,
+          "correta": false,
+          "comentario": "A digoxina não bloqueia receptores beta-adrenérgicos; seu mecanismo é a inibição da Na⁺/K⁺-ATPase."
+        }
+      ]
     },
     {
       "id": "insuficiencia-cardiaca-caso-4-032",
@@ -27849,7 +28146,34 @@
         "testeDeOcultacao": null,
         "unicaMelhorResposta": null,
         "equidadeRevisada": null
-      }
+      },
+      "explicacaoPorAlternativa": [
+        {
+          "indice": 0,
+          "correta": false,
+          "comentario": "A FA requer avaliação sistemática do risco tromboembólico independentemente de sintomas, não apenas quando sintomática."
+        },
+        {
+          "indice": 1,
+          "correta": true,
+          "comentario": "Deve-se estimar o risco tromboembólico, por exemplo pelo escore CHA2DS2-VASc, para definir a indicação de anticoagulação oral."
+        },
+        {
+          "indice": 2,
+          "correta": false,
+          "comentario": "Antiagregação isolada com AAS não é a estratégia preferencial nem suficiente para prevenção de AVC na FA."
+        },
+        {
+          "indice": 3,
+          "correta": false,
+          "comentario": "Cardioversão elétrica imediata sem avaliar tempo de início e risco de trombo carrega risco embólico significativo."
+        },
+        {
+          "indice": 4,
+          "correta": false,
+          "comentario": "Suspender toda a medicação cardiovascular sem avaliação específica não é conduta apropriada diante da FA."
+        }
+      ]
     },
     {
       "id": "insuficiencia-cardiaca-caso-4-033",
@@ -27933,7 +28257,34 @@
         "testeDeOcultacao": null,
         "unicaMelhorResposta": null,
         "equidadeRevisada": null
-      }
+      },
+      "explicacaoPorAlternativa": [
+        {
+          "indice": 0,
+          "correta": true,
+          "comentario": "As medidas incluem restrição de sódio, monitorização de peso, adesão medicamentosa, cessação do tabagismo e atividade orientada quando estável."
+        },
+        {
+          "indice": 1,
+          "correta": false,
+          "comentario": "Repouso absoluto indefinido não é recomendado; a atividade física orientada é indicada quando o paciente está estável."
+        },
+        {
+          "indice": 2,
+          "correta": false,
+          "comentario": "Liberar sódio e líquidos de forma irrestrita contraria as recomendações de restrição para controle da congestão."
+        },
+        {
+          "indice": 3,
+          "correta": false,
+          "comentario": "Manter o tabagismo, mesmo reduzido, contraria a recomendação de cessação completa."
+        },
+        {
+          "indice": 4,
+          "correta": false,
+          "comentario": "O acompanhamento médico deve ser contínuo, não suspenso após melhora dos sintomas."
+        }
+      ]
     },
     {
       "id": "insuficiencia-cardiaca-caso-4-034",
@@ -28015,7 +28366,34 @@
         "testeDeOcultacao": null,
         "unicaMelhorResposta": null,
         "equidadeRevisada": null
-      }
+      },
+      "explicacaoPorAlternativa": [
+        {
+          "indice": 0,
+          "correta": false,
+          "comentario": "O marca-passo unicameral é indicado para bradicardia sinusal isolada, não corrige a dessincronia do BRE."
+        },
+        {
+          "indice": 1,
+          "correta": false,
+          "comentario": "O balão intra-aórtico é dispositivo temporário para choque cardiogênico, não uma terapia definitiva de longo prazo."
+        },
+        {
+          "indice": 2,
+          "correta": false,
+          "comentario": "O implante de stent depende de lesões coronarianas obstrutivas documentadas, não é indicado de forma independente."
+        },
+        {
+          "indice": 3,
+          "correta": true,
+          "comentario": "A ressincronização cardíaca corrige a dessincronia ventricular do BRE em pacientes com IC sintomática, FE reduzida e critérios de QRS."
+        },
+        {
+          "indice": 4,
+          "correta": false,
+          "comentario": "A ablação isolada do nó AV, sem dispositivo associado, não substitui a avaliação de ressincronização quando indicada."
+        }
+      ]
     },
     {
       "id": "insuficiencia-cardiaca-caso-4-035",
@@ -28097,7 +28475,34 @@
         "testeDeOcultacao": null,
         "unicaMelhorResposta": null,
         "equidadeRevisada": null
-      }
+      },
+      "explicacaoPorAlternativa": [
+        {
+          "indice": 0,
+          "correta": false,
+          "comentario": "A má adesão medicamentosa é fator de descompensação bem reconhecido na IC crônica, não é irrelevante."
+        },
+        {
+          "indice": 1,
+          "correta": false,
+          "comentario": "A irregularidade de diuréticos e IECA também é relevante; essas medicações não toleram bem o uso intermitente."
+        },
+        {
+          "indice": 2,
+          "correta": false,
+          "comentario": "O impacto da má adesão não se restringe ao controle glicêmico; afeta o controle volêmico e a proteção neuro-hormonal."
+        },
+        {
+          "indice": 3,
+          "correta": true,
+          "comentario": "A má adesão é fator de descompensação reconhecido na IC crônica, comprometendo controle volêmico, frequência cardíaca e proteção neuro-hormonal."
+        },
+        {
+          "indice": 4,
+          "correta": false,
+          "comentario": "O uso irregular de diuréticos e IECA não costuma ser bem tolerado, independentemente da regularidade da metformina."
+        }
+      ]
     },
     {
       "id": "insuficiencia-cardiaca-caso-4-036",
@@ -28179,7 +28584,34 @@
         "testeDeOcultacao": null,
         "unicaMelhorResposta": null,
         "equidadeRevisada": null
-      }
+      },
+      "explicacaoPorAlternativa": [
+        {
+          "indice": 0,
+          "correta": true,
+          "comentario": "A combinação de infarto prévio e múltiplos fatores de risco aponta para cardiomiopatia dilatada de etiologia isquêmica como hipótese principal."
+        },
+        {
+          "indice": 1,
+          "correta": false,
+          "comentario": "A cardiomiopatia hipertrófica genética não tem relação direta com os antecedentes de infarto e fatores de risco relatados."
+        },
+        {
+          "indice": 2,
+          "correta": false,
+          "comentario": "A cardiomiopatia periparto é incompatível com o perfil demográfico e a história de infarto prévio descritos."
+        },
+        {
+          "indice": 3,
+          "correta": false,
+          "comentario": "A amiloidose é hipótese menos provável que a isquêmica, dada a história clara de infarto e fatores de risco."
+        },
+        {
+          "indice": 4,
+          "correta": false,
+          "comentario": "A miocardite viral aguda não é consistente com a história de infarto prévio e fatores de risco relatados."
+        }
+      ]
     },
     {
       "id": "insuficiencia-cardiaca-caso-4-037",
@@ -28261,7 +28693,34 @@
         "testeDeOcultacao": null,
         "unicaMelhorResposta": null,
         "equidadeRevisada": null
-      }
+      },
+      "explicacaoPorAlternativa": [
+        {
+          "indice": 0,
+          "correta": false,
+          "comentario": "Corrigir cirurgicamente antes de otimizar a terapia clínica não é a conduta recomendada; a otimização médica vem primeiro."
+        },
+        {
+          "indice": 1,
+          "correta": true,
+          "comentario": "A conduta deve ser definida por eco e reavaliação após otimizar a terapia dirigida por diretriz, reservando intervenção a casos selecionados."
+        },
+        {
+          "indice": 2,
+          "correta": false,
+          "comentario": "O achado de folhetos estruturalmente normais contraria a hipótese de prolapso mixomatoso (causa orgânica)."
+        },
+        {
+          "indice": 3,
+          "correta": false,
+          "comentario": "Classificar o sopro como inocente sem acompanhamento ignora o contexto de disfunção ventricular estrutural."
+        },
+        {
+          "indice": 4,
+          "correta": false,
+          "comentario": "Não há elementos que sustentem etiologia reumática, que tipicamente cursa com espessamento dos folhetos, ausente aqui."
+        }
+      ]
     },
     {
       "id": "insuficiencia-cardiaca-caso-4-038",
@@ -28346,7 +28805,34 @@
         "testeDeOcultacao": null,
         "unicaMelhorResposta": null,
         "equidadeRevisada": null
-      }
+      },
+      "explicacaoPorAlternativa": [
+        {
+          "indice": 0,
+          "correta": false,
+          "comentario": "Cardioversão elétrica de urgência sem avaliação prévia de risco tromboembólico é conduta perigosa."
+        },
+        {
+          "indice": 1,
+          "correta": false,
+          "comentario": "O controle de frequência da FA não corrige a dessincronia elétrica intraventricular do BRE, que é um problema distinto."
+        },
+        {
+          "indice": 2,
+          "correta": true,
+          "comentario": "Deve-se avaliar risco tromboembólico pela FA e, separadamente, critérios de ressincronização pelo BRE, como decisões distintas do mesmo plano."
+        },
+        {
+          "indice": 3,
+          "correta": false,
+          "comentario": "A ablação do nó AV não é conduta inicial antes de otimizar a terapia farmacológica para IC."
+        },
+        {
+          "indice": 4,
+          "correta": false,
+          "comentario": "A presença de FA não contraindica de forma definitiva a avaliação futura de ressincronização cardíaca."
+        }
+      ]
     },
     {
       "id": "insuficiencia-cardiaca-caso-4-039",
@@ -28428,7 +28914,34 @@
         "testeDeOcultacao": null,
         "unicaMelhorResposta": null,
         "equidadeRevisada": null
-      }
+      },
+      "explicacaoPorAlternativa": [
+        {
+          "indice": 0,
+          "correta": false,
+          "comentario": "A ultrassonografia abdominal isolada investiga hepatopatia primária, mas não caracteriza a congestão sistêmica cardíaca."
+        },
+        {
+          "indice": 1,
+          "correta": false,
+          "comentario": "A tomografia de tórax é direcionada a TEP, não é a investigação central para a congestão sistêmica descrita."
+        },
+        {
+          "indice": 2,
+          "correta": false,
+          "comentario": "As provas de função hepática isoladas não são suficientes para caracterizar toda a congestão sistêmica."
+        },
+        {
+          "indice": 3,
+          "correta": true,
+          "comentario": "A combinação de radiografia, ecocardiograma e exames laboratoriais caracteriza a congestão e orienta o ajuste terapêutico."
+        },
+        {
+          "indice": 4,
+          "correta": false,
+          "comentario": "O exame físico isolado não substitui a caracterização objetiva da congestão por exames complementares."
+        }
+      ]
     },
     {
       "id": "insuficiencia-cardiaca-caso-4-040",
@@ -28513,7 +29026,34 @@
         "testeDeOcultacao": null,
         "unicaMelhorResposta": null,
         "equidadeRevisada": null
-      }
+      },
+      "explicacaoPorAlternativa": [
+        {
+          "indice": 0,
+          "correta": false,
+          "comentario": "Suspender toda a medicação sem critério e reavaliar só meses depois não é conduta segura diante da congestão importante."
+        },
+        {
+          "indice": 1,
+          "correta": false,
+          "comentario": "Indicar cirurgia de revascularização de urgência sem investigação prévia não é conduta apropriada nesse momento."
+        },
+        {
+          "indice": 2,
+          "correta": false,
+          "comentario": "Priorizar exclusivamente o controle glicêmico posterga sem prazo as questões cardiovasculares centrais do quadro."
+        },
+        {
+          "indice": 3,
+          "correta": true,
+          "comentario": "Um plano integrado combina alívio da congestão, terapia dirigida por diretriz, avaliação de anticoagulação pela FA e terapias avançadas pelo BRE."
+        },
+        {
+          "indice": 4,
+          "correta": false,
+          "comentario": "Iniciar antibioticoterapia empírica assumindo etiologia infecciosa não tem base clínica no quadro descrito."
+        }
+      ]
     },
     {
       "id": "tumores-snc-01",
