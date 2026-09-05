@@ -24994,7 +24994,34 @@
         "statusDireitos": "pendente_verificacao",
         "observacoes": "Uso educacional interno. A fotografia do slide não contém identificadores de paciente; a autoria/licença da imagem técnica incorporada ao slide não foi confirmada de forma independente.",
         "tipo": "infografico_de_aula"
-      }
+      },
+      "explicacaoPorAlternativa": [
+        {
+          "indice": 0,
+          "correta": true,
+          "comentario": "Reproduz fielmente os dados epidemiológicos do CBTRUS, com taxa de incidência anual média de 24,25 por 100.000 habitantes, sendo 29% (7,06/100.000) malignos e 71% (17,18/100.000) não malignos."
+        },
+        {
+          "indice": 1,
+          "correta": false,
+          "comentario": "Inverte a proporção epidemiológica real, pois a grande maioria dos tumores cerebrais primários é não maligna (71%), correspondendo os tumores malignos a apenas 29% dos casos diagnosticados."
+        },
+        {
+          "indice": 2,
+          "correta": false,
+          "comentario": "Utiliza 17,18 por 100.000, que corresponde à taxa isolada dos tumores não malignos e não à taxa geral, além de pressupor erroneamente uma divisão idêntica de 50% para cada grupo histológico."
+        },
+        {
+          "indice": 3,
+          "correta": false,
+          "comentario": "Atribui 7,06 por 100.000 como incidência global, quando esse valor reflete unicamente a taxa anual dos tumores malignos, subestimando a taxa populacional total de 24,25 por 100.000 habitantes."
+        },
+        {
+          "indice": 4,
+          "correta": false,
+          "comentario": "Mistura a porcentagem de tumores malignos (29%) como se fosse taxa por 100.000 habitantes e troca os percentuais reais por valores matematicamente distorcidos e incoerentes com os registros."
+        }
+      ]
     },
     {
       "id": "tumores-snc-02",
@@ -25078,7 +25105,34 @@
         "testeDeOcultacao": null,
         "unicaMelhorResposta": null,
         "equidadeRevisada": null
-      }
+      },
+      "explicacaoPorAlternativa": [
+        {
+          "indice": 0,
+          "correta": true,
+          "comentario": "Os tumores embrionários (como o meduloblastoma) apresentam idade média de diagnóstico aos 8 anos de idade, constituindo a menor idade média entre todos os grupos histológicos citados."
+        },
+        {
+          "indice": 1,
+          "correta": false,
+          "comentario": "O astrocitoma pilocítico manifesta idade média de apresentação em torno dos 11 anos de vida, superando a faixa etária média observada no grupo dos tumores embrionários."
+        },
+        {
+          "indice": 2,
+          "correta": false,
+          "comentario": "Os tumores do plexo coróide possuem idade média de apresentação de 20 anos, figurando em patamar etário consideravelmente superior ao dos tumores embrionários."
+        },
+        {
+          "indice": 3,
+          "correta": false,
+          "comentario": "Os tumores neuronais apresentam idade média de apresentação de 26 anos, acometendo indivíduos em faixa etária substancialmente mais avançada que a infância inicial."
+        },
+        {
+          "indice": 4,
+          "correta": false,
+          "comentario": "Os tumores de células germinativas do sistema nervoso central possuem idade média de apresentação aos 15 anos, sendo mais tardios do que os tumores embrionários."
+        }
+      ]
     },
     {
       "id": "tumores-snc-03",
@@ -25162,7 +25216,34 @@
         "testeDeOcultacao": null,
         "unicaMelhorResposta": null,
         "equidadeRevisada": null
-      }
+      },
+      "explicacaoPorAlternativa": [
+        {
+          "indice": 0,
+          "correta": true,
+          "comentario": "A comparação é exata, visto que os tumores embrionários possuem idade média de 8 anos, ao passo que as neoplasias da região pineal apresentam idade média de apresentação aos 32 anos."
+        },
+        {
+          "indice": 1,
+          "correta": false,
+          "comentario": "Inverte a cronologia etária, pois os tumores de células germinativas ocorrem em média aos 15 anos, sendo mais precoces do que os tumores neuronais, cuja média é de 26 anos."
+        },
+        {
+          "indice": 2,
+          "correta": false,
+          "comentario": "Contradiz as idades médias registradas, visto que o astrocitoma pilocítico surge aos 11 anos, idade inferior à dos tumores do plexo coróide, cuja média é de 20 anos."
+        },
+        {
+          "indice": 3,
+          "correta": false,
+          "comentario": "Afirma incorretamente o predomínio de malignidade, contrariando os dados epidemiológicos do CBTRUS que comprovam que 71% dos tumores cerebrais primários são não malignos."
+        },
+        {
+          "indice": 4,
+          "correta": false,
+          "comentario": "Inverte a relação das idades, dado que os tumores neuronais surgem em média aos 26 anos, apresentando idade média nitidamente maior do que o astrocitoma pilocítico (11 anos)."
+        }
+      ]
     },
     {
       "id": "tumores-snc-04",
@@ -25245,7 +25326,34 @@
         "testeDeOcultacao": null,
         "unicaMelhorResposta": null,
         "equidadeRevisada": null
-      }
+      },
+      "explicacaoPorAlternativa": [
+        {
+          "indice": 0,
+          "correta": false,
+          "comentario": "Atribui percentual incorreto e padrão falso, pois a cefaleia ocorre em 54% dos pacientes e exibe piora clássica pela manhã decorrente do decúbito, e não no período noturno."
+        },
+        {
+          "indice": 1,
+          "correta": false,
+          "comentario": "Superestima a frequência para 54% (taxa correspondente à cefaleia) e erra a semiologia, pois crises ocorrem em 26% dos casos e tipicamente têm início focal com ou sem generalização."
+        },
+        {
+          "indice": 2,
+          "correta": false,
+          "comentario": "Subestima a frequência atribuindo 26% (taxa referente às convulsões) e erra a evolução temporal, pois o déficit neurológico tumoral é tipicamente insidioso e progressivo, não agudo."
+        },
+        {
+          "indice": 3,
+          "correta": true,
+          "comentario": "Associa com precisão a tríade clínica: o déficit neurológico focal progressivo é a manifestação mais comum (68%), com fraqueza motora do tipo hemiparesia liderando em 45% dos casos."
+        },
+        {
+          "indice": 4,
+          "correta": false,
+          "comentario": "Confunde a cefaleia (54% dos casos) com as crises epilépticas, estas sim sendo o sintoma menos frequente da tríade clássica tumoral ao acometer cerca de 26% dos pacientes."
+        }
+      ]
     },
     {
       "id": "tumores-snc-05",
@@ -25328,7 +25436,34 @@
         "testeDeOcultacao": null,
         "unicaMelhorResposta": null,
         "equidadeRevisada": null
-      }
+      },
+      "explicacaoPorAlternativa": [
+        {
+          "indice": 0,
+          "correta": false,
+          "comentario": "Inverte por completo os padrões temporais, já que o acidente vascular cerebral é um evento vascular de início abrupto em minutos, enquanto o tumor cursa com progressão insidiosa."
+        },
+        {
+          "indice": 1,
+          "correta": false,
+          "comentario": "Nega a distinção cronológica fundamental entre as patologias, ignorando que o ritmo de instalação temporal é o principal marcador semiológico diferencial entre lesão expansiva e evento vascular."
+        },
+        {
+          "indice": 2,
+          "correta": false,
+          "comentario": "Restringe equivocadamente o quadro tumoral à cefaleia isolada, desconsiderando que o déficit neurológico focal progressivo ocorre em 68% dos pacientes e a hemiparesia em 45%."
+        },
+        {
+          "indice": 3,
+          "correta": false,
+          "comentario": "Inverte as características clínicas das afecções, pois crises convulsivas compõem a apresentação tumoral clássica em 26% dos casos e não costumam anteceder o déficit agudo do AVC."
+        },
+        {
+          "indice": 4,
+          "correta": true,
+          "comentario": "Destaca com exatidão o perfil cronológico evolutivo: o crescimento tumoral expande-se gradualmente ao longo de semanas gerando perda motora insidiosa, ao passo que o AVC tem instalação ictal súbita."
+        }
+      ]
     },
     {
       "id": "tumores-snc-06",
@@ -25411,7 +25546,34 @@
         "testeDeOcultacao": null,
         "unicaMelhorResposta": null,
         "equidadeRevisada": null
-      }
+      },
+      "explicacaoPorAlternativa": [
+        {
+          "indice": 0,
+          "correta": false,
+          "comentario": "Desconsidera a semiologia neurológica clássica, pois crise epiléptica de início recente em indivíduos adultos (>20 anos) requer obrigatoriamente neuroimagem para excluir lesão expansiva cerebral."
+        },
+        {
+          "indice": 1,
+          "correta": true,
+          "comentario": "Reconhece o preceito clínico de que crises convulsivas de início recente em adultos (>20 anos), notadamente com início focal, constituem sinal de alarme clássico que impõe investigação de tumor cerebral."
+        },
+        {
+          "indice": 2,
+          "correta": false,
+          "comentario": "Afirma incorretamente que crises são raras em adultos com neoplasia, desconsiderando que as convulsões integram a tríade clínica clássica dos tumores cerebrais e incidem em 26% desses pacientes."
+        },
+        {
+          "indice": 3,
+          "correta": false,
+          "comentario": "Limita indevidamente a etiologia ao glioblastoma, desconsiderando que inúmeras outras lesões expansivas primárias e secundárias, como oligodendrogliomas e metástases, causam crises epilépticas."
+        },
+        {
+          "indice": 4,
+          "correta": false,
+          "comentario": "Atribui erroneamente a apresentação a acidente vascular cerebral, negligenciando que crises focais de início recente fazem parte da tríade de apresentação clínica tumoral do sistema nervoso central."
+        }
+      ]
     },
     {
       "id": "tumores-snc-07",
@@ -25492,7 +25654,34 @@
         "testeDeOcultacao": null,
         "unicaMelhorResposta": null,
         "equidadeRevisada": null
-      }
+      },
+      "explicacaoPorAlternativa": [
+        {
+          "indice": 0,
+          "correta": true,
+          "comentario": "A dificuldade ao deglutir consta expressamente entre os ícones do quadro ilustrado de sintomas gerais de tumores cerebrais, ao lado de náuseas, cefaleia, tontura e paralisia facial."
+        },
+        {
+          "indice": 1,
+          "correta": false,
+          "comentario": "Perda auditiva bilateral súbita não integra o quadro geral ilustrado no material, além de hipoacusia tumoral ser tipicamente unilateral e insidiosa, como no schwannoma vestibular."
+        },
+        {
+          "indice": 2,
+          "correta": false,
+          "comentario": "Amenorreia é sintoma endocrinológico específico de tumores neuroendócrinos hipofisários funcionantes (prolactinomas), não integrando os ícones do quadro de sintomas gerais de câncer cerebral."
+        },
+        {
+          "indice": 3,
+          "correta": false,
+          "comentario": "Diplopia por acometimento do nervo abducente é detalhada no contexto específico de hipertensão intracraniana, não constando entre os sinais gerais ilustrados no referido infográfico."
+        },
+        {
+          "indice": 4,
+          "correta": false,
+          "comentario": "Zumbido agudo ipsilateral é manifestação característica de afecções do ângulo pontocerebelar, como o schwannoma do VIII par craniano, e não figura no rol ilustrado de sintomas gerais."
+        }
+      ]
     },
     {
       "id": "tumores-snc-08",
@@ -25573,7 +25762,34 @@
         "testeDeOcultacao": null,
         "unicaMelhorResposta": null,
         "equidadeRevisada": null
-      }
+      },
+      "explicacaoPorAlternativa": [
+        {
+          "indice": 0,
+          "correta": false,
+          "comentario": "Abulia é um sintoma comportamental típico de acometimento do lobo frontal, caracterizado por perda de iniciativa psicomotora e apatia profunda decorrente de lesão do córtex pré-frontal."
+        },
+        {
+          "indice": 1,
+          "correta": false,
+          "comentario": "Apraxia consta formalmente entre as manifestações clínicas de lesões do lobo frontal, decorrendo da perda do planejamento motor e da coordenação dos atos motores complexos intencionais."
+        },
+        {
+          "indice": 2,
+          "correta": false,
+          "comentario": "Hemiparesia contralateral é manifestação direta clássica do acometimento do giro pré-central (área motora primária) localizado no lobo frontal do encéfalo."
+        },
+        {
+          "indice": 3,
+          "correta": false,
+          "comentario": "Disfasia é complicação típica de lesões frontais no hemisfério cerebral dominante, decorrente do acometimento da área de Broca (giro frontal inferior) responsável pela expressão motora da fala."
+        },
+        {
+          "indice": 4,
+          "correta": true,
+          "comentario": "A quadrantopsia superior contralateral não decorre de lesão frontal, mas sim do comprometimento das radiações ópticas inferiores (alça de Meyer) que transitam no interior do lobo temporal."
+        }
+      ]
     },
     {
       "id": "tumores-snc-09",
@@ -25654,7 +25870,34 @@
         "testeDeOcultacao": null,
         "unicaMelhorResposta": null,
         "equidadeRevisada": null
-      }
+      },
+      "explicacaoPorAlternativa": [
+        {
+          "indice": 0,
+          "correta": true,
+          "comentario": "Sintetiza as manifestações do lobo temporal: distúrbios da memória (hipocampo), crises uncinadas com déjà-vu e alucinações auditivo-olfativas, e quadrantopsia superior contralateral por lesão da alça de Meyer."
+        },
+        {
+          "indice": 1,
+          "correta": false,
+          "comentario": "Reúne sintomas atribuídos ao lobo frontal, tais como alterações de iniciativa e conduta (abulia, demência e apatia) associadas a apraxia da marcha e hemiparesia por comprometimento da área motora."
+        },
+        {
+          "indice": 2,
+          "correta": false,
+          "comentario": "Descreve a síndrome do lobo parietal, caracterizada por hemianopsia homônima contralateral, distúrbios sensitivos corticais com agnosias e apraxias decorrentes da perda de integração somestésica."
+        },
+        {
+          "indice": 3,
+          "correta": false,
+          "comentario": "Agrupa sinais de acometimento do lobo occipital e vias inter-hemisféricas (alexia pura com esplênio do corpo caloso) e da fossa posterior (ataxia cerebelar e neuropatias cranianas)."
+        },
+        {
+          "indice": 4,
+          "correta": false,
+          "comentario": "Aponta sinais neurológicos pertinentes à fossa posterior (ataxia e déficits de pares cranianos) e ao lobo occipital (alexia associada ao corpo caloso), sem relação com o lobo temporal."
+        }
+      ]
     },
     {
       "id": "tumores-snc-10",
@@ -25735,7 +25978,34 @@
         "testeDeOcultacao": null,
         "unicaMelhorResposta": null,
         "equidadeRevisada": null
-      }
+      },
+      "explicacaoPorAlternativa": [
+        {
+          "indice": 0,
+          "correta": false,
+          "comentario": "Alucinações sensoriais auditivas e olfativas, fenômenos dismnésicos do tipo déjà-vu e amnésia retrógrada ou anterógrada são sintomas clássicos originados em lesões do lobo temporal."
+        },
+        {
+          "indice": 1,
+          "correta": false,
+          "comentario": "Alexia sem agrafia ligada à desconexão calosa occipital e ataxia cerebelar (apendicular ou de tronco) constituem achados atribuídos ao lobo occipital e à fossa posterior."
+        },
+        {
+          "indice": 2,
+          "correta": true,
+          "comentario": "Descreve precisamente a semiologia parietal, caracterizada por distúrbios sensitivos corticais contralaterais, apraxias ideomotoras, agnosias espaciais e hemianopsia homônima contralateral."
+        },
+        {
+          "indice": 3,
+          "correta": false,
+          "comentario": "Abulia profunda, perda de pudor e inibição comportamental, alteração de personalidade e demência executiva compõem a síndrome frontal clássica por lesão do córtex pré-frontal."
+        },
+        {
+          "indice": 4,
+          "correta": false,
+          "comentario": "Disfunção de nervos cranianos e ataxia troncular traduzem acometimento de tronco encefálico e cerebelo na fossa posterior, não correspondendo à disfunção cortical parietal."
+        }
+      ]
     },
     {
       "id": "tumores-snc-11",
@@ -25818,7 +26088,34 @@
         "testeDeOcultacao": null,
         "unicaMelhorResposta": null,
         "equidadeRevisada": null
-      }
+      },
+      "explicacaoPorAlternativa": [
+        {
+          "indice": 0,
+          "correta": true,
+          "comentario": "Associa adequadamente as manifestações do lobo occipital (déficits campimétricos visuais e alexia por desconexão do corpo caloso) e da fossa posterior (ataxia de tronco ou apendicular e neuropatias cranianas)."
+        },
+        {
+          "indice": 1,
+          "correta": false,
+          "comentario": "Reúne elementos característicos de acometimento do lobo frontal, como a síndrome motora contralateral, afasia de expressão (Broca) no hemisfério dominante e desinibição ou abulia."
+        },
+        {
+          "indice": 2,
+          "correta": false,
+          "comentario": "Lista manifestações atribuídas ao lobo temporal, incluindo crises parciais complexas com déjà-vu, crises uncinadas olfativas, fenômenos auditivos alucinatórios e déficits mnemônicos."
+        },
+        {
+          "indice": 3,
+          "correta": false,
+          "comentario": "Corresponde ao quadro clássico do lobo parietal, que abrange distúrbios gnósicos de reconhecimento corpóreo, apraxias motoras complexas e hemiparesia/hemi-hipoestesia contralateral."
+        },
+        {
+          "indice": 4,
+          "correta": false,
+          "comentario": "Apresenta alterações exclusivas do polo anterior cerebral (lobo frontal), no qual despontam a síndrome demencial executiva, alterações graves de personalidade, apraxia e abulia."
+        }
+      ]
     },
     {
       "id": "tumores-snc-12",
@@ -25901,7 +26198,34 @@
         "testeDeOcultacao": null,
         "unicaMelhorResposta": null,
         "equidadeRevisada": null
-      }
+      },
+      "explicacaoPorAlternativa": [
+        {
+          "indice": 0,
+          "correta": false,
+          "comentario": "O lobo occipital abriga o córtex visual primário; sua lesão manifesta-se tipicamente com déficits campimétricos homônimos contralaterais e alexia, sem alterar personalidade ou força motora."
+        },
+        {
+          "indice": 1,
+          "correta": true,
+          "comentario": "O lobo frontal é a topografia correta, pois lesões pré-frontais e motoras causam alterações marcantes de humor e personalidade, abulia progressiva e hemiparesia motora no dimídio contralateral."
+        },
+        {
+          "indice": 2,
+          "correta": false,
+          "comentario": "Lesões em lobo temporal manifestam-se clinicamente com crises epilépticas parciais, distúrbios da memória, ilusões sensoriais e quadrantopsia superior, ausentes no paciente descrito."
+        },
+        {
+          "indice": 3,
+          "correta": false,
+          "comentario": "Lesões em lobo parietal acarretam apraxias, agnosias, perda sensitiva cortical e hemianopsia homônima, sem o perfil comportamental de abulia e mudança de personalidade observado."
+        },
+        {
+          "indice": 4,
+          "correta": false,
+          "comentario": "Processos expansivos na fossa posterior cursam invariavelmente com síndrome cerebelar (ataxia troncular ou apendicular) e neuropatia de pares cranianos, sem déficit frontal isolado."
+        }
+      ]
     },
     {
       "id": "tumores-snc-13",
@@ -25982,7 +26306,34 @@
         "testeDeOcultacao": null,
         "unicaMelhorResposta": null,
         "equidadeRevisada": null
-      }
+      },
+      "explicacaoPorAlternativa": [
+        {
+          "indice": 0,
+          "correta": true,
+          "comentario": "Associação correta, pois a interrupção das fibras da alça de Meyer que contornam o corno temporal do ventrículo lateral produz classicamente quadrantopsia homônima superior contralateral."
+        },
+        {
+          "indice": 1,
+          "correta": false,
+          "comentario": "Atribui incorretamente a hemianopsia homônima à fossa posterior, quando essa alteração campimétrica decorre de lesões nas vias ópticas retrorquiasmáticas (lobo parietal ou occipital)."
+        },
+        {
+          "indice": 2,
+          "correta": false,
+          "comentario": "Associa agnosias ao lobo frontal, quando a incapacidade de interpretar estímulos sensoriais decorre primordialmente da perda de integração perceptual no córtex do lobo parietal."
+        },
+        {
+          "indice": 3,
+          "correta": false,
+          "comentario": "Vincula o déjà-vu ao lobo parietal, quando a sensação de falsa familiaridade é manifestação dismnésica típica decorrente de descargas epilépticas no lobo temporal mesial."
+        },
+        {
+          "indice": 4,
+          "correta": false,
+          "comentario": "Relaciona ataxia troncular ao lobo temporal, quando a incoordenação estática e axial do tronco decorre de acometimento do vérmis cerebelar na fossa posterior."
+        }
+      ]
     },
     {
       "id": "tumores-snc-14",
@@ -26067,7 +26418,34 @@
         "testeDeOcultacao": null,
         "unicaMelhorResposta": null,
         "equidadeRevisada": null
-      }
+      },
+      "explicacaoPorAlternativa": [
+        {
+          "indice": 0,
+          "correta": true,
+          "comentario": "A abulia decorre da perda de volição e motivação por acometimento do córtex pré-frontal e de circuitos corticoestriatais, constando exclusivamente na lista de manifestações do lobo frontal."
+        },
+        {
+          "indice": 1,
+          "correta": false,
+          "comentario": "Agnosias refletem distúrbios da integração sensitiva de ordem superior característicos do lobo parietal, não compondo o rol de manifestações exclusivas atribuídas ao lobo frontal."
+        },
+        {
+          "indice": 2,
+          "correta": false,
+          "comentario": "A hemianopsia homônima é um déficit visual retroquiasmático incluído especificamente entre as manifestações do lobo parietal, não constando na lista semiológica do lobo frontal."
+        },
+        {
+          "indice": 3,
+          "correta": false,
+          "comentario": "O comprometimento sensitivo contralateral decorre da lesão do giro pós-central somestésico primário no lobo parietal, não sendo listado como alteração primária do lobo frontal."
+        },
+        {
+          "indice": 4,
+          "correta": false,
+          "comentario": "A apraxia é citada formalmente tanto no acometimento do lobo frontal quanto do lobo parietal, não constituindo elemento exclusivo de apenas uma dessas regiões corticais."
+        }
+      ]
     },
     {
       "id": "tumores-snc-15",
@@ -26150,7 +26528,34 @@
         "testeDeOcultacao": null,
         "unicaMelhorResposta": null,
         "equidadeRevisada": null
-      }
+      },
+      "explicacaoPorAlternativa": [
+        {
+          "indice": 0,
+          "correta": true,
+          "comentario": "Reconhece os três pilares fisiopatológicos da HIC tumoral: o efeito mecânico do volume do tumor, o edema vasogênico peritumoral e o bloqueio da circulação liquórica causando hidrocefalia."
+        },
+        {
+          "indice": 1,
+          "correta": false,
+          "comentario": "Reduz o aumento da pressão intracraniana apenas ao tamanho tumoral, ignorando o papel determinante do edema vasogênico perilesional e da eventual hidrocefalia obstrutiva concomitante."
+        },
+        {
+          "indice": 2,
+          "correta": false,
+          "comentario": "Restringe a gênese da HIC unicamente à obstrução do líquor, omitindo o efeito direto do parênquima tumoral ocupando espaço e a disrupção da barreira hematoencefálica gerando edema."
+        },
+        {
+          "indice": 3,
+          "correta": false,
+          "comentario": "Cita vasoconstrição reflexa, quando na hipertensão intracraniana o que ocorre comumente é dilatação compensatória para manter o fluxo, além de ser mecanismo alheio aos fatores causais descritos."
+        },
+        {
+          "indice": 4,
+          "correta": false,
+          "comentario": "Aponta a redução do volume sanguíneo cerebral como causa de elevação tensional, quando a diminuição do leito vascular venoso é mecanismo adaptativo da doutrina de Monro-Kellie, não a causa primária."
+        }
+      ]
     },
     {
       "id": "tumores-snc-16",
@@ -26233,7 +26638,34 @@
         "testeDeOcultacao": null,
         "unicaMelhorResposta": null,
         "equidadeRevisada": null
-      }
+      },
+      "explicacaoPorAlternativa": [
+        {
+          "indice": 0,
+          "correta": true,
+          "comentario": "Explica a fisiopatologia exata: o parênquima cerebral é desprovido de nociceptores, de modo que a dor decorre de tração da dura-máter e vasos inervados, agravando-se com manobras de Valsalva."
+        },
+        {
+          "indice": 1,
+          "correta": false,
+          "comentario": "Contradiz a neuroanatomia básica, visto que o parênquima cerebral em si não apresenta nociceptores para deflagrar estímulos dolorosos quando comprimido ou invadido por tumor."
+        },
+        {
+          "indice": 2,
+          "correta": false,
+          "comentario": "Isola a gênese dolorosa no nervo óptico, cuja compressão cursa tipicamente com perda de acuidade visual e atrofia óptica, e não com dor de cabeça de padrão pulsátil ou em peso."
+        },
+        {
+          "indice": 3,
+          "correta": false,
+          "comentario": "Inverte a dinâmica da pressão liquórica e da postura, pois a cefaleia tumoral decorre de hipertensão (e não hipotensão) e sofre piora com a inclinação do tronco para a frente."
+        },
+        {
+          "indice": 4,
+          "correta": false,
+          "comentario": "Supõe um mecanismo metabólico de consumo excessivo de glicose para justificar a cefaleia, mecanismo hipotético sem respaldo fisiopatológico ou correlação com os dados do material."
+        }
+      ]
     },
     {
       "id": "tumores-snc-17",
@@ -26316,7 +26748,34 @@
         "testeDeOcultacao": null,
         "unicaMelhorResposta": null,
         "equidadeRevisada": null
-      }
+      },
+      "explicacaoPorAlternativa": [
+        {
+          "indice": 0,
+          "correta": false,
+          "comentario": "O nervo troclear (IV par craniano) inerva o músculo oblíquo superior; seu comprometimento isolado causa diplopia vertical e torcicolo compensatório, não sendo o clássico par lesado por HIC."
+        },
+        {
+          "indice": 1,
+          "correta": true,
+          "comentario": "O nervo abducente (VI par craniano) possui longo trajeto subaracnóideo na base do crânio, sendo suscetível ao estiramento mecânico na HIC e causando paresia do reto lateral com diplopia horizontal."
+        },
+        {
+          "indice": 2,
+          "correta": false,
+          "comentario": "A atrofia primária do nervo óptico está associada à perda progressiva e irreversível de acuidade visual e campimetria decorrente de papiledema crônico, e não à diplopia binocular."
+        },
+        {
+          "indice": 3,
+          "correta": false,
+          "comentario": "A compressão das fibras do quiasma óptico causa classicamente hemianopsia bitemporal e baixa visual simétrica, típica de macroadenomas hipofisários, e não paralisia de musculatura ocular extrínseca."
+        },
+        {
+          "indice": 4,
+          "correta": false,
+          "comentario": "O nervo oculomotor (III par craniano) pode ser comprimido em hérnias ungais transtentoriais causando midríase ipsilateral, mas o sinal falso localizatório clássico de diplopia na HIC é a lesão do VI par."
+        }
+      ]
     },
     {
       "id": "tumores-snc-18",
@@ -26397,7 +26856,34 @@
         "testeDeOcultacao": null,
         "unicaMelhorResposta": null,
         "equidadeRevisada": null
-      }
+      },
+      "explicacaoPorAlternativa": [
+        {
+          "indice": 0,
+          "correta": true,
+          "comentario": "O papiledema representa o edema do disco óptico secundário à estase do fluxo axoplasmático por aumento da pressão liquórica, impondo risco iminente de atrofia óptica e amaurose irreversível."
+        },
+        {
+          "indice": 1,
+          "correta": false,
+          "comentario": "Afirma incorretamente que o vômito piora a dor, quando o material descreve que episódios de vômitos súbitos em jato proporcionam alívio sintomático temporário da cefaleia na HIC."
+        },
+        {
+          "indice": 2,
+          "correta": false,
+          "comentario": "Atribui a diplopia ao IV par craniano, quando a manifestação clássica decorre do estiramento do VI par craniano (nervo abducente) ao longo do clívus devido ao gradiente de pressão."
+        },
+        {
+          "indice": 3,
+          "correta": false,
+          "comentario": "Contraria a fisiologia ao afirmar que o tecido cerebral possui receptores de dor, visto que a dor se origina da tração mecânica de vasos e estruturas meníngeas da dura-máter."
+        },
+        {
+          "indice": 4,
+          "correta": false,
+          "comentario": "Inverte a influência postural sobre a dor, visto que a flexão ou inclinação do tronco para a frente eleva a pressão venosa cefálica e piora significativamente a cefaleia na HIC."
+        }
+      ]
     },
     {
       "id": "tumores-snc-19",
@@ -26478,7 +26964,34 @@
         "testeDeOcultacao": null,
         "unicaMelhorResposta": null,
         "equidadeRevisada": null
-      }
+      },
+      "explicacaoPorAlternativa": [
+        {
+          "indice": 0,
+          "correta": true,
+          "comentario": "Corresponde perfeitamente às três divisões fundamentais apresentadas na classificação geral do material didático: tumores intracerebrais, tumores extracerebrais e metástases."
+        },
+        {
+          "indice": 1,
+          "correta": false,
+          "comentario": "Cita uma divisão baseada exclusivamente no grau de malignidade ou comportamento biológico, divergindo da organização anatômica e etiológica tripartida proposta no documento."
+        },
+        {
+          "indice": 2,
+          "correta": false,
+          "comentario": "Apresenta uma divisão puramente anatômica compartimental orientada pela tenda do cerebelo e sela túrcica, não correspondendo aos três eixos organizadores exibidos no slide."
+        },
+        {
+          "indice": 3,
+          "correta": false,
+          "comentario": "Utiliza critérios de procedência neoplásica e recorrência (primários, secundários ou recidivantes), diferindo da taxonomia em três colunas apresentada pelo material de apoio."
+        },
+        {
+          "indice": 4,
+          "correta": false,
+          "comentario": "Agrupa as lesões por linhagem citológica de diferenciação (glial, meníngea e neuronal), omitindo as metástases e divergindo das três classes gerais apresentadas no material."
+        }
+      ]
     },
     {
       "id": "tumores-snc-20",
@@ -26559,7 +27072,34 @@
         "testeDeOcultacao": null,
         "unicaMelhorResposta": null,
         "equidadeRevisada": null
-      }
+      },
+      "explicacaoPorAlternativa": [
+        {
+          "indice": 0,
+          "correta": true,
+          "comentario": "Associação impecável: os gliomas originam-se da glia do parênquima e são intracerebrais, enquanto os meningiomas derivam das células aracnóideas meníngeas e são extracerebrais."
+        },
+        {
+          "indice": 1,
+          "correta": false,
+          "comentario": "Inverte a classificação dos tumores, pois o meningioma localiza-se fora do parênquima cerebral (extracerebral) e os gliomas desenvolvem-se no interior do tecido cerebral (intracerebrais)."
+        },
+        {
+          "indice": 2,
+          "correta": false,
+          "comentario": "Enquadra erroneamente ambas as afecções como implantes metastáticos, quando tanto o meningioma quanto os gliomas constituem neoplasias primárias distintas do sistema nervoso central."
+        },
+        {
+          "indice": 3,
+          "correta": false,
+          "comentario": "Classifica o meningioma como intracerebral, ignorando que se trata de uma lesão tipicamente dural e extra-axial (extracerebral) que comprime o encéfalo externamente."
+        },
+        {
+          "indice": 4,
+          "correta": false,
+          "comentario": "Define erroneamente o meningioma como neoplasia secundária metastática e categoriza falsamente o glioma como tumor extracerebral, distorcendo completamente a classificação."
+        }
+      ]
     },
     {
       "id": "tumores-snc-21",
@@ -26640,7 +27180,34 @@
         "testeDeOcultacao": null,
         "unicaMelhorResposta": null,
         "equidadeRevisada": null
-      }
+      },
+      "explicacaoPorAlternativa": [
+        {
+          "indice": 0,
+          "correta": true,
+          "comentario": "Elenca os três sítios anatômicos descritos para implantes metastáticos do SNC: disseminação para o parênquima cerebral, parênquima da medula espinal e membranas meníngeas."
+        },
+        {
+          "indice": 1,
+          "correta": false,
+          "comentario": "Restringe as metástases apenas ao tecido cerebral, ignorando a ocorrência bem estabelecida de depósitos secundários parenquimatosos na medula espinal e de carcinomatose meníngea."
+        },
+        {
+          "indice": 2,
+          "correta": false,
+          "comentario": "Afirma que apenas as meninges são acometidas e que o parênquima cerebral e medular é poupado, contrariando o fato de que a via hematogênica dissemina primariamente para o parênquima."
+        },
+        {
+          "indice": 3,
+          "correta": false,
+          "comentario": "Indica o osso craniano e couro cabeludo como os alvos descritos, sítios anexos que não constituem o compartimento neuroaxial abordado na divisão de metástases do material."
+        },
+        {
+          "indice": 4,
+          "correta": false,
+          "comentario": "Limita o comprometimento ao líquor sem invasão tecidual, desconsiderando que a disseminação metastática clássica atinge o parênquima encefálico e medular antes de esfoliar para o líquido."
+        }
+      ]
     },
     {
       "id": "tumores-snc-22",
@@ -26737,7 +27304,34 @@
         "statusDireitos": "pendente_verificacao",
         "observacoes": "Uso educacional interno. A fotografia do slide não contém identificadores de paciente; a autoria/licença da imagem técnica incorporada ao slide não foi confirmada de forma independente.",
         "tipo": "ilustracao_didatica_fotografada"
-      }
+      },
+      "explicacaoPorAlternativa": [
+        {
+          "indice": 0,
+          "correta": true,
+          "comentario": "Identifica com fidelidade os cinco elementos estruturais da unidade neurovascular rotulados na ilustração: neurônios, astrócitos, oligodendrócitos, micróglia e capilares sanguíneos."
+        },
+        {
+          "indice": 1,
+          "correta": false,
+          "comentario": "Inclui fibroblastos, células do tecido conjuntivo ausentes no parênquima cerebral sadio, em substituição indevida aos oligodendrócitos responsáveis pela mielinização no SNC."
+        },
+        {
+          "indice": 2,
+          "correta": false,
+          "comentario": "Substitui astrócitos e micróglia por macrófagos e pericitos, modificando as cinco células expressamente rotuladas na imagem didática de referência da unidade neurovascular."
+        },
+        {
+          "indice": 3,
+          "correta": false,
+          "comentario": "Insere células ependimárias (que revestem o sistema ventricular) e omite os neurônios, que compõem o elemento funcional primordial excitável ilustrado na figura."
+        },
+        {
+          "indice": 4,
+          "correta": false,
+          "comentario": "Insere células de Schwann, elementos formadores de mielina exclusivos do sistema nervoso periférico, não presentes no sistema nervoso central ilustrado no diagrama."
+        }
+      ]
     },
     {
       "id": "tumores-snc-23",
@@ -26836,7 +27430,34 @@
         "statusDireitos": "pendente_verificacao",
         "observacoes": "Uso educacional interno. A fotografia do slide não contém identificadores de paciente; a autoria/licença da imagem técnica incorporada ao slide não foi confirmada de forma independente.",
         "tipo": "ilustracao_didatica_fotografada"
-      }
+      },
+      "explicacaoPorAlternativa": [
+        {
+          "indice": 0,
+          "correta": true,
+          "comentario": "O astrócito emite processos podocitários (pés vasculares) que recobrem o endotélio capilar e prolongamentos que contatam corpos e dendritos neuronais, acoplando a neurovasculatura."
+        },
+        {
+          "indice": 1,
+          "correta": false,
+          "comentario": "O oligodendrócito limita-se a envolver os axônios no interior da substância branca para sintetizar a bainha de mielina, não projetando pés vasculares aos capilares cerebrais."
+        },
+        {
+          "indice": 2,
+          "correta": false,
+          "comentario": "A micróglia exerce vigilância imune como fagócito residente parenquimatoso por meio de processos móveis ramificados, sem estabelecer a sustentação física da unidade neurovascular."
+        },
+        {
+          "indice": 3,
+          "correta": false,
+          "comentario": "O corpo e os prolongamentos do neurônio realizam a transmissão sináptica dos impulsos, dependendo dos pés vasculares astrocitários para intermediar o contato com o capilar."
+        },
+        {
+          "indice": 4,
+          "correta": false,
+          "comentario": "Nega qualquer conexão celular perivascular, desconsiderando que os pés vasculares astrocitários circundam o capilar formando componente estrutural essencial da barreira hematoencefálica."
+        }
+      ]
     },
     {
       "id": "tumores-snc-24",
