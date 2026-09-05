@@ -22721,7 +22721,34 @@
         "testeDeOcultacao": null,
         "unicaMelhorResposta": null,
         "equidadeRevisada": null
-      }
+      },
+      "explicacaoPorAlternativa": [
+        {
+          "indice": 0,
+          "correta": false,
+          "comentario": "Inverte as concentrações relativas: o substrato (angiotensinogênio) é que circula em excesso, não a renina."
+        },
+        {
+          "indice": 1,
+          "correta": false,
+          "comentario": "Desloca o gargalo para a enzima conversora, que é abundante e converte rapidamente a angiotensina I, não sendo o passo limitante."
+        },
+        {
+          "indice": 2,
+          "correta": false,
+          "comentario": "Confunde duração de efeito com controle de fluxo; a meia-vida da renina não é o que determina a velocidade da cascata."
+        },
+        {
+          "indice": 3,
+          "correta": false,
+          "comentario": "Descreve a síntese hepática de angiotensinogênio como intermitente e limitante, quando o substrato é continuamente reposto e não varia de forma abrupta."
+        },
+        {
+          "indice": 4,
+          "correta": true,
+          "comentario": "O angiotensinogênio circula em concentração acima do Km da renina, de modo que a velocidade da reação é governada pela quantidade de renina liberada, tornando-a o passo limitante."
+        }
+      ]
     },
     {
       "id": "hipertensao-21",
@@ -22801,7 +22828,34 @@
         "testeDeOcultacao": null,
         "unicaMelhorResposta": null,
         "equidadeRevisada": null
-      }
+      },
+      "explicacaoPorAlternativa": [
+        {
+          "indice": 0,
+          "correta": true,
+          "comentario": "A enzima conversora converte angiotensina I em II e degrada bradicinina; sob IECA, o acúmulo de bradicinina e prostaglandinas sensibiliza vias aéreas e desencadeia tosse."
+        },
+        {
+          "indice": 1,
+          "correta": false,
+          "comentario": "Inverte o sentido da conversão (é I para II, não II para I) e atribui à enzima a síntese de bradicinina, quando ela na verdade a degrada."
+        },
+        {
+          "indice": 2,
+          "correta": false,
+          "comentario": "Atribui à enzima conversora a conversão do angiotensinogênio, papel da renina, e erra o efeito sobre a substância P, que se acumula sob IECA."
+        },
+        {
+          "indice": 3,
+          "correta": false,
+          "comentario": "Atribui à enzima conversora ativação da calicreína e à angiotensina II um efeito broncoconstritor direto que não é o mecanismo real da tosse por IECA."
+        },
+        {
+          "indice": 4,
+          "correta": false,
+          "comentario": "Atribui à enzima conversora degradação de aldosterona, função que ela não exerce; o mecanismo da tosse envolve bradicinina, não aldosterona."
+        }
+      ]
     },
     {
       "id": "hipertensao-22",
@@ -22878,7 +22932,34 @@
         "testeDeOcultacao": null,
         "unicaMelhorResposta": null,
         "equidadeRevisada": null
-      }
+      },
+      "explicacaoPorAlternativa": [
+        {
+          "indice": 0,
+          "correta": false,
+          "comentario": "Inverte os papéis: é o AT₁ que medeia vasoconstrição e efeitos tróficos, e o AT₂ que se associa a vasodilatação e antiproliferação."
+        },
+        {
+          "indice": 1,
+          "correta": false,
+          "comentario": "Nega diferenças funcionais bem estabelecidas entre AT₁ e AT₂, que medeiam respostas amplamente opostas, não idênticas."
+        },
+        {
+          "indice": 2,
+          "correta": true,
+          "comentario": "O AT₁ medeia vasoconstrição, liberação de aldosterona, retenção de sódio e crescimento celular; o AT₂ associa-se a vasodilatação e efeito antiproliferativo."
+        },
+        {
+          "indice": 3,
+          "correta": false,
+          "comentario": "Inverte o padrão de expressão: é o AT₂ que predomina no tecido fetal, não o AT₁, que medeia os efeitos pressóricos no adulto."
+        },
+        {
+          "indice": 4,
+          "correta": false,
+          "comentario": "Separa os receptores por território anatômico exclusivo, quando ambos têm distribuição mais ampla e efeitos funcionais distintos, não territoriais."
+        }
+      ]
     },
     {
       "id": "hipertensao-23",
@@ -22959,7 +23040,34 @@
         "testeDeOcultacao": null,
         "unicaMelhorResposta": null,
         "equidadeRevisada": null
-      }
+      },
+      "explicacaoPorAlternativa": [
+        {
+          "indice": 0,
+          "correta": false,
+          "comentario": "Converte um argumento mecanístico em evidência de desfecho que não existe; ensaios mostram eficácia semelhante entre BRA e IECA, não superioridade consistente."
+        },
+        {
+          "indice": 1,
+          "correta": false,
+          "comentario": "Nega a expressão do AT₂ em tecidos adultos, quando ele é expresso e reexpresso em tecidos lesados, sendo o alvo real do argumento mecanístico."
+        },
+        {
+          "indice": 2,
+          "correta": false,
+          "comentario": "Atribui a menor tosse dos BRAs à sinalização do AT₂, quando o mecanismo real é a ausência de bloqueio da degradação de bradicinina."
+        },
+        {
+          "indice": 3,
+          "correta": true,
+          "comentario": "É um mecanismo plausível — a angiotensina II não captada por AT₁ fica mais disponível para AT₂ —, mas ainda sem tradução clínica isolada demonstrada em desfechos."
+        },
+        {
+          "indice": 4,
+          "correta": false,
+          "comentario": "Propõe bloqueio duplo do SRAA (IECA + BRA), desaconselhado por aumentar hipotensão, hipercalemia e disfunção renal sem ganho comprovado em desfechos."
+        }
+      ]
     },
     {
       "id": "hipertensao-24",
@@ -23036,7 +23144,34 @@
         "testeDeOcultacao": null,
         "unicaMelhorResposta": null,
         "equidadeRevisada": null
-      }
+      },
+      "explicacaoPorAlternativa": [
+        {
+          "indice": 0,
+          "correta": false,
+          "comentario": "Descreve um receptor de membrana acoplado à proteína G, incompatível com a aldosterona, hormônio esteroide de ação nuclear/transcricional."
+        },
+        {
+          "indice": 1,
+          "correta": false,
+          "comentario": "Inverte o efeito sobre a bomba basolateral: a aldosterona aumenta, não inibe, a Na⁺/K⁺-ATPase basolateral das células principais."
+        },
+        {
+          "indice": 2,
+          "correta": false,
+          "comentario": "Descreve o alvo dos diuréticos tiazídicos (cotransportador Na⁺-Cl⁻ do túbulo distal), não o mecanismo de ação da aldosterona."
+        },
+        {
+          "indice": 3,
+          "correta": false,
+          "comentario": "Confunde a via da aldosterona com a via do ADH, que atua sobre as aquaporinas-2, não sobre a reabsorção de sódio mediada por aldosterona."
+        },
+        {
+          "indice": 4,
+          "correta": true,
+          "comentario": "A aldosterona liga-se ao receptor mineralocorticoide e, por transcrição gênica, aumenta ENaC e a bomba basolateral, gerando o gradiente que puxa a secreção de K⁺."
+        }
+      ]
     },
     {
       "id": "hipertensao-25",
@@ -23114,7 +23249,34 @@
         "testeDeOcultacao": null,
         "unicaMelhorResposta": null,
         "equidadeRevisada": null
-      }
+      },
+      "explicacaoPorAlternativa": [
+        {
+          "indice": 0,
+          "correta": true,
+          "comentario": "A menor estimulação da aldosterona reduz o ENaC e a Na⁺/K⁺-ATPase distal, diminuindo o gradiente elétrico que impulsiona a secreção tubular de potássio."
+        },
+        {
+          "indice": 1,
+          "correta": false,
+          "comentario": "Os IECAs/BRAs não bloqueiam diretamente os canais ROMK; o efeito sobre o potássio é indireto, mediado pela queda de aldosterona."
+        },
+        {
+          "indice": 2,
+          "correta": false,
+          "comentario": "A inibição da Na⁺/K⁺-ATPase do músculo esquelético é mecanismo de outros fármacos, não dos IECAs/BRAs."
+        },
+        {
+          "indice": 3,
+          "correta": false,
+          "comentario": "O potássio é reabsorvido no túbulo proximal, mas não é aí que se define a hipercalemia associada ao bloqueio do SRAA."
+        },
+        {
+          "indice": 4,
+          "correta": false,
+          "comentario": "O padrão associado ao bloqueio do SRAA é o de acidose tubular renal tipo 4 (hipoaldosteronismo), não tipo 1."
+        }
+      ]
     },
     {
       "id": "hipertensao-26",
@@ -23191,7 +23353,34 @@
         "testeDeOcultacao": null,
         "unicaMelhorResposta": null,
         "equidadeRevisada": null
-      }
+      },
+      "explicacaoPorAlternativa": [
+        {
+          "indice": 0,
+          "correta": false,
+          "comentario": "Descreve um comportamento enzimático que não ocorre: a renina não satura o sítio catalítico da enzima conversora nem restaura a conversão bloqueada."
+        },
+        {
+          "indice": 1,
+          "correta": true,
+          "comentario": "Sob IECA crônico, a angiotensina II retorna parcialmente por vias alternativas, como a quimase tecidual; a detecção bioquímica não indica perda do benefício clínico."
+        },
+        {
+          "indice": 2,
+          "correta": false,
+          "comentario": "Não há suporte para taquifilaxia irreversível dos receptores AT₁; o fenômeno do escape é bioquímico, ligado a vias alternativas de formação de angiotensina II."
+        },
+        {
+          "indice": 3,
+          "correta": false,
+          "comentario": "Inverte o efeito do IECA sobre a aldosterona: ele reduz, não estimula diretamente, a secreção de aldosterona pela zona glomerulosa."
+        },
+        {
+          "indice": 4,
+          "correta": false,
+          "comentario": "Ignora que o angiotensinogênio é continuamente reposto pelo fígado; sua depleção não é o mecanismo do escape da angiotensina."
+        }
+      ]
     },
     {
       "id": "hipertensao-27",
@@ -23270,7 +23459,34 @@
         "testeDeOcultacao": null,
         "unicaMelhorResposta": null,
         "equidadeRevisada": null
-      }
+      },
+      "explicacaoPorAlternativa": [
+        {
+          "indice": 0,
+          "correta": false,
+          "comentario": "Inverte o perfil farmacocinético: é o captopril que tem início rápido e meia-vida curta, não os de ação prolongada."
+        },
+        {
+          "indice": 1,
+          "correta": false,
+          "comentario": "Nega diferenças farmacocinéticas bem caracterizadas entre captopril e os IECAs de ação prolongada."
+        },
+        {
+          "indice": 2,
+          "correta": false,
+          "comentario": "Troca os papéis: são enalapril e ramipril que são pró-fármacos ativados no fígado, não o captopril, já administrado na forma ativa."
+        },
+        {
+          "indice": 3,
+          "correta": true,
+          "comentario": "O captopril tem início rápido e meia-vida curta, exigindo várias tomadas diárias, enquanto os de ação prolongada permitem uma a duas tomadas e favorecem a adesão."
+        },
+        {
+          "indice": 4,
+          "correta": false,
+          "comentario": "Inverte o perfil: o captopril tem início mais rápido que os IECAs de ação prolongada, não o contrário."
+        }
+      ]
     },
     {
       "id": "hipertensao-28",
@@ -23348,7 +23564,34 @@
         "testeDeOcultacao": null,
         "unicaMelhorResposta": null,
         "equidadeRevisada": null
-      }
+      },
+      "explicacaoPorAlternativa": [
+        {
+          "indice": 0,
+          "correta": false,
+          "comentario": "O captopril não tem absorção sublingual relevante, e a dose de resgate está associada a hipotensão imprevisível, sem benefício comprovado neste cenário assintomático."
+        },
+        {
+          "indice": 1,
+          "correta": true,
+          "comentario": "Sem lesão aguda de órgão-alvo, a conduta é confirmar a medida com técnica adequada após repouso, investigar fatores desencadeantes e ajustar o tratamento em consulta, sem dose de resgate."
+        },
+        {
+          "indice": 2,
+          "correta": false,
+          "comentario": "O nifedipino de liberação imediata é formalmente desaconselhado por causar quedas pressóricas abruptas com taquicardia reflexa e risco isquêmico."
+        },
+        {
+          "indice": 3,
+          "correta": false,
+          "comentario": "Encaminhar ao pronto-socorro para redução parenteral só se justifica diante de lesão aguda de órgão-alvo, ausente neste caso assintomático."
+        },
+        {
+          "indice": 4,
+          "correta": false,
+          "comentario": "Dobrar a dose por conta própria no mesmo dia é um ajuste terapêutico sem avaliação clínica adequada, não a conduta recomendada."
+        }
+      ]
     },
     {
       "id": "hipertensao-29",
@@ -23426,7 +23669,34 @@
         "testeDeOcultacao": null,
         "unicaMelhorResposta": null,
         "equidadeRevisada": null
-      }
+      },
+      "explicacaoPorAlternativa": [
+        {
+          "indice": 0,
+          "correta": false,
+          "comentario": "Generaliza um benefício uniforme a todos os pacientes pós-infarto, magnitude que a análise de subgrupos não sustenta."
+        },
+        {
+          "indice": 1,
+          "correta": false,
+          "comentario": "Restringe indevidamente a indicação ao infarto sem supradesnivelamento de ST, quando o benefício mais bem estabelecido é definido pela função ventricular."
+        },
+        {
+          "indice": 2,
+          "correta": true,
+          "comentario": "O benefício mais robusto está em disfunção sistólica, insuficiência cardíaca, diabetes ou infarto anterior extenso, onde a atenuação do remodelamento se soma ao efeito pressórico."
+        },
+        {
+          "indice": 3,
+          "correta": false,
+          "comentario": "Atribui todo o efeito à redução da pressão arterial prévia, ignorando o componente de atenuação do remodelamento ventricular, independente da pressão."
+        },
+        {
+          "indice": 4,
+          "correta": false,
+          "comentario": "Inverte a população dos ensaios positivos: o benefício mais bem estabelecido está na fração de ejeção reduzida, não na preservada."
+        }
+      ]
     },
     {
       "id": "hipertensao-30",
@@ -23507,7 +23777,34 @@
         "testeDeOcultacao": null,
         "unicaMelhorResposta": null,
         "equidadeRevisada": null
-      }
+      },
+      "explicacaoPorAlternativa": [
+        {
+          "indice": 0,
+          "correta": false,
+          "comentario": "Nega o risco de hipercalemia com BRA, quando ambas as classes causam hipercalemia por reduzirem a aldosterona."
+        },
+        {
+          "indice": 1,
+          "correta": false,
+          "comentario": "Inverte mecanismo e frequência: os IECAs, não os BRAs, inibem a enzima conversora, e o angioedema é mais frequente com IECAs."
+        },
+        {
+          "indice": 2,
+          "correta": false,
+          "comentario": "Troca os mecanismos das duas classes: são os BRAs que bloqueiam o AT₁, e nenhuma das duas inibe a renina diretamente."
+        },
+        {
+          "indice": 3,
+          "correta": false,
+          "comentario": "Ignora que apenas os IECAs elevam a bradicinina; os BRAs não têm esse efeito, o que explica a diferença de tosse entre as classes."
+        },
+        {
+          "indice": 4,
+          "correta": true,
+          "comentario": "Os IECAs elevam a bradicinina ao bloquear a enzima conversora; os BRAs bloqueiam o AT₁ sem esse efeito, explicando a menor tosse com os BRAs."
+        }
+      ]
     },
     {
       "id": "hipertensao-31",
@@ -23588,7 +23885,34 @@
         "testeDeOcultacao": null,
         "unicaMelhorResposta": null,
         "equidadeRevisada": null
-      }
+      },
+      "explicacaoPorAlternativa": [
+        {
+          "indice": 0,
+          "correta": true,
+          "comentario": "A clortalidona tem meia-vida mais longa e maior potência por miligrama, com mais hipocalemia e hiponatremia; a superioridade em desfechos não é uniforme entre os estudos."
+        },
+        {
+          "indice": 1,
+          "correta": false,
+          "comentario": "Inverte o perfil: é a clortalidona que tem meia-vida mais longa e maior potência por miligrama, não a hidroclorotiazida."
+        },
+        {
+          "indice": 2,
+          "correta": false,
+          "comentario": "Nega diferenças farmacocinéticas reais e bem documentadas entre as duas moléculas."
+        },
+        {
+          "indice": 3,
+          "correta": false,
+          "comentario": "Ambas atuam no túbulo contorcido distal, não na alça de Henle; essa não é a diferença entre as duas."
+        },
+        {
+          "indice": 4,
+          "correta": false,
+          "comentario": "O ensaio comparativo direto (Diuretic Comparison Project) não encontrou diferença em desfechos cardiovasculares maiores, contrariando essa superioridade."
+        }
+      ]
     },
     {
       "id": "hipertensao-32",
@@ -23665,7 +23989,34 @@
         "testeDeOcultacao": null,
         "unicaMelhorResposta": null,
         "equidadeRevisada": null
-      }
+      },
+      "explicacaoPorAlternativa": [
+        {
+          "indice": 0,
+          "correta": false,
+          "comentario": "Descreve o mecanismo dos diuréticos de alça (Na⁺-K⁺-2Cl⁻), com perda urinária de cálcio, o oposto do perfil tiazídico."
+        },
+        {
+          "indice": 1,
+          "correta": true,
+          "comentario": "Os tiazídicos inibem o cotransportador Na⁺-Cl⁻ no túbulo contorcido distal, com natriurese moderada, perda de potássio e retenção de cálcio."
+        },
+        {
+          "indice": 2,
+          "correta": false,
+          "comentario": "Descreve o mecanismo da espironolactona (bloqueio do receptor mineralocorticoide), não dos tiazídicos."
+        },
+        {
+          "indice": 3,
+          "correta": false,
+          "comentario": "Descreve o mecanismo da acetazolamida (inibição da anidrase carbônica), não dos tiazídicos."
+        },
+        {
+          "indice": 4,
+          "correta": false,
+          "comentario": "Descreve o mecanismo da amilorida (bloqueio do ENaC), não dos tiazídicos."
+        }
+      ]
     },
     {
       "id": "hipertensao-33",
@@ -23746,7 +24097,34 @@
         "testeDeOcultacao": null,
         "unicaMelhorResposta": null,
         "equidadeRevisada": null
-      }
+      },
+      "explicacaoPorAlternativa": [
+        {
+          "indice": 0,
+          "correta": false,
+          "comentario": "Betabloqueadores reduzem a pressão de forma efetiva; a mudança de recomendação não decorre de ineficácia anti-hipertensiva."
+        },
+        {
+          "indice": 1,
+          "correta": false,
+          "comentario": "Betabloqueadores não são contraindicados em coronariopatia — pelo contrário, são justamente indicados nesse cenário."
+        },
+        {
+          "indice": 2,
+          "correta": false,
+          "comentario": "A hipercalemia é efeito característico do bloqueio do SRAA, não do bloqueio beta em doses usuais."
+        },
+        {
+          "indice": 3,
+          "correta": true,
+          "comentario": "Metanálises mostraram menor redução de AVC com betabloqueadores, atribuída ao predomínio do atenolol nos estudos e ao menor efeito na pressão aórtica central."
+        },
+        {
+          "indice": 4,
+          "correta": false,
+          "comentario": "Não há suporte para perda de eficácia por dessensibilização irreversível dos receptores beta-1; o efeito se mantém no uso prolongado."
+        }
+      ]
     },
     {
       "id": "hipertensao-34",
@@ -23825,7 +24203,34 @@
         "testeDeOcultacao": null,
         "unicaMelhorResposta": null,
         "equidadeRevisada": null
-      }
+      },
+      "explicacaoPorAlternativa": [
+        {
+          "indice": 0,
+          "correta": false,
+          "comentario": "Na hipertensão sistólica isolada do idoso, o desempenho dos betabloqueadores é inferior ao de diuréticos e bloqueadores de canal de cálcio."
+        },
+        {
+          "indice": 1,
+          "correta": false,
+          "comentario": "Em pacientes de ancestralidade africana sem comorbidades, diuréticos e bloqueadores de canal de cálcio produzem maior redução pressórica que betabloqueadores."
+        },
+        {
+          "indice": 2,
+          "correta": true,
+          "comentario": "Na insuficiência cardíaca com fração de ejeção reduzida, os betabloqueadores têm indicação prognóstica própria e bem estabelecida."
+        },
+        {
+          "indice": 3,
+          "correta": false,
+          "comentario": "A cardiosseletividade reduz, mas não elimina, o risco de broncoespasmo em asma persistente; exige cautela, não é indicação livre de risco."
+        },
+        {
+          "indice": 4,
+          "correta": false,
+          "comentario": "Bradicardia sinusal sintomática é contraindicação ao efeito cronotrópico negativo adicional, não uma indicação."
+        }
+      ]
     },
     {
       "id": "hipertensao-35",
@@ -23905,7 +24310,34 @@
         "testeDeOcultacao": null,
         "unicaMelhorResposta": null,
         "equidadeRevisada": null
-      }
+      },
+      "explicacaoPorAlternativa": [
+        {
+          "indice": 0,
+          "correta": false,
+          "comentario": "Inverte o perfil: o nifedipino de liberação imediata tem absorção rápida e meia-vida curta, não lenta e prolongada."
+        },
+        {
+          "indice": 1,
+          "correta": false,
+          "comentario": "A ação preferencial sobre o nó atrioventricular caracteriza verapamil e diltiazem, não o nifedipino, uma di-hidropiridina vasosseletiva."
+        },
+        {
+          "indice": 2,
+          "correta": true,
+          "comentario": "A absorção rápida e a meia-vida curta do nifedipino de liberação imediata produzem queda pressórica abrupta, e a taquicardia reflexa pode precipitar isquemia miocárdica."
+        },
+        {
+          "indice": 3,
+          "correta": false,
+          "comentario": "As di-hidropiridinas, incluindo o nifedipino, são caracteristicamente vasosseletivas, com pouca depressão da contratilidade."
+        },
+        {
+          "indice": 4,
+          "correta": false,
+          "comentario": "O edema periférico é efeito real da classe, mas mais associado ao anlodipino, e não é a razão pela qual se evita a formulação de liberação imediata."
+        }
+      ]
     },
     {
       "id": "hipertensao-36",
@@ -23986,7 +24418,34 @@
         "testeDeOcultacao": null,
         "unicaMelhorResposta": null,
         "equidadeRevisada": null
-      }
+      },
+      "explicacaoPorAlternativa": [
+        {
+          "indice": 0,
+          "correta": false,
+          "comentario": "As di-hidropiridinas dilatam preferencialmente a arteríola aferente, podendo até aumentar a pressão intraglomerular, o oposto do efeito protetor buscado."
+        },
+        {
+          "indice": 1,
+          "correta": false,
+          "comentario": "Reduzir a pressão de perfusão renal de forma inespecífica não é o mecanismo seletivo sobre a hemodinâmica glomerular do bloqueio do SRAA."
+        },
+        {
+          "indice": 2,
+          "correta": false,
+          "comentario": "A natriurese do diurético de alça reduz a pressão sistêmica, mas não atua seletivamente sobre a hemodinâmica intraglomerular."
+        },
+        {
+          "indice": 3,
+          "correta": true,
+          "comentario": "IECA ou BRA dilatam preferencialmente a arteríola eferente, reduzindo a pressão intraglomerular e a proteinúria, além de atenuar a fibrose e a inflamação renal."
+        },
+        {
+          "indice": 4,
+          "correta": false,
+          "comentario": "A reabsorção tubular de proteínas não é alvo terapêutico dos alfabloqueadores, que não produzem a proteção seletiva glomerular buscada."
+        }
+      ]
     },
     {
       "id": "hipertensao-37",
@@ -24065,7 +24524,34 @@
         "testeDeOcultacao": null,
         "unicaMelhorResposta": null,
         "equidadeRevisada": null
-      }
+      },
+      "explicacaoPorAlternativa": [
+        {
+          "indice": 0,
+          "correta": true,
+          "comentario": "Os dois denominadores finais são volume intravascular e tônus arteriolar; associar fármacos de eixos distintos soma efeitos e bloqueia a contrarregulação do outro eixo."
+        },
+        {
+          "indice": 1,
+          "correta": false,
+          "comentario": "Frequência cardíaca e contratilidade não são os denominadores finais da regulação pressórica, e associar fármacos do mesmo denominador não é a lógica das combinações."
+        },
+        {
+          "indice": 2,
+          "correta": false,
+          "comentario": "Viscosidade sanguínea e complacência aórtica não são os denominadores finais que fundamentam a lógica das combinações anti-hipertensivas."
+        },
+        {
+          "indice": 3,
+          "correta": false,
+          "comentario": "Osmolalidade plasmática e permeabilidade capilar não correspondem aos dois eixos finais (volume e tônus arteriolar) da regulação pressórica."
+        },
+        {
+          "indice": 4,
+          "correta": false,
+          "comentario": "Volume intravascular e frequência cardíaca não formam o par de denominadores finais buscado; o tônus arteriolar é o segundo eixo, não a frequência isolada."
+        }
+      ]
     },
     {
       "id": "hipertensao-38",
@@ -24144,7 +24630,34 @@
         "testeDeOcultacao": null,
         "unicaMelhorResposta": null,
         "equidadeRevisada": null
-      }
+      },
+      "explicacaoPorAlternativa": [
+        {
+          "indice": 0,
+          "correta": false,
+          "comentario": "Privilegia indevidamente a medida de consultório, quando a metáfora do integral sustenta a superioridade prognóstica de medidas fora do consultório (MAPA/MRPA)."
+        },
+        {
+          "indice": 1,
+          "correta": true,
+          "comentario": "O dano de órgão-alvo depende da exposição acumulada à pressão elevada ao longo do tempo, o que sustenta o controle sustentado e o tratamento precoce em vez de correções pontuais."
+        },
+        {
+          "indice": 2,
+          "correta": false,
+          "comentario": "Normalizar a pressão já na primeira consulta contraria a lógica do integral e está associado a risco de hipoperfusão por queda abrupta."
+        },
+        {
+          "indice": 3,
+          "correta": false,
+          "comentario": "Reduz o risco aos picos pressóricos isolados, quando a exposição acumulada ao longo do tempo é o preditor mais robusto de desfechos."
+        },
+        {
+          "indice": 4,
+          "correta": false,
+          "comentario": "Atribui à variabilidade pressórica o único determinante de lesão, ignorando que a exposição acumulada é o preditor central nessa lógica."
+        }
+      ]
     },
     {
       "id": "insuficiencia-cardiaca-caso-4-001",
