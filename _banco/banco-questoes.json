@@ -17569,7 +17569,34 @@
         "testeDeOcultacao": true,
         "unicaMelhorResposta": true,
         "equidadeRevisada": true
-      }
+      },
+      "explicacaoPorAlternativa": [
+        {
+          "indice": 0,
+          "correta": false,
+          "comentario": "Descreve leitura errada irreversível do RNAm, mecanismo dos aminoglicosídeos, não das tetraciclinas."
+        },
+        {
+          "indice": 1,
+          "correta": false,
+          "comentario": "Descreve o bloqueio da formação do complexo de iniciação 70S, mecanismo das oxazolidinonas (linezolida), não das tetraciclinas."
+        },
+        {
+          "indice": 2,
+          "correta": false,
+          "comentario": "Descreve o bloqueio da translocação por ligação ao 23S, mecanismo dos macrolídeos, não das tetraciclinas."
+        },
+        {
+          "indice": 3,
+          "correta": false,
+          "comentario": "As tetraciclinas não clivam diretamente o RNA mensageiro; elas impedem fisicamente a entrada do aminoacil-tRNA no ribossomo."
+        },
+        {
+          "indice": 4,
+          "correta": true,
+          "comentario": "As tetraciclinas ligam-se reversivelmente à subunidade 30S e impedem a entrada do aminoacil-tRNA no sítio A, bloqueando a tradução."
+        }
+      ]
     },
     {
       "id": "antimicrobianos-051",
@@ -17661,7 +17688,34 @@
         "testeDeOcultacao": true,
         "unicaMelhorResposta": true,
         "equidadeRevisada": true
-      }
+      },
+      "explicacaoPorAlternativa": [
+        {
+          "indice": 0,
+          "correta": true,
+          "comentario": "A doxiciclina tem excelente atividade contra agentes intracelulares/atípicos como Rickettsia, Chlamydia e Mycoplasma, sendo classicamente indicada para esses microrganismos."
+        },
+        {
+          "indice": 1,
+          "correta": false,
+          "comentario": "A doxiciclina não é agente confiável e universal contra enterococos resistentes à vancomicina; seu espectro clássico é voltado a atípicos intracelulares."
+        },
+        {
+          "indice": 2,
+          "correta": false,
+          "comentario": "A doxiciclina não tem atividade confiável contra Pseudomonas aeruginosa, microrganismo fora do seu espectro clássico."
+        },
+        {
+          "indice": 3,
+          "correta": false,
+          "comentario": "A doxiciclina é um antibacteriano, sem atividade antifúngica contra Candida ou Aspergillus."
+        },
+        {
+          "indice": 4,
+          "correta": false,
+          "comentario": "A cobertura da doxiciclina não se restringe a anaeróbios; seu diferencial clássico é a atividade contra atípicos intracelulares como Rickettsia e Chlamydia."
+        }
+      ]
     },
     {
       "id": "antimicrobianos-052",
@@ -17753,7 +17807,34 @@
         "testeDeOcultacao": true,
         "unicaMelhorResposta": true,
         "equidadeRevisada": true
-      }
+      },
+      "explicacaoPorAlternativa": [
+        {
+          "indice": 0,
+          "correta": false,
+          "comentario": "Antiácidos, ferro e laticínios não induzem betalactamases; o mecanismo real é a formação de complexos que reduzem a absorção."
+        },
+        {
+          "indice": 1,
+          "correta": true,
+          "comentario": "Cátions polivalentes (cálcio, magnésio, alumínio, ferro) de antiácidos, laticínios e suplementos quelam as tetraciclinas, formando complexos pouco absorvíveis."
+        },
+        {
+          "indice": 2,
+          "correta": false,
+          "comentario": "Esses compostos não afetam a filtração glomerular; o problema ocorre antes, na absorção intestinal do fármaco."
+        },
+        {
+          "indice": 3,
+          "correta": false,
+          "comentario": "A ativação por ferredoxina é mecanismo relacionado ao metronidazol em anaeróbios, sem relação com a interação de tetraciclinas com cátions."
+        },
+        {
+          "indice": 4,
+          "correta": false,
+          "comentario": "A metilação do RNA ribossomal 23S é mecanismo de resistência a macrolídeos, sem relação com a interação de tetraciclinas com cátions."
+        }
+      ]
     },
     {
       "id": "antimicrobianos-053",
@@ -17845,7 +17926,34 @@
         "testeDeOcultacao": true,
         "unicaMelhorResposta": true,
         "equidadeRevisada": true
-      }
+      },
+      "explicacaoPorAlternativa": [
+        {
+          "indice": 0,
+          "correta": false,
+          "comentario": "A inativação pelo surfactante pulmonar é limitação característica da daptomicina, não da tigeciclina."
+        },
+        {
+          "indice": 1,
+          "correta": false,
+          "comentario": "A tigeciclina não tem eliminação exclusivamente urinária; sua limitação para bacteremia está relacionada à distribuição tecidual."
+        },
+        {
+          "indice": 2,
+          "correta": true,
+          "comentario": "A tigeciclina tem grande volume de distribuição tecidual, resultando em baixas concentrações séricas, o que a torna inadequada para bacteremia."
+        },
+        {
+          "indice": 3,
+          "correta": false,
+          "comentario": "A tigeciclina tem atividade contra Gram-positivos, incluindo MRSA; a limitação para bacteremia é farmacocinética, não de espectro."
+        },
+        {
+          "indice": 4,
+          "correta": false,
+          "comentario": "A tigeciclina não tem boa biodisponibilidade oral; é administrada por via intravenosa, e sua limitação para bacteremia é a baixa concentração sérica."
+        }
+      ]
     },
     {
       "id": "antimicrobianos-054",
@@ -17937,7 +18045,34 @@
         "testeDeOcultacao": true,
         "unicaMelhorResposta": true,
         "equidadeRevisada": true
-      }
+      },
+      "explicacaoPorAlternativa": [
+        {
+          "indice": 0,
+          "correta": false,
+          "comentario": "PBP2a e carbapenemase são mecanismos de resistência a betalactâmicos, não os mecanismos clássicos de resistência a tetraciclinas."
+        },
+        {
+          "indice": 1,
+          "correta": false,
+          "comentario": "D-Ala-D-Lac é mecanismo de resistência a glicopeptídeos, sem relação com resistência a tetraciclinas."
+        },
+        {
+          "indice": 2,
+          "correta": false,
+          "comentario": "Perda de LPS e inibição de folato não são mecanismos descritos de resistência a tetraciclinas."
+        },
+        {
+          "indice": 3,
+          "correta": true,
+          "comentario": "Bombas de efluxo (como tetA) e proteínas de proteção ribossomal (como TetM) são os mecanismos clássicos e frequentes de resistência às tetraciclinas."
+        },
+        {
+          "indice": 4,
+          "correta": false,
+          "comentario": "A ativação por nitroredutase é mecanismo relacionado à ativação do metronidazol, sem relação com resistência a tetraciclinas."
+        }
+      ]
     },
     {
       "id": "antimicrobianos-055",
@@ -18028,7 +18163,34 @@
         "testeDeOcultacao": true,
         "unicaMelhorResposta": true,
         "equidadeRevisada": true
-      }
+      },
+      "explicacaoPorAlternativa": [
+        {
+          "indice": 0,
+          "correta": false,
+          "comentario": "Inverte as enzimas-alvo: é o sulfametoxazol que inibe a DHPS, e a trimetoprima que inibe a DHFR, não o contrário."
+        },
+        {
+          "indice": 1,
+          "correta": false,
+          "comentario": "Sulfametoxazol e trimetoprima não atuam sobre PBPs; ambos bloqueiam etapas sequenciais da via de síntese do folato bacteriano."
+        },
+        {
+          "indice": 2,
+          "correta": false,
+          "comentario": "Nenhum dos dois fármacos bloqueia a DNA girase; esse é o alvo das quinolonas."
+        },
+        {
+          "indice": 3,
+          "correta": false,
+          "comentario": "Inverte os mecanismos: é o sulfametoxazol que compete com o PABA, e nenhum dos dois bloqueia timidilato sintase diretamente."
+        },
+        {
+          "indice": 4,
+          "correta": true,
+          "comentario": "O sulfametoxazol mimetiza o PABA e inibe a DHPS; a trimetoprima inibe a DHFR, em etapas sequenciais da via do folato."
+        }
+      ]
     },
     {
       "id": "antimicrobianos-056",
@@ -18119,7 +18281,34 @@
         "testeDeOcultacao": true,
         "unicaMelhorResposta": true,
         "equidadeRevisada": true
-      }
+      },
+      "explicacaoPorAlternativa": [
+        {
+          "indice": 0,
+          "correta": true,
+          "comentario": "SMX-TMP é o fármaco de primeira escolha para tratamento e profilaxia da pneumocistose (Pneumocystis jirovecii)."
+        },
+        {
+          "indice": 1,
+          "correta": false,
+          "comentario": "SMX-TMP não é agente confiável contra Pseudomonas aeruginosa, fora do seu espectro terapêutico central."
+        },
+        {
+          "indice": 2,
+          "correta": false,
+          "comentario": "SMX-TMP não é o fármaco central para Treponema pallidum; a sífilis é tratada com penicilina."
+        },
+        {
+          "indice": 3,
+          "correta": false,
+          "comentario": "SMX-TMP não cobre de forma confiável Bacteroides fragilis, anaeróbio fora do seu espectro central."
+        },
+        {
+          "indice": 4,
+          "correta": false,
+          "comentario": "SMX-TMP não é fármaco central contra Enterococcus faecium resistente à vancomicina, fora do seu espectro terapêutico principal."
+        }
+      ]
     },
     {
       "id": "antimicrobianos-057",
@@ -18210,7 +18399,34 @@
         "testeDeOcultacao": true,
         "unicaMelhorResposta": true,
         "equidadeRevisada": true
-      }
+      },
+      "explicacaoPorAlternativa": [
+        {
+          "indice": 0,
+          "correta": false,
+          "comentario": "A trimetoprima não aumenta a produção muscular de creatina; o efeito observado é na eliminação renal da creatinina."
+        },
+        {
+          "indice": 1,
+          "correta": true,
+          "comentario": "A trimetoprima inibe a secreção tubular de creatinina, elevando seu valor sérico sem uma queda proporcional real da filtração glomerular."
+        },
+        {
+          "indice": 2,
+          "correta": false,
+          "comentario": "A trimetoprima não causa hemólise obrigatória; o efeito sobre a creatinina decorre de interferência na secreção tubular."
+        },
+        {
+          "indice": 3,
+          "correta": false,
+          "comentario": "A trimetoprima não cristaliza nos glomérulos; seu efeito sobre a creatinina sérica decorre de inibição da secreção tubular."
+        },
+        {
+          "indice": 4,
+          "correta": false,
+          "comentario": "A trimetoprima não age bloqueando a arteríola aferente por prostaglandinas; seu efeito é a inibição da secreção tubular de creatinina."
+        }
+      ]
     },
     {
       "id": "antimicrobianos-058",
@@ -18301,7 +18517,34 @@
         "testeDeOcultacao": true,
         "unicaMelhorResposta": true,
         "equidadeRevisada": true
-      }
+      },
+      "explicacaoPorAlternativa": [
+        {
+          "indice": 0,
+          "correta": false,
+          "comentario": "A trimetoprima tende a causar retenção de potássio, não perda — o distúrbio esperado é hipercalemia, não hipocalemia."
+        },
+        {
+          "indice": 1,
+          "correta": false,
+          "comentario": "A trimetoprima não causa hipernatremia; seu efeito eletrolítico relevante é sobre o potássio, agindo como a amilorida."
+        },
+        {
+          "indice": 2,
+          "correta": true,
+          "comentario": "A trimetoprima age de modo semelhante à amilorida no néfron distal, reduzindo a excreção de potássio e favorecendo hipercalemia, especialmente com IECA, BRA ou espironolactona."
+        },
+        {
+          "indice": 3,
+          "correta": false,
+          "comentario": "A trimetoprima não é classicamente associada à hipocalcemia; seu efeito eletrolítico relevante é sobre o potássio."
+        },
+        {
+          "indice": 4,
+          "correta": false,
+          "comentario": "A trimetoprima não é classicamente associada à hipofosfatemia; seu efeito eletrolítico relevante é sobre o potássio, favorecendo hipercalemia."
+        }
+      ]
     },
     {
       "id": "antimicrobianos-059",
@@ -18392,7 +18635,34 @@
         "testeDeOcultacao": true,
         "unicaMelhorResposta": true,
         "equidadeRevisada": true
-      }
+      },
+      "explicacaoPorAlternativa": [
+        {
+          "indice": 0,
+          "correta": false,
+          "comentario": "A mutação no gene gyrA é mecanismo de resistência a quinolonas, não a SMX-TMP."
+        },
+        {
+          "indice": 1,
+          "correta": false,
+          "comentario": "A produção de PBP2a é mecanismo de resistência à meticilina no MRSA, não a SMX-TMP."
+        },
+        {
+          "indice": 2,
+          "correta": false,
+          "comentario": "A metilação erm do 23S é mecanismo de resistência MLSB a macrolídeos/lincosamidas, não a SMX-TMP."
+        },
+        {
+          "indice": 3,
+          "correta": true,
+          "comentario": "Genes sul e dfr codificam DHPS e DHFR de menor afinidade, causando resistência específica a SMX-TMP."
+        },
+        {
+          "indice": 4,
+          "correta": false,
+          "comentario": "O terminal D-Ala-D-Lac é mecanismo de resistência a glicopeptídeos, não a SMX-TMP."
+        }
+      ]
     },
     {
       "id": "antimicrobianos-060",
@@ -18482,7 +18752,34 @@
         "testeDeOcultacao": true,
         "unicaMelhorResposta": true,
         "equidadeRevisada": true
-      }
+      },
+      "explicacaoPorAlternativa": [
+        {
+          "indice": 0,
+          "correta": false,
+          "comentario": "Inverte o efeito real: o metronidazol é ativado em ambientes de baixo potencial redox, e o oxigênio reoxida os intermediários e limita sua atividade, não o contrário."
+        },
+        {
+          "indice": 1,
+          "correta": false,
+          "comentario": "O metronidazol não age em PBPs; seu mecanismo envolve a redução do grupo nitro em intermediários reativos que lesam o DNA."
+        },
+        {
+          "indice": 2,
+          "correta": false,
+          "comentario": "O metronidazol não atua quelando ergosterol; esse mecanismo pertence a antifúngicos, sem relação com sua seletividade para anaeróbios."
+        },
+        {
+          "indice": 3,
+          "correta": false,
+          "comentario": "O metronidazol não inibe a DHFR humana nem exige resgate com folinato; seu mecanismo é a formação de radicais que lesam o DNA."
+        },
+        {
+          "indice": 4,
+          "correta": true,
+          "comentario": "O grupo nitro do metronidazol é reduzido seletivamente em anaeróbios e certos protozoários, formando radicais reativos que lesam o DNA desses microrganismos."
+        }
+      ]
     },
     {
       "id": "antimicrobianos-061",
@@ -18572,7 +18869,34 @@
         "testeDeOcultacao": true,
         "unicaMelhorResposta": true,
         "equidadeRevisada": true
-      }
+      },
+      "explicacaoPorAlternativa": [
+        {
+          "indice": 0,
+          "correta": true,
+          "comentario": "O metronidazol cobre anaeróbios e protozoários suscetíveis, como Giardia, Entamoeba e Trichomonas."
+        },
+        {
+          "indice": 1,
+          "correta": false,
+          "comentario": "O metronidazol não cobre cocos Gram-positivos aeróbios nem atípicos; seu espectro é seletivo para anaeróbios e protozoários."
+        },
+        {
+          "indice": 2,
+          "correta": false,
+          "comentario": "O metronidazol não tem atividade contra Pseudomonas ou Acinetobacter, bacilos Gram-negativos aeróbios fora do seu espectro."
+        },
+        {
+          "indice": 3,
+          "correta": false,
+          "comentario": "O metronidazol não cobre MRSA nem VRE, microrganismos Gram-positivos aeróbios fora do seu espectro seletivo."
+        },
+        {
+          "indice": 4,
+          "correta": false,
+          "comentario": "O metronidazol não é restrito a espiroquetas; seu espectro central é para anaeróbios e protozoários."
+        }
+      ]
     },
     {
       "id": "antimicrobianos-062",
@@ -18662,7 +18986,34 @@
         "testeDeOcultacao": true,
         "unicaMelhorResposta": true,
         "equidadeRevisada": true
-      }
+      },
+      "explicacaoPorAlternativa": [
+        {
+          "indice": 0,
+          "correta": false,
+          "comentario": "A miopatia com CPK elevada é toxicidade característica da daptomicina, não do metronidazol."
+        },
+        {
+          "indice": 1,
+          "correta": true,
+          "comentario": "A neuropatia periférica é toxicidade cumulativa reconhecida associada a cursos prolongados de metronidazol."
+        },
+        {
+          "indice": 2,
+          "correta": false,
+          "comentario": "A ruptura de tendão por toxicidade em colágeno é toxicidade característica das quinolonas, não do metronidazol."
+        },
+        {
+          "indice": 3,
+          "correta": false,
+          "comentario": "A ototoxicidade coclear dose-dependente é toxicidade característica dos aminoglicosídeos, não do metronidazol."
+        },
+        {
+          "indice": 4,
+          "correta": false,
+          "comentario": "A mielossupressão cumulativa é toxicidade característica da linezolida, não do metronidazol."
+        }
+      ]
     },
     {
       "id": "antimicrobianos-063",
@@ -18751,7 +19102,34 @@
         "testeDeOcultacao": true,
         "unicaMelhorResposta": true,
         "equidadeRevisada": true
-      }
+      },
+      "explicacaoPorAlternativa": [
+        {
+          "indice": 0,
+          "correta": false,
+          "comentario": "DHPS e DHFR são alvos dos antifolatos (sulfonamidas e trimetoprima), não das fluoroquinolonas."
+        },
+        {
+          "indice": 1,
+          "correta": false,
+          "comentario": "A ligação a PBPs com ativação de autolisinas é mecanismo dos betalactâmicos, não das fluoroquinolonas."
+        },
+        {
+          "indice": 2,
+          "correta": true,
+          "comentario": "As fluoroquinolonas têm como alvo a DNA girase e a topoisomerase IV, estabilizando complexos que bloqueiam a replicação do DNA bacteriano."
+        },
+        {
+          "indice": 3,
+          "correta": false,
+          "comentario": "23S e 16S são componentes ribossomais alvo de macrolídeos e aminoglicosídeos, não das fluoroquinolonas, que atuam no DNA."
+        },
+        {
+          "indice": 4,
+          "correta": false,
+          "comentario": "MurA e alanina racemase são alvos relacionados à síntese do peptideoglicano, não das fluoroquinolonas."
+        }
+      ]
     },
     {
       "id": "antimicrobianos-064",
@@ -18842,7 +19220,34 @@
         "testeDeOcultacao": true,
         "unicaMelhorResposta": true,
         "equidadeRevisada": true
-      }
+      },
+      "explicacaoPorAlternativa": [
+        {
+          "indice": 0,
+          "correta": false,
+          "comentario": "O moxifloxacino prioriza cobertura de pneumococo e anaeróbios, sem a atividade antipseudomonas característica do ciprofloxacino."
+        },
+        {
+          "indice": 1,
+          "correta": false,
+          "comentario": "O delafloxacino tem espectro ampliado para Gram-positivos, sem ser a fluoroquinolona classicamente mais associada à atividade antipseudomonas."
+        },
+        {
+          "indice": 2,
+          "correta": false,
+          "comentario": "O norfloxacino tem uso voltado a infecções urinárias, sem a atividade antipseudomonas sistêmica característica do ciprofloxacino."
+        },
+        {
+          "indice": 3,
+          "correta": true,
+          "comentario": "O ciprofloxacino é o representante clássico das fluoroquinolonas com atividade antipseudomonas mais característica, priorizando bacilos Gram-negativos."
+        },
+        {
+          "indice": 4,
+          "correta": false,
+          "comentario": "Existe sim uma fluoroquinolona classicamente associada à atividade antipseudomonas: o ciprofloxacino."
+        }
+      ]
     },
     {
       "id": "antimicrobianos-065",
@@ -18931,7 +19336,34 @@
         "testeDeOcultacao": true,
         "unicaMelhorResposta": true,
         "equidadeRevisada": true
-      }
+      },
+      "explicacaoPorAlternativa": [
+        {
+          "indice": 0,
+          "correta": false,
+          "comentario": "O moxifloxacino tem boa absorção oral e biodisponibilidade sistêmica; o problema para uso urinário é a baixa concentração no trato urinário."
+        },
+        {
+          "indice": 1,
+          "correta": false,
+          "comentario": "O moxifloxacino não é inativado pelo pH plasmático; sua limitação para infecção urinária é a baixa concentração urinária."
+        },
+        {
+          "indice": 2,
+          "correta": false,
+          "comentario": "O moxifloxacino atua sim sobre DNA girase e topoisomerase IV, como as demais fluoroquinolonas; sua limitação urinária não é de mecanismo."
+        },
+        {
+          "indice": 3,
+          "correta": false,
+          "comentario": "O moxifloxacino não é eliminado apenas pelo pulmão; sua limitação para infecção urinária é a baixa concentração alcançada na urina."
+        },
+        {
+          "indice": 4,
+          "correta": true,
+          "comentario": "O moxifloxacino gera concentrações urinárias baixas devido ao seu padrão de eliminação, tornando-o inadequado para infecção urinária apesar da boa atividade sistêmica."
+        }
+      ]
     },
     {
       "id": "antimicrobianos-066",
@@ -19020,7 +19452,34 @@
         "testeDeOcultacao": true,
         "unicaMelhorResposta": true,
         "equidadeRevisada": true
-      }
+      },
+      "explicacaoPorAlternativa": [
+        {
+          "indice": 0,
+          "correta": true,
+          "comentario": "As fluoroquinolonas exigem parcimônia por seu perfil multissistêmico: tendinopatia, neuropatia, efeitos no SNC, disglicemia e prolongamento de QT."
+        },
+        {
+          "indice": 1,
+          "correta": false,
+          "comentario": "As fluoroquinolonas não se resumem a náusea leve; seu perfil de toxicidade inclui eventos multissistêmicos potencialmente incapacitantes."
+        },
+        {
+          "indice": 2,
+          "correta": false,
+          "comentario": "Nefrotoxicidade e ototoxicidade são toxicidades definidoras dos aminoglicosídeos, não das fluoroquinolonas."
+        },
+        {
+          "indice": 3,
+          "correta": false,
+          "comentario": "A síndrome do homem vermelho por infusão rápida é reação característica da vancomicina, não das fluoroquinolonas."
+        },
+        {
+          "indice": 4,
+          "correta": false,
+          "comentario": "A mielossupressão previsível após 14 dias é toxicidade característica da linezolida, não das fluoroquinolonas."
+        }
+      ]
     },
     {
       "id": "antimicrobianos-067",
@@ -19109,7 +19568,34 @@
         "testeDeOcultacao": true,
         "unicaMelhorResposta": true,
         "equidadeRevisada": true
-      }
+      },
+      "explicacaoPorAlternativa": [
+        {
+          "indice": 0,
+          "correta": false,
+          "comentario": "O terminal D-Ala-D-Lac é mecanismo de resistência a glicopeptídeos, sem relação com resistência a fluoroquinolonas."
+        },
+        {
+          "indice": 1,
+          "correta": true,
+          "comentario": "Mutações em gyrA/parC, bombas de efluxo e proteção plasmidial do alvo (proteínas Qnr) promovem resistência adquirida às fluoroquinolonas."
+        },
+        {
+          "indice": 2,
+          "correta": false,
+          "comentario": "A presença isolada de PBP2a é mecanismo de resistência à meticilina no MRSA, sem relação com resistência a fluoroquinolonas."
+        },
+        {
+          "indice": 3,
+          "correta": false,
+          "comentario": "Enzimas modificadoras AAC/ANT/APH são mecanismo de resistência a aminoglicosídeos, sem relação com resistência a fluoroquinolonas."
+        },
+        {
+          "indice": 4,
+          "correta": false,
+          "comentario": "A metilação do 23S pelo gene erm é mecanismo de resistência MLSB, sem relação com resistência a fluoroquinolonas."
+        }
+      ]
     },
     {
       "id": "antimicrobianos-068",
@@ -19200,7 +19686,34 @@
         "testeDeOcultacao": true,
         "unicaMelhorResposta": true,
         "equidadeRevisada": true
-      }
+      },
+      "explicacaoPorAlternativa": [
+        {
+          "indice": 0,
+          "correta": false,
+          "comentario": "A PBP2a é alvo de resistência à meticilina no MRSA, não o alvo de ação da fosfomicina."
+        },
+        {
+          "indice": 1,
+          "correta": false,
+          "comentario": "A DNA girase é alvo das quinolonas, não da fosfomicina, que age numa etapa anterior, citoplasmática, da síntese da parede."
+        },
+        {
+          "indice": 2,
+          "correta": true,
+          "comentario": "A fosfomicina entra por transportadores bacterianos e inibe a enzima MurA, bloqueando uma etapa citoplasmática precoce da síntese do peptideoglicano."
+        },
+        {
+          "indice": 3,
+          "correta": false,
+          "comentario": "A subunidade ribossomal 50S é alvo de macrolídeos e lincosamidas, não da fosfomicina, que atua na síntese da parede celular."
+        },
+        {
+          "indice": 4,
+          "correta": false,
+          "comentario": "O terminal D-Ala-D-Ala é alvo dos glicopeptídeos, numa etapa mais tardia da síntese da parede do que o alvo da fosfomicina."
+        }
+      ]
     },
     {
       "id": "antimicrobianos-069",
@@ -19291,7 +19804,34 @@
         "testeDeOcultacao": true,
         "unicaMelhorResposta": true,
         "equidadeRevisada": true
-      }
+      },
+      "explicacaoPorAlternativa": [
+        {
+          "indice": 0,
+          "correta": false,
+          "comentario": "A ligação ao D-Ala-D-Ala do peptideoglicano é mecanismo dos glicopeptídeos, não da nitrofurantoína."
+        },
+        {
+          "indice": 1,
+          "correta": false,
+          "comentario": "A nitrofurantoína não age exclusivamente inibindo a DHFR bacteriana; seu mecanismo envolve múltiplos alvos por intermediários reativos."
+        },
+        {
+          "indice": 2,
+          "correta": false,
+          "comentario": "A formação de poros dependente de cálcio é mecanismo da daptomicina, não da nitrofurantoína."
+        },
+        {
+          "indice": 3,
+          "correta": true,
+          "comentario": "Nitroredutases bacterianas reduzem a nitrofurantoína, gerando intermediários reativos que atingem múltiplos alvos (DNA, ribossomos e outras macromoléculas)."
+        },
+        {
+          "indice": 4,
+          "correta": false,
+          "comentario": "A metilação enzimática do 23S é mecanismo de resistência a macrolídeos, não o mecanismo de ação da nitrofurantoína."
+        }
+      ]
     },
     {
       "id": "antimicrobianos-070",
@@ -19384,7 +19924,34 @@
         "testeDeOcultacao": true,
         "unicaMelhorResposta": true,
         "equidadeRevisada": true
-      }
+      },
+      "explicacaoPorAlternativa": [
+        {
+          "indice": 0,
+          "correta": false,
+          "comentario": "Inverte o fato real: fosfomicina e nitrofurantoína são bem concentradas na urina — o problema é a baixa exposição tecidual além da bexiga."
+        },
+        {
+          "indice": 1,
+          "correta": false,
+          "comentario": "Essas duas drogas não se restringem a Gram-positivos multirresistentes; a limitação para pielonefrite é farmacocinética, não de espectro."
+        },
+        {
+          "indice": 2,
+          "correta": false,
+          "comentario": "Não são inativadas pelo pH ácido da urina; mantêm boa atividade luminal na bexiga, mas não penetram adequadamente o parênquima renal."
+        },
+        {
+          "indice": 3,
+          "correta": false,
+          "comentario": "A dependência de surfactante pulmonar é característica da daptomicina, sem relação com fosfomicina ou nitrofurantoína."
+        },
+        {
+          "indice": 4,
+          "correta": true,
+          "comentario": "Fosfomicina e nitrofurantoína concentram-se bem na urina/bexiga, mas não atingem exposição adequada no parênquima renal ou no sangue."
+        }
+      ]
     },
     {
       "id": "antimicrobianos-071",
@@ -19475,7 +20042,34 @@
         "testeDeOcultacao": true,
         "unicaMelhorResposta": true,
         "equidadeRevisada": true
-      }
+      },
+      "explicacaoPorAlternativa": [
+        {
+          "indice": 0,
+          "correta": true,
+          "comentario": "O uso prolongado de nitrofurantoína pode causar pneumonite/fibrose pulmonar e hepatotoxicidade, toxicidades raras mas importantes."
+        },
+        {
+          "indice": 1,
+          "correta": false,
+          "comentario": "A ruptura de tendão por toxicidade em colágeno é toxicidade característica das quinolonas, não da nitrofurantoína."
+        },
+        {
+          "indice": 2,
+          "correta": false,
+          "comentario": "A ototoxicidade vestibular irreversível é toxicidade característica dos aminoglicosídeos, não da nitrofurantoína."
+        },
+        {
+          "indice": 3,
+          "correta": false,
+          "comentario": "A síndrome serotoninérgica é associada a interações medicamentosas com a linezolida, não à nitrofurantoína."
+        },
+        {
+          "indice": 4,
+          "correta": false,
+          "comentario": "A síndrome do homem vermelho por infusão rápida é reação característica da vancomicina, não da nitrofurantoína."
+        }
+      ]
     },
     {
       "id": "antimicrobianos-072",
@@ -19564,7 +20158,34 @@
         "testeDeOcultacao": true,
         "unicaMelhorResposta": true,
         "equidadeRevisada": true
-      }
+      },
+      "explicacaoPorAlternativa": [
+        {
+          "indice": 0,
+          "correta": false,
+          "comentario": "A betalactamase TEM isolada define outro fenótipo de resistência (produção de penicilinase), não o MRSA, que depende de um alvo alterado."
+        },
+        {
+          "indice": 1,
+          "correta": true,
+          "comentario": "O MRSA resulta da aquisição dos genes mecA ou mecC, que codificam a PBP2a, proteína de baixa afinidade que mantém a transpeptidação apesar da maioria dos betalactâmicos."
+        },
+        {
+          "indice": 2,
+          "correta": false,
+          "comentario": "O terminal D-Ala-D-Lac é mecanismo de resistência a glicopeptídeos, não o que define o MRSA."
+        },
+        {
+          "indice": 3,
+          "correta": false,
+          "comentario": "A metilação enzimática do 23S define resistência MLSB a macrolídeos/lincosamidas, não o MRSA."
+        },
+        {
+          "indice": 4,
+          "correta": false,
+          "comentario": "A mutação estrutural da DNA girase define resistência a quinolonas, não o MRSA."
+        }
+      ]
     },
     {
       "id": "antimicrobianos-073",
@@ -19654,7 +20275,34 @@
         "testeDeOcultacao": true,
         "unicaMelhorResposta": true,
         "equidadeRevisada": true
-      }
+      },
+      "explicacaoPorAlternativa": [
+        {
+          "indice": 0,
+          "correta": false,
+          "comentario": "Descreve a AmpC, que hidrolisa o mesmo espectro de cefalosporinas mas tipicamente resiste à inibição por clavulanato (respondendo a avibactam) — esse padrão a diferencia da ESBL, não a define."
+        },
+        {
+          "indice": 1,
+          "correta": false,
+          "comentario": "Descreve uma carbapenemase de classe A (KPC), que estende a hidrólise aos carbapenêmicos e tem resposta inconsistente ao clavulanato — espectro mais amplo e comportamento diferente do que define uma ESBL."
+        },
+        {
+          "indice": 2,
+          "correta": true,
+          "comentario": "Uma ESBL hidrolisa penicilinas e cefalosporinas de espectro estendido (oximino-cefalosporinas) e aztreonam, sendo caracteristicamente inibida por clavulanato in vitro — padrão que a distingue de outras betalactamases."
+        },
+        {
+          "indice": 3,
+          "correta": false,
+          "comentario": "Descreve uma penicilinase de espectro estreito (TEM-1/SHV-1), também inibida por clavulanato, mas sem atividade contra cefalosporinas de espectro estendido — é a mutação que amplia esse espectro que define uma ESBL."
+        },
+        {
+          "indice": 4,
+          "correta": false,
+          "comentario": "Descreve uma metalo-betalactamase, que hidrolisa amplamente carbapenêmicos, poupa o aztreonam e não responde a clavulanato — perfil diferente do que define uma ESBL."
+        }
+      ]
     },
     {
       "id": "antimicrobianos-074",
@@ -19742,7 +20390,34 @@
         "testeDeOcultacao": true,
         "unicaMelhorResposta": true,
         "equidadeRevisada": true
-      }
+      },
+      "explicacaoPorAlternativa": [
+        {
+          "indice": 0,
+          "correta": false,
+          "comentario": "AWaRe não classifica por via de administração ou faixa etária; a lógica da ferramenta é o impacto ecológico e a prioridade de uso."
+        },
+        {
+          "indice": 1,
+          "correta": false,
+          "comentario": "AWaRe não se baseia em via de administração; as categorias são definidas pelo potencial de seleção de resistência e prioridade clínica, não pela via oral, IV ou tópica."
+        },
+        {
+          "indice": 2,
+          "correta": false,
+          "comentario": "AWaRe não classifica por efeito bactericida/bacteriostático nem inclui antifúngicos como categoria Reserve; a lógica é o impacto ecológico do uso."
+        },
+        {
+          "indice": 3,
+          "correta": true,
+          "comentario": "No sistema AWaRe, Access reúne antimicrobianos preferenciais para síndromes comuns, Watch tem maior potencial de seleção de resistência, e Reserve é o último recurso para resistência selecionada."
+        },
+        {
+          "indice": 4,
+          "correta": false,
+          "comentario": "AWaRe não se define por disponibilidade sem prescrição ou por uso experimental; a classificação reflete prioridade de uso e impacto ecológico."
+        }
+      ]
     },
     {
       "id": "antimicrobianos-075",
@@ -19830,7 +20505,34 @@
         "testeDeOcultacao": true,
         "unicaMelhorResposta": true,
         "equidadeRevisada": true
-      }
+      },
+      "explicacaoPorAlternativa": [
+        {
+          "indice": 0,
+          "correta": false,
+          "comentario": "Esperar o fim do curso prescrito elimina o principal benefício do time-out, que é revisar e ajustar a terapia enquanto ainda há tempo de agir."
+        },
+        {
+          "indice": 1,
+          "correta": false,
+          "comentario": "O time-out não ocorre antes da coleta de culturas; é uma revisão estruturada depois de diagnóstico, culturas e resposta clínica já disponíveis."
+        },
+        {
+          "indice": 2,
+          "correta": false,
+          "comentario": "O time-out não se limita a casos de reação alérgica grave; é prática de rotina para revisar qualquer terapia antimicrobiana em curso."
+        },
+        {
+          "indice": 3,
+          "correta": false,
+          "comentario": "Restringir o time-out à alta hospitalar perde a janela de 48-72 horas, quando o ajuste da terapia ainda pode mudar o desfecho do paciente."
+        },
+        {
+          "indice": 4,
+          "correta": true,
+          "comentario": "O antibiotic time-out é mais produtivo em 48-72 horas, quando diagnóstico, culturas, resposta clínica e possibilidade de descalonamento podem ser revistos."
+        }
+      ]
     },
     {
       "id": "antimicrobianos-076",
@@ -19919,7 +20621,34 @@
         "testeDeOcultacao": true,
         "unicaMelhorResposta": true,
         "equidadeRevisada": true
-      }
+      },
+      "explicacaoPorAlternativa": [
+        {
+          "indice": 0,
+          "correta": true,
+          "comentario": "A drenagem de abscesso e a remoção de dispositivo infectado reduzem diretamente a carga bacteriana ao eliminar pus e material colonizado, sem depender de ampliar o espectro."
+        },
+        {
+          "indice": 1,
+          "correta": false,
+          "comentario": "Adicionar duas classes com o mesmo alvo molecular não amplia a eficácia de forma consistente e não substitui o controle do foco infeccioso."
+        },
+        {
+          "indice": 2,
+          "correta": false,
+          "comentario": "Manter o antimicrobiano até normalizar toda a PCR não é prática universalmente recomendada e não reduz diretamente a carga bacteriana como o controle do foco."
+        },
+        {
+          "indice": 3,
+          "correta": false,
+          "comentario": "Evitar a coleta de culturas para não atrasar o tratamento compromete o diagnóstico e não reduz a carga bacteriana; não é prática correta de stewardship."
+        },
+        {
+          "indice": 4,
+          "correta": false,
+          "comentario": "Trocar a via oral pela intravenosa em toda infecção, independente da gravidade, não reduz diretamente a carga bacteriana e não substitui o controle do foco."
+        }
+      ]
     },
     {
       "id": "hipertensao-01",

@@ -4705,6 +4705,303 @@
       "questaoId": "antimicrobianos-049",
       "usoDeIA": "geracao_de_conteudo_editorial_direta_por_sessao_de_controle_pendente_validacao_humana",
       "responsavel": "Vinicius Kato"
+    },
+    {
+      "data": "2026-09-04",
+      "tipo": "melhoria_item",
+      "camposAlterados": [
+        "explicacaoPorAlternativa"
+      ],
+      "motivo": "Lote de explicação por alternativa (Antimicrobianos - fundamentos, 76 questões no total, lote 3/3, 27 questões, antimicrobianos-050): adicionado comentário individual para cada alternativa, justificando por que está certa ou errada, com base na explicacao geral e nas referencias já existentes na questao. Conteúdo gerado diretamente por esta sessão de controle (Claude Code), sem uso do Google AI Studio, e validado antes da aplicação (correspondência entre indice do comentario e o campo correta da questao, proporcao de tamanho do comentario da alternativa correta em relacao aos das erradas, e ausencia de referencia posicional do tipo 'alternativa 2'/'respectivamente'). Nenhum fato clinico novo foi introduzido alem do ja respaldado pela questao. estadoEditorial mantido em \"em_revisao\" (ja estava nesse estado antes desta edicao, nao alterado por ela).",
+      "questaoId": "antimicrobianos-050",
+      "usoDeIA": "geracao_de_conteudo_editorial_direta_por_sessao_de_controle_pendente_validacao_humana",
+      "responsavel": "Vinicius Kato"
+    },
+    {
+      "data": "2026-09-04",
+      "tipo": "melhoria_item",
+      "camposAlterados": [
+        "explicacaoPorAlternativa"
+      ],
+      "motivo": "Lote de explicação por alternativa (Antimicrobianos - fundamentos, 76 questões no total, lote 3/3, 27 questões, antimicrobianos-051): adicionado comentário individual para cada alternativa, justificando por que está certa ou errada, com base na explicacao geral e nas referencias já existentes na questao. Conteúdo gerado diretamente por esta sessão de controle (Claude Code), sem uso do Google AI Studio, e validado antes da aplicação (correspondência entre indice do comentario e o campo correta da questao, proporcao de tamanho do comentario da alternativa correta em relacao aos das erradas, e ausencia de referencia posicional do tipo 'alternativa 2'/'respectivamente'). Nenhum fato clinico novo foi introduzido alem do ja respaldado pela questao. estadoEditorial mantido em \"em_revisao\" (ja estava nesse estado antes desta edicao, nao alterado por ela).",
+      "questaoId": "antimicrobianos-051",
+      "usoDeIA": "geracao_de_conteudo_editorial_direta_por_sessao_de_controle_pendente_validacao_humana",
+      "responsavel": "Vinicius Kato"
+    },
+    {
+      "data": "2026-09-04",
+      "tipo": "melhoria_item",
+      "camposAlterados": [
+        "explicacaoPorAlternativa"
+      ],
+      "motivo": "Lote de explicação por alternativa (Antimicrobianos - fundamentos, 76 questões no total, lote 3/3, 27 questões, antimicrobianos-052): adicionado comentário individual para cada alternativa, justificando por que está certa ou errada, com base na explicacao geral e nas referencias já existentes na questao. Conteúdo gerado diretamente por esta sessão de controle (Claude Code), sem uso do Google AI Studio, e validado antes da aplicação (correspondência entre indice do comentario e o campo correta da questao, proporcao de tamanho do comentario da alternativa correta em relacao aos das erradas, e ausencia de referencia posicional do tipo 'alternativa 2'/'respectivamente'). Nenhum fato clinico novo foi introduzido alem do ja respaldado pela questao. estadoEditorial mantido em \"em_revisao\" (ja estava nesse estado antes desta edicao, nao alterado por ela).",
+      "questaoId": "antimicrobianos-052",
+      "usoDeIA": "geracao_de_conteudo_editorial_direta_por_sessao_de_controle_pendente_validacao_humana",
+      "responsavel": "Vinicius Kato"
+    },
+    {
+      "data": "2026-09-04",
+      "tipo": "melhoria_item",
+      "camposAlterados": [
+        "explicacaoPorAlternativa"
+      ],
+      "motivo": "Lote de explicação por alternativa (Antimicrobianos - fundamentos, 76 questões no total, lote 3/3, 27 questões, antimicrobianos-053): adicionado comentário individual para cada alternativa, justificando por que está certa ou errada, com base na explicacao geral e nas referencias já existentes na questao. Conteúdo gerado diretamente por esta sessão de controle (Claude Code), sem uso do Google AI Studio, e validado antes da aplicação (correspondência entre indice do comentario e o campo correta da questao, proporcao de tamanho do comentario da alternativa correta em relacao aos das erradas, e ausencia de referencia posicional do tipo 'alternativa 2'/'respectivamente'). Nenhum fato clinico novo foi introduzido alem do ja respaldado pela questao. estadoEditorial mantido em \"em_revisao\" (ja estava nesse estado antes desta edicao, nao alterado por ela).",
+      "questaoId": "antimicrobianos-053",
+      "usoDeIA": "geracao_de_conteudo_editorial_direta_por_sessao_de_controle_pendente_validacao_humana",
+      "responsavel": "Vinicius Kato"
+    },
+    {
+      "data": "2026-09-04",
+      "tipo": "melhoria_item",
+      "camposAlterados": [
+        "explicacaoPorAlternativa"
+      ],
+      "motivo": "Lote de explicação por alternativa (Antimicrobianos - fundamentos, 76 questões no total, lote 3/3, 27 questões, antimicrobianos-054): adicionado comentário individual para cada alternativa, justificando por que está certa ou errada, com base na explicacao geral e nas referencias já existentes na questao. Conteúdo gerado diretamente por esta sessão de controle (Claude Code), sem uso do Google AI Studio, e validado antes da aplicação (correspondência entre indice do comentario e o campo correta da questao, proporcao de tamanho do comentario da alternativa correta em relacao aos das erradas, e ausencia de referencia posicional do tipo 'alternativa 2'/'respectivamente'). Nenhum fato clinico novo foi introduzido alem do ja respaldado pela questao. estadoEditorial mantido em \"em_revisao\" (ja estava nesse estado antes desta edicao, nao alterado por ela).",
+      "questaoId": "antimicrobianos-054",
+      "usoDeIA": "geracao_de_conteudo_editorial_direta_por_sessao_de_controle_pendente_validacao_humana",
+      "responsavel": "Vinicius Kato"
+    },
+    {
+      "data": "2026-09-04",
+      "tipo": "melhoria_item",
+      "camposAlterados": [
+        "explicacaoPorAlternativa"
+      ],
+      "motivo": "Lote de explicação por alternativa (Antimicrobianos - fundamentos, 76 questões no total, lote 3/3, 27 questões, antimicrobianos-055): adicionado comentário individual para cada alternativa, justificando por que está certa ou errada, com base na explicacao geral e nas referencias já existentes na questao. Conteúdo gerado diretamente por esta sessão de controle (Claude Code), sem uso do Google AI Studio, e validado antes da aplicação (correspondência entre indice do comentario e o campo correta da questao, proporcao de tamanho do comentario da alternativa correta em relacao aos das erradas, e ausencia de referencia posicional do tipo 'alternativa 2'/'respectivamente'). Nenhum fato clinico novo foi introduzido alem do ja respaldado pela questao. estadoEditorial mantido em \"em_revisao\" (ja estava nesse estado antes desta edicao, nao alterado por ela).",
+      "questaoId": "antimicrobianos-055",
+      "usoDeIA": "geracao_de_conteudo_editorial_direta_por_sessao_de_controle_pendente_validacao_humana",
+      "responsavel": "Vinicius Kato"
+    },
+    {
+      "data": "2026-09-04",
+      "tipo": "melhoria_item",
+      "camposAlterados": [
+        "explicacaoPorAlternativa"
+      ],
+      "motivo": "Lote de explicação por alternativa (Antimicrobianos - fundamentos, 76 questões no total, lote 3/3, 27 questões, antimicrobianos-056): adicionado comentário individual para cada alternativa, justificando por que está certa ou errada, com base na explicacao geral e nas referencias já existentes na questao. Conteúdo gerado diretamente por esta sessão de controle (Claude Code), sem uso do Google AI Studio, e validado antes da aplicação (correspondência entre indice do comentario e o campo correta da questao, proporcao de tamanho do comentario da alternativa correta em relacao aos das erradas, e ausencia de referencia posicional do tipo 'alternativa 2'/'respectivamente'). Nenhum fato clinico novo foi introduzido alem do ja respaldado pela questao. estadoEditorial mantido em \"em_revisao\" (ja estava nesse estado antes desta edicao, nao alterado por ela).",
+      "questaoId": "antimicrobianos-056",
+      "usoDeIA": "geracao_de_conteudo_editorial_direta_por_sessao_de_controle_pendente_validacao_humana",
+      "responsavel": "Vinicius Kato"
+    },
+    {
+      "data": "2026-09-04",
+      "tipo": "melhoria_item",
+      "camposAlterados": [
+        "explicacaoPorAlternativa"
+      ],
+      "motivo": "Lote de explicação por alternativa (Antimicrobianos - fundamentos, 76 questões no total, lote 3/3, 27 questões, antimicrobianos-057): adicionado comentário individual para cada alternativa, justificando por que está certa ou errada, com base na explicacao geral e nas referencias já existentes na questao. Conteúdo gerado diretamente por esta sessão de controle (Claude Code), sem uso do Google AI Studio, e validado antes da aplicação (correspondência entre indice do comentario e o campo correta da questao, proporcao de tamanho do comentario da alternativa correta em relacao aos das erradas, e ausencia de referencia posicional do tipo 'alternativa 2'/'respectivamente'). Nenhum fato clinico novo foi introduzido alem do ja respaldado pela questao. estadoEditorial mantido em \"em_revisao\" (ja estava nesse estado antes desta edicao, nao alterado por ela).",
+      "questaoId": "antimicrobianos-057",
+      "usoDeIA": "geracao_de_conteudo_editorial_direta_por_sessao_de_controle_pendente_validacao_humana",
+      "responsavel": "Vinicius Kato"
+    },
+    {
+      "data": "2026-09-04",
+      "tipo": "melhoria_item",
+      "camposAlterados": [
+        "explicacaoPorAlternativa"
+      ],
+      "motivo": "Lote de explicação por alternativa (Antimicrobianos - fundamentos, 76 questões no total, lote 3/3, 27 questões, antimicrobianos-058): adicionado comentário individual para cada alternativa, justificando por que está certa ou errada, com base na explicacao geral e nas referencias já existentes na questao. Conteúdo gerado diretamente por esta sessão de controle (Claude Code), sem uso do Google AI Studio, e validado antes da aplicação (correspondência entre indice do comentario e o campo correta da questao, proporcao de tamanho do comentario da alternativa correta em relacao aos das erradas, e ausencia de referencia posicional do tipo 'alternativa 2'/'respectivamente'). Nenhum fato clinico novo foi introduzido alem do ja respaldado pela questao. estadoEditorial mantido em \"em_revisao\" (ja estava nesse estado antes desta edicao, nao alterado por ela).",
+      "questaoId": "antimicrobianos-058",
+      "usoDeIA": "geracao_de_conteudo_editorial_direta_por_sessao_de_controle_pendente_validacao_humana",
+      "responsavel": "Vinicius Kato"
+    },
+    {
+      "data": "2026-09-04",
+      "tipo": "melhoria_item",
+      "camposAlterados": [
+        "explicacaoPorAlternativa"
+      ],
+      "motivo": "Lote de explicação por alternativa (Antimicrobianos - fundamentos, 76 questões no total, lote 3/3, 27 questões, antimicrobianos-059): adicionado comentário individual para cada alternativa, justificando por que está certa ou errada, com base na explicacao geral e nas referencias já existentes na questao. Conteúdo gerado diretamente por esta sessão de controle (Claude Code), sem uso do Google AI Studio, e validado antes da aplicação (correspondência entre indice do comentario e o campo correta da questao, proporcao de tamanho do comentario da alternativa correta em relacao aos das erradas, e ausencia de referencia posicional do tipo 'alternativa 2'/'respectivamente'). Nenhum fato clinico novo foi introduzido alem do ja respaldado pela questao. estadoEditorial mantido em \"em_revisao\" (ja estava nesse estado antes desta edicao, nao alterado por ela).",
+      "questaoId": "antimicrobianos-059",
+      "usoDeIA": "geracao_de_conteudo_editorial_direta_por_sessao_de_controle_pendente_validacao_humana",
+      "responsavel": "Vinicius Kato"
+    },
+    {
+      "data": "2026-09-04",
+      "tipo": "melhoria_item",
+      "camposAlterados": [
+        "explicacaoPorAlternativa"
+      ],
+      "motivo": "Lote de explicação por alternativa (Antimicrobianos - fundamentos, 76 questões no total, lote 3/3, 27 questões, antimicrobianos-060): adicionado comentário individual para cada alternativa, justificando por que está certa ou errada, com base na explicacao geral e nas referencias já existentes na questao. Conteúdo gerado diretamente por esta sessão de controle (Claude Code), sem uso do Google AI Studio, e validado antes da aplicação (correspondência entre indice do comentario e o campo correta da questao, proporcao de tamanho do comentario da alternativa correta em relacao aos das erradas, e ausencia de referencia posicional do tipo 'alternativa 2'/'respectivamente'). Nenhum fato clinico novo foi introduzido alem do ja respaldado pela questao. estadoEditorial mantido em \"em_revisao\" (ja estava nesse estado antes desta edicao, nao alterado por ela).",
+      "questaoId": "antimicrobianos-060",
+      "usoDeIA": "geracao_de_conteudo_editorial_direta_por_sessao_de_controle_pendente_validacao_humana",
+      "responsavel": "Vinicius Kato"
+    },
+    {
+      "data": "2026-09-04",
+      "tipo": "melhoria_item",
+      "camposAlterados": [
+        "explicacaoPorAlternativa"
+      ],
+      "motivo": "Lote de explicação por alternativa (Antimicrobianos - fundamentos, 76 questões no total, lote 3/3, 27 questões, antimicrobianos-061): adicionado comentário individual para cada alternativa, justificando por que está certa ou errada, com base na explicacao geral e nas referencias já existentes na questao. Conteúdo gerado diretamente por esta sessão de controle (Claude Code), sem uso do Google AI Studio, e validado antes da aplicação (correspondência entre indice do comentario e o campo correta da questao, proporcao de tamanho do comentario da alternativa correta em relacao aos das erradas, e ausencia de referencia posicional do tipo 'alternativa 2'/'respectivamente'). Nenhum fato clinico novo foi introduzido alem do ja respaldado pela questao. estadoEditorial mantido em \"em_revisao\" (ja estava nesse estado antes desta edicao, nao alterado por ela).",
+      "questaoId": "antimicrobianos-061",
+      "usoDeIA": "geracao_de_conteudo_editorial_direta_por_sessao_de_controle_pendente_validacao_humana",
+      "responsavel": "Vinicius Kato"
+    },
+    {
+      "data": "2026-09-04",
+      "tipo": "melhoria_item",
+      "camposAlterados": [
+        "explicacaoPorAlternativa"
+      ],
+      "motivo": "Lote de explicação por alternativa (Antimicrobianos - fundamentos, 76 questões no total, lote 3/3, 27 questões, antimicrobianos-062): adicionado comentário individual para cada alternativa, justificando por que está certa ou errada, com base na explicacao geral e nas referencias já existentes na questao. Conteúdo gerado diretamente por esta sessão de controle (Claude Code), sem uso do Google AI Studio, e validado antes da aplicação (correspondência entre indice do comentario e o campo correta da questao, proporcao de tamanho do comentario da alternativa correta em relacao aos das erradas, e ausencia de referencia posicional do tipo 'alternativa 2'/'respectivamente'). Nenhum fato clinico novo foi introduzido alem do ja respaldado pela questao. estadoEditorial mantido em \"em_revisao\" (ja estava nesse estado antes desta edicao, nao alterado por ela).",
+      "questaoId": "antimicrobianos-062",
+      "usoDeIA": "geracao_de_conteudo_editorial_direta_por_sessao_de_controle_pendente_validacao_humana",
+      "responsavel": "Vinicius Kato"
+    },
+    {
+      "data": "2026-09-04",
+      "tipo": "melhoria_item",
+      "camposAlterados": [
+        "explicacaoPorAlternativa"
+      ],
+      "motivo": "Lote de explicação por alternativa (Antimicrobianos - fundamentos, 76 questões no total, lote 3/3, 27 questões, antimicrobianos-063): adicionado comentário individual para cada alternativa, justificando por que está certa ou errada, com base na explicacao geral e nas referencias já existentes na questao. Conteúdo gerado diretamente por esta sessão de controle (Claude Code), sem uso do Google AI Studio, e validado antes da aplicação (correspondência entre indice do comentario e o campo correta da questao, proporcao de tamanho do comentario da alternativa correta em relacao aos das erradas, e ausencia de referencia posicional do tipo 'alternativa 2'/'respectivamente'). Nenhum fato clinico novo foi introduzido alem do ja respaldado pela questao. estadoEditorial mantido em \"em_revisao\" (ja estava nesse estado antes desta edicao, nao alterado por ela).",
+      "questaoId": "antimicrobianos-063",
+      "usoDeIA": "geracao_de_conteudo_editorial_direta_por_sessao_de_controle_pendente_validacao_humana",
+      "responsavel": "Vinicius Kato"
+    },
+    {
+      "data": "2026-09-04",
+      "tipo": "melhoria_item",
+      "camposAlterados": [
+        "explicacaoPorAlternativa"
+      ],
+      "motivo": "Lote de explicação por alternativa (Antimicrobianos - fundamentos, 76 questões no total, lote 3/3, 27 questões, antimicrobianos-064): adicionado comentário individual para cada alternativa, justificando por que está certa ou errada, com base na explicacao geral e nas referencias já existentes na questao. Conteúdo gerado diretamente por esta sessão de controle (Claude Code), sem uso do Google AI Studio, e validado antes da aplicação (correspondência entre indice do comentario e o campo correta da questao, proporcao de tamanho do comentario da alternativa correta em relacao aos das erradas, e ausencia de referencia posicional do tipo 'alternativa 2'/'respectivamente'). Nenhum fato clinico novo foi introduzido alem do ja respaldado pela questao. estadoEditorial mantido em \"em_revisao\" (ja estava nesse estado antes desta edicao, nao alterado por ela).",
+      "questaoId": "antimicrobianos-064",
+      "usoDeIA": "geracao_de_conteudo_editorial_direta_por_sessao_de_controle_pendente_validacao_humana",
+      "responsavel": "Vinicius Kato"
+    },
+    {
+      "data": "2026-09-04",
+      "tipo": "melhoria_item",
+      "camposAlterados": [
+        "explicacaoPorAlternativa"
+      ],
+      "motivo": "Lote de explicação por alternativa (Antimicrobianos - fundamentos, 76 questões no total, lote 3/3, 27 questões, antimicrobianos-065): adicionado comentário individual para cada alternativa, justificando por que está certa ou errada, com base na explicacao geral e nas referencias já existentes na questao. Conteúdo gerado diretamente por esta sessão de controle (Claude Code), sem uso do Google AI Studio, e validado antes da aplicação (correspondência entre indice do comentario e o campo correta da questao, proporcao de tamanho do comentario da alternativa correta em relacao aos das erradas, e ausencia de referencia posicional do tipo 'alternativa 2'/'respectivamente'). Nenhum fato clinico novo foi introduzido alem do ja respaldado pela questao. estadoEditorial mantido em \"em_revisao\" (ja estava nesse estado antes desta edicao, nao alterado por ela).",
+      "questaoId": "antimicrobianos-065",
+      "usoDeIA": "geracao_de_conteudo_editorial_direta_por_sessao_de_controle_pendente_validacao_humana",
+      "responsavel": "Vinicius Kato"
+    },
+    {
+      "data": "2026-09-04",
+      "tipo": "melhoria_item",
+      "camposAlterados": [
+        "explicacaoPorAlternativa"
+      ],
+      "motivo": "Lote de explicação por alternativa (Antimicrobianos - fundamentos, 76 questões no total, lote 3/3, 27 questões, antimicrobianos-066): adicionado comentário individual para cada alternativa, justificando por que está certa ou errada, com base na explicacao geral e nas referencias já existentes na questao. Conteúdo gerado diretamente por esta sessão de controle (Claude Code), sem uso do Google AI Studio, e validado antes da aplicação (correspondência entre indice do comentario e o campo correta da questao, proporcao de tamanho do comentario da alternativa correta em relacao aos das erradas, e ausencia de referencia posicional do tipo 'alternativa 2'/'respectivamente'). Nenhum fato clinico novo foi introduzido alem do ja respaldado pela questao. estadoEditorial mantido em \"em_revisao\" (ja estava nesse estado antes desta edicao, nao alterado por ela).",
+      "questaoId": "antimicrobianos-066",
+      "usoDeIA": "geracao_de_conteudo_editorial_direta_por_sessao_de_controle_pendente_validacao_humana",
+      "responsavel": "Vinicius Kato"
+    },
+    {
+      "data": "2026-09-04",
+      "tipo": "melhoria_item",
+      "camposAlterados": [
+        "explicacaoPorAlternativa"
+      ],
+      "motivo": "Lote de explicação por alternativa (Antimicrobianos - fundamentos, 76 questões no total, lote 3/3, 27 questões, antimicrobianos-067): adicionado comentário individual para cada alternativa, justificando por que está certa ou errada, com base na explicacao geral e nas referencias já existentes na questao. Conteúdo gerado diretamente por esta sessão de controle (Claude Code), sem uso do Google AI Studio, e validado antes da aplicação (correspondência entre indice do comentario e o campo correta da questao, proporcao de tamanho do comentario da alternativa correta em relacao aos das erradas, e ausencia de referencia posicional do tipo 'alternativa 2'/'respectivamente'). Nenhum fato clinico novo foi introduzido alem do ja respaldado pela questao. estadoEditorial mantido em \"em_revisao\" (ja estava nesse estado antes desta edicao, nao alterado por ela).",
+      "questaoId": "antimicrobianos-067",
+      "usoDeIA": "geracao_de_conteudo_editorial_direta_por_sessao_de_controle_pendente_validacao_humana",
+      "responsavel": "Vinicius Kato"
+    },
+    {
+      "data": "2026-09-04",
+      "tipo": "melhoria_item",
+      "camposAlterados": [
+        "explicacaoPorAlternativa"
+      ],
+      "motivo": "Lote de explicação por alternativa (Antimicrobianos - fundamentos, 76 questões no total, lote 3/3, 27 questões, antimicrobianos-068): adicionado comentário individual para cada alternativa, justificando por que está certa ou errada, com base na explicacao geral e nas referencias já existentes na questao. Conteúdo gerado diretamente por esta sessão de controle (Claude Code), sem uso do Google AI Studio, e validado antes da aplicação (correspondência entre indice do comentario e o campo correta da questao, proporcao de tamanho do comentario da alternativa correta em relacao aos das erradas, e ausencia de referencia posicional do tipo 'alternativa 2'/'respectivamente'). Nenhum fato clinico novo foi introduzido alem do ja respaldado pela questao. estadoEditorial mantido em \"em_revisao\" (ja estava nesse estado antes desta edicao, nao alterado por ela).",
+      "questaoId": "antimicrobianos-068",
+      "usoDeIA": "geracao_de_conteudo_editorial_direta_por_sessao_de_controle_pendente_validacao_humana",
+      "responsavel": "Vinicius Kato"
+    },
+    {
+      "data": "2026-09-04",
+      "tipo": "melhoria_item",
+      "camposAlterados": [
+        "explicacaoPorAlternativa"
+      ],
+      "motivo": "Lote de explicação por alternativa (Antimicrobianos - fundamentos, 76 questões no total, lote 3/3, 27 questões, antimicrobianos-069): adicionado comentário individual para cada alternativa, justificando por que está certa ou errada, com base na explicacao geral e nas referencias já existentes na questao. Conteúdo gerado diretamente por esta sessão de controle (Claude Code), sem uso do Google AI Studio, e validado antes da aplicação (correspondência entre indice do comentario e o campo correta da questao, proporcao de tamanho do comentario da alternativa correta em relacao aos das erradas, e ausencia de referencia posicional do tipo 'alternativa 2'/'respectivamente'). Nenhum fato clinico novo foi introduzido alem do ja respaldado pela questao. estadoEditorial mantido em \"em_revisao\" (ja estava nesse estado antes desta edicao, nao alterado por ela).",
+      "questaoId": "antimicrobianos-069",
+      "usoDeIA": "geracao_de_conteudo_editorial_direta_por_sessao_de_controle_pendente_validacao_humana",
+      "responsavel": "Vinicius Kato"
+    },
+    {
+      "data": "2026-09-04",
+      "tipo": "melhoria_item",
+      "camposAlterados": [
+        "explicacaoPorAlternativa"
+      ],
+      "motivo": "Lote de explicação por alternativa (Antimicrobianos - fundamentos, 76 questões no total, lote 3/3, 27 questões, antimicrobianos-070): adicionado comentário individual para cada alternativa, justificando por que está certa ou errada, com base na explicacao geral e nas referencias já existentes na questao. Conteúdo gerado diretamente por esta sessão de controle (Claude Code), sem uso do Google AI Studio, e validado antes da aplicação (correspondência entre indice do comentario e o campo correta da questao, proporcao de tamanho do comentario da alternativa correta em relacao aos das erradas, e ausencia de referencia posicional do tipo 'alternativa 2'/'respectivamente'). Nenhum fato clinico novo foi introduzido alem do ja respaldado pela questao. estadoEditorial mantido em \"em_revisao\" (ja estava nesse estado antes desta edicao, nao alterado por ela).",
+      "questaoId": "antimicrobianos-070",
+      "usoDeIA": "geracao_de_conteudo_editorial_direta_por_sessao_de_controle_pendente_validacao_humana",
+      "responsavel": "Vinicius Kato"
+    },
+    {
+      "data": "2026-09-04",
+      "tipo": "melhoria_item",
+      "camposAlterados": [
+        "explicacaoPorAlternativa"
+      ],
+      "motivo": "Lote de explicação por alternativa (Antimicrobianos - fundamentos, 76 questões no total, lote 3/3, 27 questões, antimicrobianos-071): adicionado comentário individual para cada alternativa, justificando por que está certa ou errada, com base na explicacao geral e nas referencias já existentes na questao. Conteúdo gerado diretamente por esta sessão de controle (Claude Code), sem uso do Google AI Studio, e validado antes da aplicação (correspondência entre indice do comentario e o campo correta da questao, proporcao de tamanho do comentario da alternativa correta em relacao aos das erradas, e ausencia de referencia posicional do tipo 'alternativa 2'/'respectivamente'). Nenhum fato clinico novo foi introduzido alem do ja respaldado pela questao. estadoEditorial mantido em \"em_revisao\" (ja estava nesse estado antes desta edicao, nao alterado por ela).",
+      "questaoId": "antimicrobianos-071",
+      "usoDeIA": "geracao_de_conteudo_editorial_direta_por_sessao_de_controle_pendente_validacao_humana",
+      "responsavel": "Vinicius Kato"
+    },
+    {
+      "data": "2026-09-04",
+      "tipo": "melhoria_item",
+      "camposAlterados": [
+        "explicacaoPorAlternativa"
+      ],
+      "motivo": "Lote de explicação por alternativa (Antimicrobianos - fundamentos, 76 questões no total, lote 3/3, 27 questões, antimicrobianos-072): adicionado comentário individual para cada alternativa, justificando por que está certa ou errada, com base na explicacao geral e nas referencias já existentes na questao. Conteúdo gerado diretamente por esta sessão de controle (Claude Code), sem uso do Google AI Studio, e validado antes da aplicação (correspondência entre indice do comentario e o campo correta da questao, proporcao de tamanho do comentario da alternativa correta em relacao aos das erradas, e ausencia de referencia posicional do tipo 'alternativa 2'/'respectivamente'). Nenhum fato clinico novo foi introduzido alem do ja respaldado pela questao. estadoEditorial mantido em \"em_revisao\" (ja estava nesse estado antes desta edicao, nao alterado por ela).",
+      "questaoId": "antimicrobianos-072",
+      "usoDeIA": "geracao_de_conteudo_editorial_direta_por_sessao_de_controle_pendente_validacao_humana",
+      "responsavel": "Vinicius Kato"
+    },
+    {
+      "data": "2026-09-04",
+      "tipo": "melhoria_item",
+      "camposAlterados": [
+        "explicacaoPorAlternativa"
+      ],
+      "motivo": "Lote de explicação por alternativa (Antimicrobianos - fundamentos, 76 questões no total, lote 3/3, 27 questões, antimicrobianos-073): adicionado comentário individual para cada alternativa, justificando por que está certa ou errada, com base na explicacao geral e nas referencias já existentes na questao. Conteúdo gerado diretamente por esta sessão de controle (Claude Code), sem uso do Google AI Studio, e validado antes da aplicação (correspondência entre indice do comentario e o campo correta da questao, proporcao de tamanho do comentario da alternativa correta em relacao aos das erradas, e ausencia de referencia posicional do tipo 'alternativa 2'/'respectivamente'). Nenhum fato clinico novo foi introduzido alem do ja respaldado pela questao. estadoEditorial mantido em \"em_revisao\" (ja estava nesse estado antes desta edicao, nao alterado por ela).",
+      "questaoId": "antimicrobianos-073",
+      "usoDeIA": "geracao_de_conteudo_editorial_direta_por_sessao_de_controle_pendente_validacao_humana",
+      "responsavel": "Vinicius Kato"
+    },
+    {
+      "data": "2026-09-04",
+      "tipo": "melhoria_item",
+      "camposAlterados": [
+        "explicacaoPorAlternativa"
+      ],
+      "motivo": "Lote de explicação por alternativa (Antimicrobianos - fundamentos, 76 questões no total, lote 3/3, 27 questões, antimicrobianos-074): adicionado comentário individual para cada alternativa, justificando por que está certa ou errada, com base na explicacao geral e nas referencias já existentes na questao. Conteúdo gerado diretamente por esta sessão de controle (Claude Code), sem uso do Google AI Studio, e validado antes da aplicação (correspondência entre indice do comentario e o campo correta da questao, proporcao de tamanho do comentario da alternativa correta em relacao aos das erradas, e ausencia de referencia posicional do tipo 'alternativa 2'/'respectivamente'). Nenhum fato clinico novo foi introduzido alem do ja respaldado pela questao. estadoEditorial mantido em \"em_revisao\" (ja estava nesse estado antes desta edicao, nao alterado por ela).",
+      "questaoId": "antimicrobianos-074",
+      "usoDeIA": "geracao_de_conteudo_editorial_direta_por_sessao_de_controle_pendente_validacao_humana",
+      "responsavel": "Vinicius Kato"
+    },
+    {
+      "data": "2026-09-04",
+      "tipo": "melhoria_item",
+      "camposAlterados": [
+        "explicacaoPorAlternativa"
+      ],
+      "motivo": "Lote de explicação por alternativa (Antimicrobianos - fundamentos, 76 questões no total, lote 3/3, 27 questões, antimicrobianos-075): adicionado comentário individual para cada alternativa, justificando por que está certa ou errada, com base na explicacao geral e nas referencias já existentes na questao. Conteúdo gerado diretamente por esta sessão de controle (Claude Code), sem uso do Google AI Studio, e validado antes da aplicação (correspondência entre indice do comentario e o campo correta da questao, proporcao de tamanho do comentario da alternativa correta em relacao aos das erradas, e ausencia de referencia posicional do tipo 'alternativa 2'/'respectivamente'). Nenhum fato clinico novo foi introduzido alem do ja respaldado pela questao. estadoEditorial mantido em \"em_revisao\" (ja estava nesse estado antes desta edicao, nao alterado por ela).",
+      "questaoId": "antimicrobianos-075",
+      "usoDeIA": "geracao_de_conteudo_editorial_direta_por_sessao_de_controle_pendente_validacao_humana",
+      "responsavel": "Vinicius Kato"
+    },
+    {
+      "data": "2026-09-04",
+      "tipo": "melhoria_item",
+      "camposAlterados": [
+        "explicacaoPorAlternativa"
+      ],
+      "motivo": "Lote de explicação por alternativa (Antimicrobianos - fundamentos, 76 questões no total, lote 3/3, 27 questões, antimicrobianos-076): adicionado comentário individual para cada alternativa, justificando por que está certa ou errada, com base na explicacao geral e nas referencias já existentes na questao. Conteúdo gerado diretamente por esta sessão de controle (Claude Code), sem uso do Google AI Studio, e validado antes da aplicação (correspondência entre indice do comentario e o campo correta da questao, proporcao de tamanho do comentario da alternativa correta em relacao aos das erradas, e ausencia de referencia posicional do tipo 'alternativa 2'/'respectivamente'). Nenhum fato clinico novo foi introduzido alem do ja respaldado pela questao. estadoEditorial mantido em \"em_revisao\" (ja estava nesse estado antes desta edicao, nao alterado por ela).",
+      "questaoId": "antimicrobianos-076",
+      "usoDeIA": "geracao_de_conteudo_editorial_direta_por_sessao_de_controle_pendente_validacao_humana",
+      "responsavel": "Vinicius Kato"
     }
   ],
   "updatedAt": "2026-08-31",
