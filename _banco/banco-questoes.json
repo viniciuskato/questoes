@@ -20726,7 +20726,34 @@
         "testeDeOcultacao": null,
         "unicaMelhorResposta": null,
         "equidadeRevisada": null
-      }
+      },
+      "explicacaoPorAlternativa": [
+        {
+          "indice": 0,
+          "correta": true,
+          "comentario": "PA = débito cardíaco (FC × volume sistólico) × resistência vascular periférica (determinada principalmente pelo raio arteriolar) — os dois determinantes corretos e suas dependências reais."
+        },
+        {
+          "indice": 1,
+          "correta": false,
+          "comentario": "Trata volume sistólico e complacência aórtica como os dois determinantes, quando o volume sistólico é só um componente do débito cardíaco, e a complacência aórtica modula a pressão de pulso, não o produto que define a pressão média."
+        },
+        {
+          "indice": 2,
+          "correta": false,
+          "comentario": "Troca a resistência periférica pela complacência venosa, que modula capacitância e retorno venoso, mas não é o segundo fator multiplicativo que define a pressão arterial média."
+        },
+        {
+          "indice": 3,
+          "correta": false,
+          "comentario": "Trata a viscosidade como segundo fator multiplicativo independente, quando ela apenas contribui para a resistência vascular, e não depende da frequência cardíaca."
+        },
+        {
+          "indice": 4,
+          "correta": false,
+          "comentario": "Trata frequência cardíaca e volemia como os dois determinantes diretos, quando a FC é só um componente do débito e a volemia influencia indiretamente via retorno venoso."
+        }
+      ]
     },
     {
       "id": "hipertensao-02",
@@ -20804,7 +20831,34 @@
         "testeDeOcultacao": null,
         "unicaMelhorResposta": null,
         "equidadeRevisada": null
-      }
+      },
+      "explicacaoPorAlternativa": [
+        {
+          "indice": 0,
+          "correta": false,
+          "comentario": "Os betabloqueadores não bloqueiam receptores alfa-1; agem sobre o débito cardíaco (frequência e contratilidade) e sobre a liberação de renina, não sobre a resistência periférica por via alfa."
+        },
+        {
+          "indice": 1,
+          "correta": false,
+          "comentario": "As di-hidropiridinas são vasosseletivas e reduzem a resistência periférica, sem depressão relevante da contratilidade — não reduzem o débito cardíaco."
+        },
+        {
+          "indice": 2,
+          "correta": false,
+          "comentario": "Os IECAs reduzem a resistência periférica pela retirada do tônus da angiotensina II e caracteristicamente não causam bradicardia nem reduzem o débito por essa via."
+        },
+        {
+          "indice": 3,
+          "correta": false,
+          "comentario": "O verapamil tem ação cardíaca, mas não atua no cotransportador Na⁺-Cl⁻ do túbulo distal, alvo específico dos tiazídicos."
+        },
+        {
+          "indice": 4,
+          "correta": true,
+          "comentario": "Os tiazídicos têm efeito bifásico: reduzem inicialmente o volume extracelular por natriurese e, no uso prolongado, o efeito passa a depender também da queda da resistência vascular periférica."
+        }
+      ]
     },
     {
       "id": "hipertensao-03",
@@ -20884,7 +20938,34 @@
         "testeDeOcultacao": null,
         "unicaMelhorResposta": null,
         "equidadeRevisada": null
-      }
+      },
+      "explicacaoPorAlternativa": [
+        {
+          "indice": 0,
+          "correta": false,
+          "comentario": "Descreve o acoplamento do músculo estriado (troponina C, tropomiosina), mecanismo que não existe no músculo liso, que não possui troponina."
+        },
+        {
+          "indice": 1,
+          "correta": false,
+          "comentario": "A inibição da fosfatase da cadeia leve existe como via de sensibilização ao cálcio, mas é mediada pela via Rho/Rho-quinase, e não dispensa a calmodulina."
+        },
+        {
+          "indice": 2,
+          "correta": false,
+          "comentario": "A ATPase da miosina não é ativada diretamente pelo cálcio; sem a fosforilação da cadeia leve reguladora não há ciclo de pontes cruzadas no músculo liso."
+        },
+        {
+          "indice": 3,
+          "correta": true,
+          "comentario": "O Ca²⁺ que entra pelo canal tipo L liga-se à calmodulina; o complexo ativa a quinase da cadeia leve da miosina (MLCK), que a fosforila e permite o ciclo actina-miosina."
+        },
+        {
+          "indice": 4,
+          "correta": false,
+          "comentario": "A via da guanilato ciclase solúvel e do GMP cíclico é a via do óxido nítrico, que promove relaxamento vascular, não contração."
+        }
+      ]
     },
     {
       "id": "hipertensao-04",
@@ -20961,7 +21042,34 @@
         "testeDeOcultacao": null,
         "unicaMelhorResposta": null,
         "equidadeRevisada": null
-      }
+      },
+      "explicacaoPorAlternativa": [
+        {
+          "indice": 0,
+          "correta": true,
+          "comentario": "O músculo liso vascular tem potencial de repouso mais despolarizado, mantendo grande fração dos canais em estado inativado — o estado de maior afinidade das di-hidropiridinas."
+        },
+        {
+          "indice": 1,
+          "correta": false,
+          "comentario": "Os canais de cálcio tipo T existem também no coração, incluindo tecido nodal, e não explicam a seletividade vascular das di-hidropiridinas."
+        },
+        {
+          "indice": 2,
+          "correta": false,
+          "comentario": "Ligação preferencial ao estado aberto com forte dependência de frequência é o padrão de verapamil e diltiazem, que atuam nos tecidos nodais, não das di-hidropiridinas."
+        },
+        {
+          "indice": 3,
+          "correta": false,
+          "comentario": "O sítio de ligação intracelular corresponde ao verapamil, não às di-hidropiridinas, e não é exclusivo do músculo liso vascular."
+        },
+        {
+          "indice": 4,
+          "correta": false,
+          "comentario": "Os bloqueadores de canal de cálcio reduzem a entrada de cálcio; eles não estimulam o trocador Na⁺/Ca²⁺ nem aceleram sua saída."
+        }
+      ]
     },
     {
       "id": "hipertensao-05",
@@ -21038,7 +21146,34 @@
         "testeDeOcultacao": null,
         "unicaMelhorResposta": null,
         "equidadeRevisada": null
-      }
+      },
+      "explicacaoPorAlternativa": [
+        {
+          "indice": 0,
+          "correta": false,
+          "comentario": "Inverte a distribuição de água: o sódio retido retém água no compartimento extracelular, não a desloca para o intracelular."
+        },
+        {
+          "indice": 1,
+          "correta": false,
+          "comentario": "Confunde o sódio com a aldosterona (ligante do receptor de mineralocorticoide) e pula o passo essencial da expansão de volume."
+        },
+        {
+          "indice": 2,
+          "correta": false,
+          "comentario": "Invoca acúmulo de ureia e hiperviscosidade, efeitos de magnitude desprezível e incompatíveis com a retenção de água que acompanha o sódio retido."
+        },
+        {
+          "indice": 3,
+          "correta": false,
+          "comentario": "Descreve aumento da excreção de água livre e hemoconcentração, o oposto do que ocorre: o sódio retido retém água, expandindo o volume extracelular."
+        },
+        {
+          "indice": 4,
+          "correta": true,
+          "comentario": "O sódio retido eleva a osmolalidade, aciona sede e ADH, expande o volume extracelular e aumenta retorno venoso, volume sistólico e débito cardíaco (Frank-Starling)."
+        }
+      ]
     },
     {
       "id": "hipertensao-06",
@@ -21117,7 +21252,34 @@
         "testeDeOcultacao": null,
         "unicaMelhorResposta": null,
         "equidadeRevisada": null
-      }
+      },
+      "explicacaoPorAlternativa": [
+        {
+          "indice": 0,
+          "correta": false,
+          "comentario": "Descartar os pontos de corte como arbitrários e inúteis ignora sua função prática de organizar decisão e comunicação clínica, mesmo sem marcar limiar biológico."
+        },
+        {
+          "indice": 1,
+          "correta": true,
+          "comentario": "Os pontos de corte diagnósticos são convenções operacionais que organizam decisão e comunicação, sem marcar um limiar biológico abaixo do qual o risco cessa."
+        },
+        {
+          "indice": 2,
+          "correta": false,
+          "comentario": "A continuidade do risco não implica tratamento farmacológico imediato para todo valor acima de 115/75 mmHg; a indicação depende também do risco global e da lesão de órgão-alvo."
+        },
+        {
+          "indice": 3,
+          "correta": false,
+          "comentario": "A continuidade não é artefato de medida de consultório; a monitorização ambulatorial reforça, e não elimina, a relação entre pressão e risco."
+        },
+        {
+          "indice": 4,
+          "correta": false,
+          "comentario": "A continuidade do risco vale tanto para a sistólica quanto para a diastólica, não apenas para uma delas."
+        }
+      ]
     },
     {
       "id": "hipertensao-07",
@@ -21196,7 +21358,34 @@
         "testeDeOcultacao": null,
         "unicaMelhorResposta": null,
         "equidadeRevisada": null
-      }
+      },
+      "explicacaoPorAlternativa": [
+        {
+          "indice": 0,
+          "correta": false,
+          "comentario": "As três diretrizes não convergem em 130/80 mmHg; apenas a norte-americana adota esse limiar diagnóstico."
+        },
+        {
+          "indice": 1,
+          "correta": false,
+          "comentario": "Inverte as sociedades: é a diretriz norte-americana, não a europeia, que define hipertensão a partir de 130/80 mmHg."
+        },
+        {
+          "indice": 2,
+          "correta": true,
+          "comentario": "A diretriz norte-americana (ACC/AHA) define hipertensão a partir de 130/80 mmHg, enquanto a brasileira e a europeia mantêm o limiar diagnóstico em 140/90 mmHg."
+        },
+        {
+          "indice": 3,
+          "correta": false,
+          "comentario": "Atribui à diretriz brasileira o limiar de 130/80 mmHg, quando é a norte-americana que adota esse corte; a brasileira mantém 140/90 mmHg."
+        },
+        {
+          "indice": 4,
+          "correta": false,
+          "comentario": "As três diretrizes não convergem em 140/90 mmHg; a norte-americana usa 130/80 mmHg como limiar diagnóstico."
+        }
+      ]
     },
     {
       "id": "hipertensao-08",
@@ -21274,7 +21463,34 @@
         "testeDeOcultacao": null,
         "unicaMelhorResposta": null,
         "equidadeRevisada": null
-      }
+      },
+      "explicacaoPorAlternativa": [
+        {
+          "indice": 0,
+          "correta": false,
+          "comentario": "Descreve um achado de lesão de órgão-alvo (esclerose/hiperfluxo valvar), não um marcador específico de causa secundária de hipertensão."
+        },
+        {
+          "indice": 1,
+          "correta": false,
+          "comentario": "A hipertrofia ventricular esquerda concêntrica é lesão de órgão-alvo esperada na hipertensão primária, não um marcador de causa secundária."
+        },
+        {
+          "indice": 2,
+          "correta": false,
+          "comentario": "O estreitamento arteriolar à fundoscopia é lesão de órgão-alvo pela pressão elevada sustentada, não um achado que aponte para causa secundária."
+        },
+        {
+          "indice": 3,
+          "correta": true,
+          "comentario": "Hipocalemia espontânea com alcalose metabólica é marcador clássico de hiperaldosteronismo primário: o excesso de aldosterona aumenta a reabsorção de Na⁺ e a secreção de K⁺."
+        },
+        {
+          "indice": 4,
+          "correta": false,
+          "comentario": "Uma elevação discreta de creatinina após tiazídico é consequência esperada da redução do volume circulante, não sinal de hipertensão secundária."
+        }
+      ]
     },
     {
       "id": "hipertensao-09",
@@ -21352,7 +21568,34 @@
         "testeDeOcultacao": null,
         "unicaMelhorResposta": null,
         "equidadeRevisada": null
-      }
+      },
+      "explicacaoPorAlternativa": [
+        {
+          "indice": 0,
+          "correta": false,
+          "comentario": "Os IECAs não têm toxicidade tubular direta relevante; o mecanismo real envolve a hemodinâmica glomerular, não lesão tóxica do epitélio tubular."
+        },
+        {
+          "indice": 1,
+          "correta": true,
+          "comentario": "Em estenose de artéria renal bilateral (ou rim único), a filtração depende da vasoconstrição eferente mantida pela angiotensina II; ao bloqueá-la com IECA, a pressão de filtração cai e a creatinina sobe."
+        },
+        {
+          "indice": 2,
+          "correta": false,
+          "comentario": "A bradicinina acumulada pelo IECA é vasodilatadora, não vasoconstritora; ela não explica queda do fluxo plasmático renal por esse mecanismo."
+        },
+        {
+          "indice": 3,
+          "correta": false,
+          "comentario": "A nefrite intersticial aguda costuma vir com eosinofilia e leucocitúria e não é a explicação mais provável nesse contexto vascular (tabagismo, doença arterial periférica)."
+        },
+        {
+          "indice": 4,
+          "correta": false,
+          "comentario": "Os IECAs não causam obstrução tubular por precipitação de metabólitos; o mecanismo relevante aqui é hemodinâmico, pela perda da vasoconstrição eferente."
+        }
+      ]
     },
     {
       "id": "hipertensao-10",
@@ -21430,7 +21673,34 @@
         "testeDeOcultacao": null,
         "unicaMelhorResposta": null,
         "equidadeRevisada": null
-      }
+      },
+      "explicacaoPorAlternativa": [
+        {
+          "indice": 0,
+          "correta": false,
+          "comentario": "Inverte o efeito real do SRAA: sua ativação promove vasoconstrição e retenção de sódio, não vasodilatação e aumento da excreção renal."
+        },
+        {
+          "indice": 1,
+          "correta": false,
+          "comentario": "Inverte o efeito da disfunção endotelial: ela reduz, não aumenta, a biodisponibilidade de óxido nítrico, elevando o tônus vascular."
+        },
+        {
+          "indice": 2,
+          "correta": false,
+          "comentario": "Inverte o efeito do remodelamento hipertrófico: ele estreita o lúmen arteriolar e eleva, não reduz, a resistência ao fluxo."
+        },
+        {
+          "indice": 3,
+          "correta": false,
+          "comentario": "Inverte o efeito da menor atividade dos peptídeos natriuréticos: ela reduz a natriurese, favorecendo expansão, não contração, do volume extracelular."
+        },
+        {
+          "indice": 4,
+          "correta": true,
+          "comentario": "A hiperatividade simpática eleva a pressão por vias somadas: aumento de frequência e contratilidade (beta-1), vasoconstrição arteriolar (alfa-1) e retenção renal de sódio."
+        }
+      ]
     },
     {
       "id": "hipertensao-11",
@@ -21507,7 +21777,34 @@
         "testeDeOcultacao": null,
         "unicaMelhorResposta": null,
         "equidadeRevisada": null
-      }
+      },
+      "explicacaoPorAlternativa": [
+        {
+          "indice": 0,
+          "correta": false,
+          "comentario": "O débito cardíaco não permanece elevado durante toda a evolução; ele tende a se normalizar enquanto a resistência periférica se eleva progressivamente."
+        },
+        {
+          "indice": 1,
+          "correta": false,
+          "comentario": "A resistência não está elevada desde o início nem o débito é persistentemente baixo por disfunção sistólica — não é o padrão típico da hipertensão primária."
+        },
+        {
+          "indice": 2,
+          "correta": true,
+          "comentario": "Em fases iniciais o débito cardíaco pode estar aumentado com resistência ainda normal; com a autorregulação tecidual, o débito se normaliza e a resistência elevada passa a sustentar a pressão."
+        },
+        {
+          "indice": 3,
+          "correta": false,
+          "comentario": "Débito e resistência não caem em paralelo; na hipertensão estabelecida a resistência periférica tende a permanecer elevada enquanto o débito se normaliza."
+        },
+        {
+          "indice": 4,
+          "correta": false,
+          "comentario": "A resistência periférica se eleva antes e independentemente da hipertrofia ventricular, que é consequência, não causa, dessa elevação — a sequência está invertida."
+        }
+      ]
     },
     {
       "id": "hipertensao-12",
@@ -21585,7 +21882,34 @@
         "testeDeOcultacao": null,
         "unicaMelhorResposta": null,
         "equidadeRevisada": null
-      }
+      },
+      "explicacaoPorAlternativa": [
+        {
+          "indice": 0,
+          "correta": true,
+          "comentario": "A curva de natriurese pressórica relaciona pressão arterial e excreção renal de sódio; na hipertensão primária ela se desloca para a direita, exigindo pressão maior para excretar a mesma carga de sódio."
+        },
+        {
+          "indice": 1,
+          "correta": false,
+          "comentario": "Troca os eixos da curva (sódio ingerido/volume urinário) e inverte o sentido do deslocamento — na hipertensão a curva se desloca para a direita, não para a esquerda."
+        },
+        {
+          "indice": 2,
+          "correta": false,
+          "comentario": "Troca os eixos da curva (pressão venosa central/excreção de água livre), que não descrevem a relação de natriurese pressórica."
+        },
+        {
+          "indice": 3,
+          "correta": false,
+          "comentario": "Troca os eixos da curva (fluxo plasmático renal/reabsorção proximal), que não correspondem à relação entre pressão de perfusão e excreção de sódio."
+        },
+        {
+          "indice": 4,
+          "correta": false,
+          "comentario": "Troca o eixo da excreção de sódio pela secreção de renina, relação diferente da curva de natriurese pressórica."
+        }
+      ]
     },
     {
       "id": "hipertensao-13",
@@ -21663,7 +21987,34 @@
         "testeDeOcultacao": null,
         "unicaMelhorResposta": null,
         "equidadeRevisada": null
-      }
+      },
+      "explicacaoPorAlternativa": [
+        {
+          "indice": 0,
+          "correta": false,
+          "comentario": "Os betabloqueadores reduzem pressão por via hemodinâmica (débito cardíaco), sem corrigir primariamente o transporte tubular de sódio que define o desvio da curva."
+        },
+        {
+          "indice": 1,
+          "correta": false,
+          "comentario": "Os bloqueadores de canal de cálcio agem relaxando a musculatura arteriolar, uma via hemodinâmica, sem atuar diretamente sobre a reabsorção tubular de sódio."
+        },
+        {
+          "indice": 2,
+          "correta": false,
+          "comentario": "Os alfabloqueadores reduzem o tônus vascular por via adrenérgica, sem corrigir primariamente o manejo renal de sódio que desloca a curva."
+        },
+        {
+          "indice": 3,
+          "correta": true,
+          "comentario": "Os diuréticos atacam diretamente o defeito renal, inibindo transportadores de sódio no néfron e reposicionando o equilíbrio entre pressão de perfusão renal e excreção de sódio."
+        },
+        {
+          "indice": 4,
+          "correta": false,
+          "comentario": "Os vasodilatadores diretos reduzem a resistência arteriolar por via do óxido nítrico/GMPc, sem atuar sobre o transporte tubular de sódio."
+        }
+      ]
     },
     {
       "id": "hipertensao-14",
@@ -21741,7 +22092,34 @@
         "testeDeOcultacao": null,
         "unicaMelhorResposta": null,
         "equidadeRevisada": null
-      }
+      },
+      "explicacaoPorAlternativa": [
+        {
+          "indice": 0,
+          "correta": false,
+          "comentario": "Inverte o papel do estresse de cisalhamento: o cisalhamento laminar fisiológico é protetor e estimula a produção de NO, não uma causa de lesão endotelial."
+        },
+        {
+          "indice": 1,
+          "correta": true,
+          "comentario": "A angiotensina II ativa a NADPH oxidase; o superóxido gerado inativa o óxido nítrico, forma peroxinitrito, oxida a tetraidrobiopterina e desacopla a eNOS, que passa a gerar mais superóxido."
+        },
+        {
+          "indice": 2,
+          "correta": false,
+          "comentario": "Dissocia indevidamente queda de óxido nítrico e estresse oxidativo, fenômenos acoplados, e reduz a vasoconstrição à endotelina-1 isolada."
+        },
+        {
+          "indice": 3,
+          "correta": false,
+          "comentario": "Inverte o efeito do peroxinitrito: ele reduz, não ativa, a sinalização do NO/guanilato ciclase, favorecendo vasoconstrição, não vasodilatação."
+        },
+        {
+          "indice": 4,
+          "correta": false,
+          "comentario": "Inverte o efeito da angiotensina II sobre a NADPH oxidase (que é ativada, não inibida) e o estado da tetraidrobiopterina (que é oxidada, não acumulada)."
+        }
+      ]
     },
     {
       "id": "hipertensao-15",
@@ -21819,7 +22197,34 @@
         "testeDeOcultacao": null,
         "unicaMelhorResposta": null,
         "equidadeRevisada": null
-      }
+      },
+      "explicacaoPorAlternativa": [
+        {
+          "indice": 0,
+          "correta": false,
+          "comentario": "A resposta cardíaca típica à sobrecarga pressórica crônica é a hipertrofia concêntrica, não excêntrica — a excêntrica corresponde à sobrecarga de volume."
+        },
+        {
+          "indice": 1,
+          "correta": false,
+          "comentario": "Os infartos lacunares decorrem de lipo-hialinose e arteriolosclerose das artérias perfurantes profundas, não de embolia de grandes artérias."
+        },
+        {
+          "indice": 2,
+          "correta": false,
+          "comentario": "A lesão retiniana hipertensiva vem de arteriolosclerose e ruptura da barreira hematorretiniana pela pressão elevada, não de hipoperfusão coroidea."
+        },
+        {
+          "indice": 3,
+          "correta": false,
+          "comentario": "Os vasos respondem à hipertensão com remodelamento hipertrófico ou eutrófico e redução do lúmen, não com dilatação aneurismática difusa."
+        },
+        {
+          "indice": 4,
+          "correta": true,
+          "comentario": "No rim, quando falha a autorregulação da arteríola aferente, a pressão sistêmica é transmitida ao glomérulo, causando hipertensão intraglomerular, lesão podocitária e glomeruloesclerose."
+        }
+      ]
     },
     {
       "id": "hipertensao-16",
@@ -21897,7 +22302,34 @@
         "testeDeOcultacao": null,
         "unicaMelhorResposta": null,
         "equidadeRevisada": null
-      }
+      },
+      "explicacaoPorAlternativa": [
+        {
+          "indice": 0,
+          "correta": false,
+          "comentario": "Risco relativo e risco absoluto são medidas distintas que existem separadamente justamente por não coincidirem, mesmo com exposição contínua ao longo do tempo."
+        },
+        {
+          "indice": 1,
+          "correta": false,
+          "comentario": "Estudos observacionais são a principal fonte de estimativa de risco de complicações da hipertensão, não apenas descrevem prevalência de lesão já estabelecida."
+        },
+        {
+          "indice": 2,
+          "correta": false,
+          "comentario": "O risco de complicações não exige exclusivamente ensaios randomizados com desfecho composto; coortes observacionais também estimam risco de forma válida."
+        },
+        {
+          "indice": 3,
+          "correta": true,
+          "comentario": "A magnitude e a ordem das complicações variam com idade, ancestralidade e comorbidades, e mudam conforme se meça incidência, mortalidade ou anos de vida perdidos."
+        },
+        {
+          "indice": 4,
+          "correta": false,
+          "comentario": "A hipertensão tem associação causal sustentada por coortes e ensaios de redução pressórica, não é apenas um marcador indireto sem efeito próprio."
+        }
+      ]
     },
     {
       "id": "hipertensao-17",
@@ -21975,7 +22407,34 @@
         "testeDeOcultacao": null,
         "unicaMelhorResposta": null,
         "equidadeRevisada": null
-      }
+      },
+      "explicacaoPorAlternativa": [
+        {
+          "indice": 0,
+          "correta": true,
+          "comentario": "O angiotensinogênio é sintetizado no fígado, a renina é liberada pelas células justaglomerulares da arteríola aferente, e a ECA é abundante no endotélio capilar pulmonar."
+        },
+        {
+          "indice": 1,
+          "correta": false,
+          "comentario": "Desloca a síntese do angiotensinogênio para o pulmão e da renina para a adrenal, e trata a enzima conversora como proteína solúvel ligada à albumina."
+        },
+        {
+          "indice": 2,
+          "correta": false,
+          "comentario": "Desloca a síntese do angiotensinogênio para o rim e atribui a renina à mácula densa, que sinaliza para as células justaglomerulares, mas não secreta renina."
+        },
+        {
+          "indice": 3,
+          "correta": false,
+          "comentario": "Desloca a síntese do angiotensinogênio para o endotélio e da renina para os hepatócitos, e atribui a enzima conversora à zona fasciculada adrenal."
+        },
+        {
+          "indice": 4,
+          "correta": false,
+          "comentario": "Desloca a síntese do angiotensinogênio para o córtex adrenal e da renina para as células mesangiais, trocando todas as origens reais."
+        }
+      ]
     },
     {
       "id": "hipertensao-18",
@@ -22053,7 +22512,34 @@
         "testeDeOcultacao": null,
         "unicaMelhorResposta": null,
         "equidadeRevisada": null
-      }
+      },
+      "explicacaoPorAlternativa": [
+        {
+          "indice": 0,
+          "correta": false,
+          "comentario": "A renina não age diretamente sobre receptores de órgãos-alvo; seu efeito depende da cascata enzimática seguinte que gera angiotensina II."
+        },
+        {
+          "indice": 1,
+          "correta": false,
+          "comentario": "A aldosterona não é o único efetor da via nem age de modo homogêneo; a angiotensina II tem receptores distribuídos em múltiplos órgãos."
+        },
+        {
+          "indice": 2,
+          "correta": true,
+          "comentario": "O SRAA é uma cascata amplificadora cujo efetor, a angiotensina II, age em vasos, rim, adrenal, coração e sistema nervoso, e há ainda sistemas teciduais locais."
+        },
+        {
+          "indice": 3,
+          "correta": false,
+          "comentario": "O angiotensinogênio não é consumido de forma irreversível a ponto de interromper outras vias; ele é continuamente reposto pelo fígado."
+        },
+        {
+          "indice": 4,
+          "correta": false,
+          "comentario": "A enzima conversora não participa apenas do metabolismo da bradicinina; sua função principal na cascata é converter angiotensina I em angiotensina II."
+        }
+      ]
     },
     {
       "id": "hipertensao-19",
@@ -22130,7 +22616,34 @@
         "testeDeOcultacao": null,
         "unicaMelhorResposta": null,
         "equidadeRevisada": null
-      }
+      },
+      "explicacaoPorAlternativa": [
+        {
+          "indice": 0,
+          "correta": false,
+          "comentario": "Inverte dois estímulos: aumento de pressão de perfusão e maior oferta de NaCl na verdade inibem a secreção de renina, não a estimulam."
+        },
+        {
+          "indice": 1,
+          "correta": true,
+          "comentario": "Os três estímulos clássicos são: queda da pressão de perfusão na arteríola aferente, redução da oferta de NaCl à mácula densa, e estimulação simpática por receptores beta-1."
+        },
+        {
+          "indice": 2,
+          "correta": false,
+          "comentario": "Inverte o sinal da mácula densa (é a redução, não o aumento, da oferta de NaCl que estimula renina) e erra a via simpática, que é beta-1, não muscarínica."
+        },
+        {
+          "indice": 3,
+          "correta": false,
+          "comentario": "A hipercalemia estimula diretamente a aldosterona na zona glomerulosa, não a liberação de renina; a osmolalidade atua sobre o ADH, não sobre a renina."
+        },
+        {
+          "indice": 4,
+          "correta": false,
+          "comentario": "A via simpática relevante para a liberação de renina é beta-1, não alfa-2 pré-sináptica, e a queda de potássio não é estímulo clássico para renina."
+        }
+      ]
     },
     {
       "id": "hipertensao-20",
