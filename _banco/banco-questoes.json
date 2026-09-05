@@ -11807,7 +11807,34 @@
         "testeDeOcultacao": true,
         "unicaMelhorResposta": true,
         "equidadeRevisada": true
-      }
+      },
+      "explicacaoPorAlternativa": [
+        {
+          "indice": 0,
+          "correta": true,
+          "comentario": "Farmacocinética engloba absorção, distribuição, metabolismo e excreção — o que o organismo faz com o fármaco; farmacodinâmica relaciona a exposição ao alvo bacteriano com o efeito antimicrobiano."
+        },
+        {
+          "indice": 1,
+          "correta": false,
+          "comentario": "Inverte as definições: é a farmacodinâmica que relaciona concentração e efeito, e a farmacocinética que descreve absorção e eliminação, não o contrário."
+        },
+        {
+          "indice": 2,
+          "correta": false,
+          "comentario": "Restringe indevidamente os conceitos a vias de administração específicas, quando os dois termos são definidos por processos distintos, não pela via oral ou intravenosa."
+        },
+        {
+          "indice": 3,
+          "correta": false,
+          "comentario": "Atribui à farmacocinética o espectro de ação e à farmacodinâmica apenas a toxicidade, definições que não correspondem ao escopo real de cada conceito."
+        },
+        {
+          "indice": 4,
+          "correta": false,
+          "comentario": "Trata os dois termos como sinônimos, quando descrevem processos farmacológicos distintos e complementares, não intercambiáveis."
+        }
+      ]
     },
     {
       "id": "antimicrobianos-002",
@@ -11898,7 +11925,34 @@
         "testeDeOcultacao": true,
         "unicaMelhorResposta": true,
         "equidadeRevisada": true
-      }
+      },
+      "explicacaoPorAlternativa": [
+        {
+          "indice": 0,
+          "correta": false,
+          "comentario": "Concentrar a dose num único pico beneficia fármacos concentração-dependentes, não os betalactâmicos, que são tempo-dependentes."
+        },
+        {
+          "indice": 1,
+          "correta": true,
+          "comentario": "Betalactâmicos são tempo-dependentes: prolongar a infusão ou encurtar o intervalo mantém a fração livre acima da CIM por mais tempo, aumentando o índice PK/PD relevante."
+        },
+        {
+          "indice": 2,
+          "correta": false,
+          "comentario": "A absorção intestinal e o uso de quelantes não são estratégias relacionadas ao índice PK/PD dos betalactâmicos, que depende do tempo de exposição acima da CIM."
+        },
+        {
+          "indice": 3,
+          "correta": false,
+          "comentario": "Reduzir a meia-vida plasmática diminuiria o tempo de exposição acima da CIM, o oposto do que aumenta a eficácia de um fármaco tempo-dependente."
+        },
+        {
+          "indice": 4,
+          "correta": false,
+          "comentario": "Administrar o fármaco após a fase estacionária bacteriana não é uma estratégia farmacocinética relacionada ao fT>CIM dos betalactâmicos."
+        }
+      ]
     },
     {
       "id": "antimicrobianos-003",
@@ -11987,7 +12041,34 @@
         "testeDeOcultacao": true,
         "unicaMelhorResposta": true,
         "equidadeRevisada": true
-      }
+      },
+      "explicacaoPorAlternativa": [
+        {
+          "indice": 0,
+          "correta": false,
+          "comentario": "Inverte a associação: os aminoglicosídeos são melhor descritos pelo índice pico/CIM (concentração-dependentes), não pelo tempo acima da CIM, próprio dos betalactâmicos."
+        },
+        {
+          "indice": 1,
+          "correta": false,
+          "comentario": "Inverte a associação: os betalactâmicos são tempo-dependentes e melhor descritos pelo fT>CIM, não pelo índice pico/CIM."
+        },
+        {
+          "indice": 2,
+          "correta": true,
+          "comentario": "A exposição da vancomicina é melhor expressa pela razão AUC24/CIM, índice consolidado para orientar sua dosagem."
+        },
+        {
+          "indice": 3,
+          "correta": false,
+          "comentario": "Atribui aos macrolídeos um índice de 'tempo abaixo da CIM', conceito que não corresponde aos índices PK/PD centrais ensinados para essa classe."
+        },
+        {
+          "indice": 4,
+          "correta": false,
+          "comentario": "Reduz a farmacologia das polimixinas apenas à meia-vida, ignorando que a exposição também se relaciona a índices PK/PD, não apenas a esse parâmetro isolado."
+        }
+      ]
     },
     {
       "id": "antimicrobianos-004",
@@ -12073,7 +12154,34 @@
         "testeDeOcultacao": true,
         "unicaMelhorResposta": true,
         "equidadeRevisada": true
-      }
+      },
+      "explicacaoPorAlternativa": [
+        {
+          "indice": 0,
+          "correta": false,
+          "comentario": "Descreve o desaparecimento da toxicidade após a infusão, conceito não relacionado ao efeito pós-antibiótico, que se refere à persistência da atividade antimicrobiana."
+        },
+        {
+          "indice": 1,
+          "correta": false,
+          "comentario": "Afirma sensibilização permanente após a primeira dose, o que não corresponde à definição de efeito pós-antibiótico, um fenômeno farmacodinâmico temporário."
+        },
+        {
+          "indice": 2,
+          "correta": false,
+          "comentario": "Inverte a lógica: o efeito pós-antibiótico ocorre enquanto a concentração ainda está caindo, não apenas depois da eliminação total do fármaco."
+        },
+        {
+          "indice": 3,
+          "correta": true,
+          "comentario": "O efeito pós-antibiótico é a supressão persistente do crescimento bacteriano mesmo depois que a concentração cai abaixo da CIM, fenômeno relevante para aminoglicosídeos."
+        },
+        {
+          "indice": 4,
+          "correta": false,
+          "comentario": "Atribui a atividade antimicrobiana apenas ao tempo total de tratamento, ignorando que a concentração também determina a resposta."
+        }
+      ]
     },
     {
       "id": "antimicrobianos-005",
@@ -12159,7 +12267,34 @@
         "testeDeOcultacao": true,
         "unicaMelhorResposta": true,
         "equidadeRevisada": true
-      }
+      },
+      "explicacaoPorAlternativa": [
+        {
+          "indice": 0,
+          "correta": false,
+          "comentario": "Trata a classificação como absoluta e universal, quando ela pode variar conforme espécie bacteriana, concentração do fármaco, inóculo e sítio da infecção."
+        },
+        {
+          "indice": 1,
+          "correta": false,
+          "comentario": "Afirma que bacteriostáticos nunca podem ser usados clinicamente, contrariando seu uso estabelecido em diversas infecções, a depender do contexto."
+        },
+        {
+          "indice": 2,
+          "correta": false,
+          "comentario": "Inverte as definições: são os bactericidas que destroem a bactéria, e os bacteriostáticos que bloqueiam o crescimento, não o contrário."
+        },
+        {
+          "indice": 3,
+          "correta": false,
+          "comentario": "Generaliza que todo inibidor de síntese proteica é bacteriostático, quando os aminoglicosídeos mostram que essa classe de mecanismo pode ser bactericida."
+        },
+        {
+          "indice": 4,
+          "correta": true,
+          "comentario": "Bactericidas reduzem diretamente a população bacteriana viável, mas a classificação em bactericida ou bacteriostático não é fixa — pode variar conforme microrganismo e condições."
+        }
+      ]
     },
     {
       "id": "antimicrobianos-006",
@@ -12249,7 +12384,34 @@
         "testeDeOcultacao": true,
         "unicaMelhorResposta": true,
         "equidadeRevisada": true
-      }
+      },
+      "explicacaoPorAlternativa": [
+        {
+          "indice": 0,
+          "correta": true,
+          "comentario": "Reproduz o ciclo de uso racional: colher culturas pertinentes sem atrasar terapia urgente, iniciar esquema empírico proporcional à gravidade e reavaliar em 48-72 horas."
+        },
+        {
+          "indice": 1,
+          "correta": false,
+          "comentario": "Propõe escolher o maior espectro e dispensar culturas, contrariando o princípio de coleta de amostras pertinentes e ajuste posterior do esquema."
+        },
+        {
+          "indice": 2,
+          "correta": false,
+          "comentario": "Propõe aguardar sempre o antibiograma completo, inclusive em choque séptico com instabilidade, quando a gravidade exige início empírico imediato."
+        },
+        {
+          "indice": 3,
+          "correta": false,
+          "comentario": "Propõe trocar de classe a cada 24 horas independentemente da resposta clínica, conduta que não corresponde à reavaliação estruturada em 48-72 horas."
+        },
+        {
+          "indice": 4,
+          "correta": false,
+          "comentario": "Propõe manter cobertura dupla indefinidamente mesmo após identificação do agente e controle do foco, contrariando o objetivo de estreitar o espectro."
+        }
+      ]
     },
     {
       "id": "antimicrobianos-007",
@@ -12337,7 +12499,34 @@
         "testeDeOcultacao": true,
         "unicaMelhorResposta": true,
         "equidadeRevisada": true
-      }
+      },
+      "explicacaoPorAlternativa": [
+        {
+          "indice": 0,
+          "correta": false,
+          "comentario": "Descreve a categoria I como resistência intermediária sem possibilidade de resposta, quando o EUCAST a define como sensibilidade com exposição aumentada."
+        },
+        {
+          "indice": 1,
+          "correta": true,
+          "comentario": "No sistema EUCAST, a categoria I significa 'sensível, exposição aumentada' — a resposta é provável quando a exposição é otimizada por dose, intervalo, infusão ou concentração no sítio."
+        },
+        {
+          "indice": 2,
+          "correta": false,
+          "comentario": "Atribui a categoria I a uma identificação incerta do microrganismo, quando ela se refere à interpretação da sensibilidade, não à identidade da bactéria."
+        },
+        {
+          "indice": 3,
+          "correta": false,
+          "comentario": "Restringe a categoria I a um achado sem relevância clínica, quando ela orienta diretamente decisões terapêuticas de otimização da exposição."
+        },
+        {
+          "indice": 4,
+          "correta": false,
+          "comentario": "Condiciona a categoria I a uma combinação obrigatória com aminoglicosídeo, exigência não prevista na definição dessa categoria."
+        }
+      ]
     },
     {
       "id": "antimicrobianos-008",
@@ -12429,7 +12618,34 @@
         "testeDeOcultacao": true,
         "unicaMelhorResposta": true,
         "equidadeRevisada": true
-      }
+      },
+      "explicacaoPorAlternativa": [
+        {
+          "indice": 0,
+          "correta": false,
+          "comentario": "A ceftriaxona penetra bem o LCR e é apropriada para meningite por pneumococo sensível — combinação coerente, não um exemplo de falha por distribuição."
+        },
+        {
+          "indice": 1,
+          "correta": false,
+          "comentario": "A azitromicina tem boa penetração intracelular e é ativa contra clamídia; o cenário descrito ilustra resistência ao fármaco, não falha por distribuição."
+        },
+        {
+          "indice": 2,
+          "correta": true,
+          "comentario": "A daptomicina é inativada pelo surfactante pulmonar alveolar, perdendo atividade mesmo diante de sensibilidade in vitro comprovada — falha por distribuição inadequada no sítio."
+        },
+        {
+          "indice": 3,
+          "correta": false,
+          "comentario": "O metronidazol penetra bem abscessos profundos e é apropriado para anaeróbios estritos — combinação coerente, não um exemplo de falha por distribuição."
+        },
+        {
+          "indice": 4,
+          "correta": false,
+          "comentario": "A penicilina benzatina intramuscular é o tratamento padrão e eficaz para sífilis primária não complicada — uso apropriado, não falha por distribuição."
+        }
+      ]
     },
     {
       "id": "antimicrobianos-009",
@@ -12518,7 +12734,34 @@
         "testeDeOcultacao": true,
         "unicaMelhorResposta": true,
         "equidadeRevisada": true
-      }
+      },
+      "explicacaoPorAlternativa": [
+        {
+          "indice": 0,
+          "correta": false,
+          "comentario": "Descreve a translocação ribossomal na subunidade 50S, mecanismo de ação dos macrolídeos, não dos betalactâmicos."
+        },
+        {
+          "indice": 1,
+          "correta": false,
+          "comentario": "Descreve a inibição da DNA girase, mecanismo de ação das quinolonas, não dos betalactâmicos."
+        },
+        {
+          "indice": 2,
+          "correta": false,
+          "comentario": "Descreve a inibição da di-hidrofolato redutase, mecanismo de ação da trimetoprima, não dos betalactâmicos."
+        },
+        {
+          "indice": 3,
+          "correta": true,
+          "comentario": "Os betalactâmicos acilam as PBPs/transpeptidases e bloqueiam diretamente a reticulação do peptideoglicano na parede celular bacteriana."
+        },
+        {
+          "indice": 4,
+          "correta": false,
+          "comentario": "Descreve a quelação de magnésio que desestabiliza o LPS, mecanismo de ação das polimixinas, não dos betalactâmicos."
+        }
+      ]
     },
     {
       "id": "antimicrobianos-010",
@@ -12605,7 +12848,34 @@
         "testeDeOcultacao": true,
         "unicaMelhorResposta": true,
         "equidadeRevisada": true
-      }
+      },
+      "explicacaoPorAlternativa": [
+        {
+          "indice": 0,
+          "correta": false,
+          "comentario": "A penicilina G cristalina é justamente a formulação indicada para neurossífilis, por via intravenosa, o oposto do que a pergunta busca."
+        },
+        {
+          "indice": 1,
+          "correta": false,
+          "comentario": "A penicilina V é de uso oral e não corresponde ao depósito intramuscular prolongado descrito na pergunta."
+        },
+        {
+          "indice": 2,
+          "correta": false,
+          "comentario": "A oxacilina é uma penicilina antiestafilocócica, sem relação com o depósito intramuscular prolongado nem com o tratamento da sífilis."
+        },
+        {
+          "indice": 3,
+          "correta": false,
+          "comentario": "A ampicilina é uma aminopenicilina de espectro ampliado, sem o perfil de depósito intramuscular prolongado descrito."
+        },
+        {
+          "indice": 4,
+          "correta": true,
+          "comentario": "A penicilina G benzatina forma depósito intramuscular de liberação lenta e não atinge concentração adequada no SNC, sendo inadequada para neurossífilis."
+        }
+      ]
     },
     {
       "id": "antimicrobianos-011",
@@ -12696,7 +12966,34 @@
         "testeDeOcultacao": true,
         "unicaMelhorResposta": true,
         "equidadeRevisada": true
-      }
+      },
+      "explicacaoPorAlternativa": [
+        {
+          "indice": 0,
+          "correta": true,
+          "comentario": "A oxacilina foi desenvolvida para resistir à penicilinase estafilocócica, sendo apropriada para MSSA, embora não supere a PBP2a do MRSA."
+        },
+        {
+          "indice": 1,
+          "correta": false,
+          "comentario": "A penicilina V é uma penicilina natural de uso oral, sem a resistência à penicilinase estafilocócica das antiestafilocócicas como a oxacilina."
+        },
+        {
+          "indice": 2,
+          "correta": false,
+          "comentario": "A ampicilina é uma aminopenicilina de espectro ampliado para Gram-negativos, sem resistência específica à penicilinase estafilocócica."
+        },
+        {
+          "indice": 3,
+          "correta": false,
+          "comentario": "A piperacilina é uma ureidopenicilina com atividade antipseudomonas, sem a resistência à penicilinase estafilocócica que define as antiestafilocócicas."
+        },
+        {
+          "indice": 4,
+          "correta": false,
+          "comentario": "A penicilina G procaína é uma formulação de depósito intramuscular de penicilina natural, sem resistência à penicilinase estafilocócica."
+        }
+      ]
     },
     {
       "id": "antimicrobianos-012",
@@ -12787,7 +13084,34 @@
         "testeDeOcultacao": true,
         "unicaMelhorResposta": true,
         "equidadeRevisada": true
-      }
+      },
+      "explicacaoPorAlternativa": [
+        {
+          "indice": 0,
+          "correta": false,
+          "comentario": "Atribui às aminopenicilinas atividade confiável contra MRSA multirresistente, quando elas não superam a resistência mediada pela PBP2a desse microrganismo."
+        },
+        {
+          "indice": 1,
+          "correta": true,
+          "comentario": "As aminopenicilinas ampliam o espectro para alguns bacilos Gram-negativos e mantêm atividade contra Enterococcus faecalis e Listeria, diferentemente das penicilinas naturais."
+        },
+        {
+          "indice": 2,
+          "correta": false,
+          "comentario": "Atribui às aminopenicilinas estabilidade universal frente a betalactamases de espectro estendido, quando elas continuam vulneráveis a essas enzimas."
+        },
+        {
+          "indice": 3,
+          "correta": false,
+          "comentario": "Restringe a cobertura das aminopenicilinas a anaeróbios estritos, quando seu diferencial real é a ampliação para Gram-negativos e Enterococcus/Listeria."
+        },
+        {
+          "indice": 4,
+          "correta": false,
+          "comentario": "Afirma ausência completa de hipersensibilidade cruzada, quando as aminopenicilinas mantêm o risco de reações alérgicas comum às penicilinas."
+        }
+      ]
     },
     {
       "id": "antimicrobianos-013",
@@ -12877,7 +13201,34 @@
         "testeDeOcultacao": true,
         "unicaMelhorResposta": true,
         "equidadeRevisada": true
-      }
+      },
+      "explicacaoPorAlternativa": [
+        {
+          "indice": 0,
+          "correta": false,
+          "comentario": "Atribui ao clavulanato inibição de todas as carbapenemases conhecidas, quando ele protege apenas contra determinadas betalactamases suscetíveis a ele."
+        },
+        {
+          "indice": 1,
+          "correta": false,
+          "comentario": "Atribui à associação ligação de alta afinidade à PBP2a do MRSA, mecanismo que o clavulanato não neutraliza, já que não confere cobertura para MRSA."
+        },
+        {
+          "indice": 2,
+          "correta": true,
+          "comentario": "O clavulanato é um inibidor suicida de determinadas betalactamases, protegendo a amoxicilina e ampliando sua atividade sobre alguns microrganismos produtores dessas enzimas."
+        },
+        {
+          "indice": 3,
+          "correta": false,
+          "comentario": "Atribui à associação penetração garantida no sistema nervoso central mesmo sem inflamação, propriedade não conferida pelo clavulanato."
+        },
+        {
+          "indice": 4,
+          "correta": false,
+          "comentario": "Afirma que o clavulanato converte o mecanismo de ação de tempo-dependente para concentração-dependente, quando ele apenas protege o fármaco da degradação enzimática."
+        }
+      ]
     },
     {
       "id": "antimicrobianos-014",
@@ -12968,7 +13319,34 @@
         "testeDeOcultacao": true,
         "unicaMelhorResposta": true,
         "equidadeRevisada": true
-      }
+      },
+      "explicacaoPorAlternativa": [
+        {
+          "indice": 0,
+          "correta": false,
+          "comentario": "A amoxicilina é uma aminopenicilina sem atividade antipseudomonas e não é a formulação associada ao tazobactam nesse contexto."
+        },
+        {
+          "indice": 1,
+          "correta": false,
+          "comentario": "A oxacilina é uma penicilina antiestafilocócica, sem atividade contra Pseudomonas e sem associação padrão com tazobactam."
+        },
+        {
+          "indice": 2,
+          "correta": false,
+          "comentario": "A penicilina V é uma penicilina natural de uso oral, sem atividade antipseudomonas nem associação com tazobactam."
+        },
+        {
+          "indice": 3,
+          "correta": true,
+          "comentario": "A piperacilina é uma ureidopenicilina com atividade contra Pseudomonas suscetível e é classicamente formulada com o inibidor tazobactam."
+        },
+        {
+          "indice": 4,
+          "correta": false,
+          "comentario": "A penicilina G benzatina é uma formulação de depósito intramuscular de penicilina natural, sem atividade antipseudomonas nem associação com tazobactam."
+        }
+      ]
     },
     {
       "id": "antimicrobianos-015",
@@ -13055,7 +13433,34 @@
         "testeDeOcultacao": true,
         "unicaMelhorResposta": true,
         "equidadeRevisada": true
-      }
+      },
+      "explicacaoPorAlternativa": [
+        {
+          "indice": 0,
+          "correta": false,
+          "comentario": "Atribui às cefalosporinas de primeira geração cobertura confiável de MRSA, Enterococcus e Pseudomonas, microrganismos para os quais essa classe não tem atividade relevante."
+        },
+        {
+          "indice": 1,
+          "correta": false,
+          "comentario": "Restringe a atividade das cefalosporinas de primeira geração a anaeróbios estritos, quando seu perfil real é voltado a Gram-positivos e alguns Gram-negativos comunitários."
+        },
+        {
+          "indice": 2,
+          "correta": false,
+          "comentario": "Atribui maior atividade contra atípicos do que macrolídeos e tetraciclinas, quando cefalosporinas de primeira geração não têm ação relevante contra esses microrganismos."
+        },
+        {
+          "indice": 3,
+          "correta": false,
+          "comentario": "Atribui estabilidade completa frente a todas as carbapenemases, propriedade não descrita para cefalosporinas de primeira geração."
+        },
+        {
+          "indice": 4,
+          "correta": true,
+          "comentario": "Cefazolina e cefalexina, cefalosporinas de primeira geração, têm bom desempenho contra cocos Gram-positivos (estreptococos, MSSA) e alguns Gram-negativos comunitários."
+        }
+      ]
     },
     {
       "id": "antimicrobianos-016",
@@ -13146,7 +13551,34 @@
         "testeDeOcultacao": true,
         "unicaMelhorResposta": true,
         "equidadeRevisada": true
-      }
+      },
+      "explicacaoPorAlternativa": [
+        {
+          "indice": 0,
+          "correta": true,
+          "comentario": "A ceftriaxona alcança boa penetração no LCR inflamado, tem meia-vida longa (dose única diária), mas não cobre Pseudomonas."
+        },
+        {
+          "indice": 1,
+          "correta": false,
+          "comentario": "A ceftazidima é a cefalosporina de terceira geração com atividade antipseudomonas, perfil diferente do descrito na pergunta."
+        },
+        {
+          "indice": 2,
+          "correta": false,
+          "comentario": "A cefepima é uma cefalosporina de quarta geração com atividade antipseudomonas, não correspondendo ao perfil de terceira geração sem essa cobertura."
+        },
+        {
+          "indice": 3,
+          "correta": false,
+          "comentario": "A cefazolina é uma cefalosporina de primeira geração, sem a boa penetração no LCR nem a meia-vida longa descritas na pergunta."
+        },
+        {
+          "indice": 4,
+          "correta": false,
+          "comentario": "A ceftarolina é uma cefalosporina de quinta geração com atividade contra MRSA, perfil distinto do descrito para a terceira geração."
+        }
+      ]
     },
     {
       "id": "antimicrobianos-017",
@@ -13237,7 +13669,34 @@
         "testeDeOcultacao": true,
         "unicaMelhorResposta": true,
         "equidadeRevisada": true
-      }
+      },
+      "explicacaoPorAlternativa": [
+        {
+          "indice": 0,
+          "correta": false,
+          "comentario": "Atribui à ceftazidima ligação de alta afinidade à PBP2a do MRSA, propriedade que não possui — cefalosporinas de terceira geração convencionais não cobrem MRSA."
+        },
+        {
+          "indice": 1,
+          "correta": true,
+          "comentario": "A ceftazidima é uma cefalosporina de terceira geração com atividade contra Pseudomonas aeruginosa suscetível, diferencial que a distingue da ceftriaxona."
+        },
+        {
+          "indice": 2,
+          "correta": false,
+          "comentario": "Atribui à ceftazidima cobertura de Enterococcus faecalis, microrganismo intrinsecamente resistente a cefalosporinas."
+        },
+        {
+          "indice": 3,
+          "correta": false,
+          "comentario": "Atribui à ceftazidima atividade contra bactérias sem parede celular, quando betalactâmicos dependem justamente da presença de parede para agir."
+        },
+        {
+          "indice": 4,
+          "correta": false,
+          "comentario": "Descreve eliminação exclusivamente fecal, quando cefalosporinas como a ceftazidima têm eliminação predominantemente renal."
+        }
+      ]
     },
     {
       "id": "antimicrobianos-018",
@@ -13328,7 +13787,34 @@
         "testeDeOcultacao": true,
         "unicaMelhorResposta": true,
         "equidadeRevisada": true
-      }
+      },
+      "explicacaoPorAlternativa": [
+        {
+          "indice": 0,
+          "correta": false,
+          "comentario": "Classifica a cefepima como primeira geração restrita a MSSA e estreptococos, quando ela é uma cefalosporina de quarta geração com espectro mais amplo."
+        },
+        {
+          "indice": 1,
+          "correta": false,
+          "comentario": "Atribui à cefepima atividade confiável contra enterococo resistente, microrganismo intrinsecamente resistente a cefalosporinas, incluindo essa classe."
+        },
+        {
+          "indice": 2,
+          "correta": true,
+          "comentario": "A cefepima é uma cefalosporina de quarta geração, penetra bem as porinas, tem atividade contra Pseudomonas e relativa estabilidade diante da enzima AmpC."
+        },
+        {
+          "indice": 3,
+          "correta": false,
+          "comentario": "Afirma que a cefepima não atravessa a barreira hematoencefálica, quando ela pode atingir o SNC especialmente com meninges inflamadas."
+        },
+        {
+          "indice": 4,
+          "correta": false,
+          "comentario": "Atribui à cefepima alvo na subunidade ribossomal 30S, quando, como betalactâmico, seu alvo molecular são as PBPs."
+        }
+      ]
     },
     {
       "id": "antimicrobianos-019",
@@ -13419,7 +13905,34 @@
         "testeDeOcultacao": true,
         "unicaMelhorResposta": true,
         "equidadeRevisada": true
-      }
+      },
+      "explicacaoPorAlternativa": [
+        {
+          "indice": 0,
+          "correta": false,
+          "comentario": "Descreve a inibição da síntese de ácido fólico, mecanismo de sulfonamidas e trimetoprima, não da ceftarolina."
+        },
+        {
+          "indice": 1,
+          "correta": false,
+          "comentario": "Descreve o rompimento do lipopolissacarídeo, mecanismo de ação das polimixinas, não da ceftarolina."
+        },
+        {
+          "indice": 2,
+          "correta": false,
+          "comentario": "Descreve o bloqueio da DNA girase, mecanismo de ação das quinolonas, não da ceftarolina."
+        },
+        {
+          "indice": 3,
+          "correta": true,
+          "comentario": "A ceftarolina é uma cefalosporina com afinidade pela PBP2a codificada por mecA, o alvo de baixa afinidade que medeia a resistência à meticilina no MRSA."
+        },
+        {
+          "indice": 4,
+          "correta": false,
+          "comentario": "Atribui a atividade da ceftarolina contra MRSA à proteção pelo clavulanato, associação que não corresponde ao mecanismo real dessa cefalosporina."
+        }
+      ]
     },
     {
       "id": "antimicrobianos-020",
@@ -13510,7 +14023,34 @@
         "testeDeOcultacao": true,
         "unicaMelhorResposta": true,
         "equidadeRevisada": true
-      }
+      },
+      "explicacaoPorAlternativa": [
+        {
+          "indice": 0,
+          "correta": false,
+          "comentario": "Streptococcus pyogenes é tipicamente sensível às cefalosporinas, sem a resistência intrínseca descrita na pergunta."
+        },
+        {
+          "indice": 1,
+          "correta": false,
+          "comentario": "MSSA é sensível a cefalosporinas apropriadas (como as de primeira geração), sem resistência intrínseca a essa classe."
+        },
+        {
+          "indice": 2,
+          "correta": false,
+          "comentario": "Neisseria meningitidis suscetível responde a cefalosporinas de terceira geração, sem resistência intrínseca à classe."
+        },
+        {
+          "indice": 3,
+          "correta": false,
+          "comentario": "Proteus mirabilis suscetível é tratável com cefalosporinas apropriadas, sem resistência intrínseca descrita na pergunta."
+        },
+        {
+          "indice": 4,
+          "correta": true,
+          "comentario": "Enterococcus spp. possuem PBPs de baixa afinidade pelas cefalosporinas, conferindo resistência intrínseca clinicamente relevante a toda a classe."
+        }
+      ]
     },
     {
       "id": "antimicrobianos-021",
@@ -13600,7 +14140,34 @@
         "testeDeOcultacao": true,
         "unicaMelhorResposta": true,
         "equidadeRevisada": true
-      }
+      },
+      "explicacaoPorAlternativa": [
+        {
+          "indice": 0,
+          "correta": true,
+          "comentario": "O ertapenem tem meia-vida longa e amplo espectro, mas não cobre Pseudomonas, Acinetobacter nem Enterococcus, diferenciando-o dos demais carbapenêmicos."
+        },
+        {
+          "indice": 1,
+          "correta": false,
+          "comentario": "O meropenem mantém atividade contra Pseudomonas, diferente do perfil de lacunas descrito na pergunta, específico do ertapenem."
+        },
+        {
+          "indice": 2,
+          "correta": false,
+          "comentario": "O imipenem-cilastatina mantém atividade contra Pseudomonas e Enterococcus faecalis, perfil diferente das lacunas descritas."
+        },
+        {
+          "indice": 3,
+          "correta": false,
+          "comentario": "O doripenem mantém atividade antipseudomonas, perfil diferente das lacunas de espectro descritas para o ertapenem."
+        },
+        {
+          "indice": 4,
+          "correta": false,
+          "comentario": "O aztreonam não é um carbapenêmico, mas um monobactâmico, categoria distinta da pergunta sobre lacunas dentro dessa classe."
+        }
+      ]
     },
     {
       "id": "antimicrobianos-022",
@@ -13690,7 +14257,34 @@
         "testeDeOcultacao": true,
         "unicaMelhorResposta": true,
         "equidadeRevisada": true
-      }
+      },
+      "explicacaoPorAlternativa": [
+        {
+          "indice": 0,
+          "correta": false,
+          "comentario": "Atribui à cilastatina inibição de betalactamases plasmidiais, quando sua função real é bloquear uma enzima renal que degradaria o imipenem."
+        },
+        {
+          "indice": 1,
+          "correta": true,
+          "comentario": "A cilastatina inibe a desidropeptidase I da borda em escova renal, impedindo a degradação do imipenem e a formação de metabólitos nefrotóxicos."
+        },
+        {
+          "indice": 2,
+          "correta": false,
+          "comentario": "Atribui à cilastatina redução da ligação do imipenem à PBP2a estafilocócica, quando sua função é proteger o imipenem da degradação renal."
+        },
+        {
+          "indice": 3,
+          "correta": false,
+          "comentario": "Atribui à cilastatina ampliação da atividade contra atípicos, propriedade não associada a essa combinação, de finalidade farmacocinética renal."
+        },
+        {
+          "indice": 4,
+          "correta": false,
+          "comentario": "Atribui à cilastatina aumento da absorção oral, quando a combinação imipenem-cilastatina é de uso parenteral."
+        }
+      ]
     },
     {
       "id": "antimicrobianos-023",
@@ -13780,7 +14374,34 @@
         "testeDeOcultacao": true,
         "unicaMelhorResposta": true,
         "equidadeRevisada": true
-      }
+      },
+      "explicacaoPorAlternativa": [
+        {
+          "indice": 0,
+          "correta": false,
+          "comentario": "Atribui ao aztreonam cobertura de cocos Gram-positivos e anaeróbios estritos, quando seu espectro é seletivo para bacilos Gram-negativos aeróbios."
+        },
+        {
+          "indice": 1,
+          "correta": false,
+          "comentario": "Atribui ao aztreonam atividade contra atípicos respiratórios e riquétsias intracelulares, microrganismos fora do espectro dessa classe."
+        },
+        {
+          "indice": 2,
+          "correta": true,
+          "comentario": "O aztreonam é um monobactâmico com espectro seletivo para bacilos Gram-negativos aeróbios, incluindo Pseudomonas suscetível."
+        },
+        {
+          "indice": 3,
+          "correta": false,
+          "comentario": "Atribui ao aztreonam cobertura de MRSA e VRE, microrganismos Gram-positivos fora do espectro seletivo dessa classe."
+        },
+        {
+          "indice": 4,
+          "correta": false,
+          "comentario": "Atribui ao aztreonam atividade contra protozoários intestinais, fora do espectro antibacteriano seletivo dessa classe."
+        }
+      ]
     },
     {
       "id": "antimicrobianos-024",
@@ -13876,7 +14497,34 @@
         "testeDeOcultacao": true,
         "unicaMelhorResposta": true,
         "equidadeRevisada": true
-      }
+      },
+      "explicacaoPorAlternativa": [
+        {
+          "indice": 0,
+          "correta": false,
+          "comentario": "Afirma que o aztreonam inibe diretamente a atividade catalítica da NDM, quando na verdade ele é poupado por essa enzima, não a inibe."
+        },
+        {
+          "indice": 1,
+          "correta": false,
+          "comentario": "Descreve um bloqueio ribossomal da síntese de NDM, mecanismo que não corresponde à relação farmacológica real entre aztreonam e essa enzima."
+        },
+        {
+          "indice": 2,
+          "correta": false,
+          "comentario": "Afirma que a NDM aumenta a entrada do aztreonam por porinas, mecanismo não descrito e sem relação com a resistência mediada por essa enzima."
+        },
+        {
+          "indice": 3,
+          "correta": true,
+          "comentario": "A NDM não hidrolisa o aztreonam, mas a bactéria frequentemente coproduz outras enzimas (serino-betalactamases) que o hidrolisam, exigindo combinação com um inibidor que as neutralize."
+        },
+        {
+          "indice": 4,
+          "correta": false,
+          "comentario": "Descreve uma transformação funcional da NDM em proteína ligadora de penicilina, mecanismo fictício sem correspondência com a farmacologia real do aztreonam."
+        }
+      ]
     },
     {
       "id": "antimicrobianos-025",
@@ -13968,7 +14616,34 @@
         "testeDeOcultacao": true,
         "unicaMelhorResposta": true,
         "equidadeRevisada": true
-      }
+      },
+      "explicacaoPorAlternativa": [
+        {
+          "indice": 0,
+          "correta": false,
+          "comentario": "Descreve um aumento da afinidade da PBP pelo fármaco, o oposto do que ocorre na resistência: é a redução dessa afinidade que compromete a ação do carbapenêmico."
+        },
+        {
+          "indice": 1,
+          "correta": false,
+          "comentario": "Cita ausência de ribossomo 70S, característica irrelevante para resistência a carbapenêmicos, que atuam sobre a parede celular, não o ribossomo."
+        },
+        {
+          "indice": 2,
+          "correta": false,
+          "comentario": "Cita ativação de ferredoxinas, mecanismo relacionado à ativação de outros fármacos, sem relação com resistência a carbapenêmicos."
+        },
+        {
+          "indice": 3,
+          "correta": false,
+          "comentario": "Cita redução da síntese de folato do hospedeiro, processo humano sem relação com mecanismos bacterianos de resistência a carbapenêmicos."
+        },
+        {
+          "indice": 4,
+          "correta": true,
+          "comentario": "A perda de porinas associada à produção de AmpC ou ESBL reduz a permeabilidade da membrana e pode elevar a CIM dos carbapenêmicos, mesmo sem carbapenemase potente."
+        }
+      ]
     },
     {
       "id": "antimicrobianos-026",
