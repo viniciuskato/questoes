@@ -24738,7 +24738,34 @@
         "testeDeOcultacao": null,
         "unicaMelhorResposta": null,
         "equidadeRevisada": null
-      }
+      },
+      "explicacaoPorAlternativa": [
+        {
+          "indice": 0,
+          "correta": true,
+          "comentario": "A IC é síndrome clínica por anormalidade estrutural/funcional que compromete enchimento ou ejeção, gerando sintomas e sinais de congestão e/ou baixo débito."
+        },
+        {
+          "indice": 1,
+          "correta": false,
+          "comentario": "Restringe a IC a uma causa isquêmica com necrose documentada, quando ela é síndrome com múltiplas etiologias possíveis."
+        },
+        {
+          "indice": 2,
+          "correta": false,
+          "comentario": "Descreve a fibrilação atrial como definição da IC, quando a FA é apenas possível causa ou consequência da síndrome."
+        },
+        {
+          "indice": 3,
+          "correta": false,
+          "comentario": "Restringe a IC a uma valvopatia isolada, quando ela é síndrome que pode ter origem valvar, isquêmica, hipertensiva, entre outras."
+        },
+        {
+          "indice": 4,
+          "correta": false,
+          "comentario": "Restringe a IC a um distúrbio elétrico de condução, quando ela é definida por comprometimento mecânico, não elétrico isolado."
+        }
+      ]
     },
     {
       "id": "insuficiencia-cardiaca-caso-4-002",
@@ -24819,7 +24846,34 @@
         "testeDeOcultacao": null,
         "unicaMelhorResposta": null,
         "equidadeRevisada": null
-      }
+      },
+      "explicacaoPorAlternativa": [
+        {
+          "indice": 0,
+          "correta": false,
+          "comentario": "Pressão arterial e resistência vascular influenciam a pós-carga, mas não são os dois determinantes diretos do débito cardíaco."
+        },
+        {
+          "indice": 1,
+          "correta": true,
+          "comentario": "Débito cardíaco = frequência cardíaca × volume sistólico; no caso, a taquicardia reflete mecanismo compensatório diante da redução do volume sistólico."
+        },
+        {
+          "indice": 2,
+          "correta": false,
+          "comentario": "Pré-carga e pós-carga influenciam o volume sistólico, mas o débito cardíaco não é o produto delas independente da frequência cardíaca."
+        },
+        {
+          "indice": 3,
+          "correta": false,
+          "comentario": "Fração de ejeção e área valvar mitral não são os dois determinantes do débito cardíaco pela fórmula clássica."
+        },
+        {
+          "indice": 4,
+          "correta": false,
+          "comentario": "Volume diastólico final e pressão venosa central influenciam a pré-carga, mas não são os fatores que multiplicados definem o débito cardíaco."
+        }
+      ]
     },
     {
       "id": "insuficiencia-cardiaca-caso-4-003",
@@ -24901,7 +24955,34 @@
         "testeDeOcultacao": null,
         "unicaMelhorResposta": null,
         "equidadeRevisada": null
-      }
+      },
+      "explicacaoPorAlternativa": [
+        {
+          "indice": 0,
+          "correta": true,
+          "comentario": "A ativação crônica do SRAA promove retenção de sódio e água com vasoconstrição sistêmica, além de fibrose e remodelamento miocárdico."
+        },
+        {
+          "indice": 1,
+          "correta": false,
+          "comentario": "Inverte o efeito real: o SRAA cronicamente ativado eleva, não reduz, a volemia e a pré-carga, agravando a congestão."
+        },
+        {
+          "indice": 2,
+          "correta": false,
+          "comentario": "Descreve o mecanismo dos betabloqueadores, não do SRAA, cujos efetores não bloqueiam receptores beta-1."
+        },
+        {
+          "indice": 3,
+          "correta": false,
+          "comentario": "Inverte o efeito da aldosterona, que promove retenção sustentada de sódio, sem natriurese final líquida."
+        },
+        {
+          "indice": 4,
+          "correta": false,
+          "comentario": "Inverte o efeito da angiotensina II, potente vasoconstritor que aumenta, não reduz, a pós-carga sistêmica."
+        }
+      ]
     },
     {
       "id": "insuficiencia-cardiaca-caso-4-004",
@@ -24984,7 +25065,34 @@
         "testeDeOcultacao": null,
         "unicaMelhorResposta": null,
         "equidadeRevisada": null
-      }
+      },
+      "explicacaoPorAlternativa": [
+        {
+          "indice": 0,
+          "correta": false,
+          "comentario": "A hipertrofia concêntrica com preservação de volumes é típica de sobrecarga crônica de pressão, não do remodelamento pós-infarto extenso."
+        },
+        {
+          "indice": 1,
+          "correta": true,
+          "comentario": "O remodelamento pós-infarto envolve dilatação progressiva da câmara, afinamento da parede na área necrosada e geometria mais esférica, aumentando o estresse parietal."
+        },
+        {
+          "indice": 2,
+          "correta": false,
+          "comentario": "O remodelamento pós-infarto não se restringe ao septo interventricular nem poupa as demais paredes de forma completa."
+        },
+        {
+          "indice": 3,
+          "correta": false,
+          "comentario": "Não há regeneração relevante do miocárdio necrosado em humanos após infarto extenso; a evolução típica é de piora estrutural."
+        },
+        {
+          "indice": 4,
+          "correta": false,
+          "comentario": "O remodelamento pós-infarto envolve alterações de volume e geometria, não se limita a uma redução isolada da frequência cardíaca basal."
+        }
+      ]
     },
     {
       "id": "insuficiencia-cardiaca-caso-4-005",
@@ -25067,7 +25175,34 @@
         "testeDeOcultacao": null,
         "unicaMelhorResposta": null,
         "equidadeRevisada": null
-      }
+      },
+      "explicacaoPorAlternativa": [
+        {
+          "indice": 0,
+          "correta": false,
+          "comentario": "Descreve a B4, gerada pela contração atrial contra ventrículo pouco complacente, som pré-sistólico — diferente da B3 protodiastólica."
+        },
+        {
+          "indice": 1,
+          "correta": false,
+          "comentario": "Descreve o estalido de abertura e o rufar diastólico da estenose mitral, mecanismo distinto da B3."
+        },
+        {
+          "indice": 2,
+          "correta": false,
+          "comentario": "Descreve o desdobramento de B2 por fechamento assíncrono das semilunares, achado diferente da B3 protodiastólica."
+        },
+        {
+          "indice": 3,
+          "correta": true,
+          "comentario": "A B3 resulta da desaceleração abrupta do sangue ao encontrar um ventrículo dilatado e pouco complacente durante o enchimento rápido protodiastólico."
+        },
+        {
+          "indice": 4,
+          "correta": false,
+          "comentario": "Descreve o clique mesossistólico do prolapso valvar mitral, mecanismo e tempo diferentes dos da B3."
+        }
+      ]
     },
     {
       "id": "insuficiencia-cardiaca-caso-4-006",
@@ -25151,7 +25286,34 @@
         "testeDeOcultacao": null,
         "unicaMelhorResposta": null,
         "equidadeRevisada": null
-      }
+      },
+      "explicacaoPorAlternativa": [
+        {
+          "indice": 0,
+          "correta": true,
+          "comentario": "A cardiopatia isquêmica, sobretudo pós-infarto, é a etiologia mais comum de IC com fração de ejeção reduzida em países de alta renda."
+        },
+        {
+          "indice": 1,
+          "correta": false,
+          "comentario": "A doença de Chagas é causa relevante em áreas endêmicas da América Latina, mas não a etiologia predominante em países de alta renda."
+        },
+        {
+          "indice": 2,
+          "correta": false,
+          "comentario": "A miocardite viral aguda é causa reconhecida de IC, mas bem menos frequente que a etiologia isquêmica em países de alta renda."
+        },
+        {
+          "indice": 3,
+          "correta": false,
+          "comentario": "A cardiomiopatia por taquicardia é causa reconhecida, mas bem menos frequente que a cardiopatia isquêmica nesse contexto."
+        },
+        {
+          "indice": 4,
+          "correta": false,
+          "comentario": "A deficiência de tiamina (beribéri) é causa reconhecida, porém rara, muito menos frequente que a cardiopatia isquêmica."
+        }
+      ]
     },
     {
       "id": "insuficiencia-cardiaca-caso-4-007",
@@ -25237,7 +25399,34 @@
         "testeDeOcultacao": null,
         "unicaMelhorResposta": null,
         "equidadeRevisada": null
-      }
+      },
+      "explicacaoPorAlternativa": [
+        {
+          "indice": 0,
+          "correta": true,
+          "comentario": "O DM2 causa disfunção ventricular sem obstrução coronariana pela cardiomiopatia diabética: disfunção microvascular, fibrose intersticial e disfunção autonômica."
+        },
+        {
+          "indice": 1,
+          "correta": false,
+          "comentario": "Restringe o mecanismo à aceleração da aterosclerose, ignorando os mecanismos miocárdicos diretos que atuam mesmo sem obstrução."
+        },
+        {
+          "indice": 2,
+          "correta": false,
+          "comentario": "A hiperglicemia crônica não gera proteção miocárdica sustentada; o pré-condicionamento é fenômeno agudo e transitório em contextos distintos."
+        },
+        {
+          "indice": 3,
+          "correta": false,
+          "comentario": "A nefropatia diabética pode contribuir para sobrecarga de volume em fases avançadas, mas não é o mecanismo isolado nem principal."
+        },
+        {
+          "indice": 4,
+          "correta": false,
+          "comentario": "Contraria evidência epidemiológica robusta: o DM2 é fator de risco independente para IC, não apenas marcador estatístico."
+        }
+      ]
     },
     {
       "id": "insuficiencia-cardiaca-caso-4-008",
@@ -25321,7 +25510,34 @@
         "testeDeOcultacao": null,
         "unicaMelhorResposta": null,
         "equidadeRevisada": null
-      }
+      },
+      "explicacaoPorAlternativa": [
+        {
+          "indice": 0,
+          "correta": false,
+          "comentario": "Atribui a piora ao tabagismo isolado sobre a musculatura respiratória, quando o padrão progressivo reflete piora da disfunção ventricular."
+        },
+        {
+          "indice": 1,
+          "correta": false,
+          "comentario": "Uma limitação obstrutiva responsiva a broncodilatador sugeriria DPOC/asma como mecanismo primário, não a disfunção cardíaca deste caso."
+        },
+        {
+          "indice": 2,
+          "correta": true,
+          "comentario": "A piora reflete o agravamento da disfunção ventricular e a elevação das pressões de enchimento, atingidas com esforços cada vez menores."
+        },
+        {
+          "indice": 3,
+          "correta": false,
+          "comentario": "Não há base clínica para atribuir a piora progressiva e objetiva a uma causa exclusivamente psicogênica."
+        },
+        {
+          "indice": 4,
+          "correta": false,
+          "comentario": "A obstrução fixa de vias aéreas superiores tende a ser estável, não progressiva ao longo de meses como descrito."
+        }
+      ]
     },
     {
       "id": "insuficiencia-cardiaca-caso-4-009",
@@ -25404,7 +25620,34 @@
         "testeDeOcultacao": null,
         "unicaMelhorResposta": null,
         "equidadeRevisada": null
-      }
+      },
+      "explicacaoPorAlternativa": [
+        {
+          "indice": 0,
+          "correta": false,
+          "comentario": "Platipneia e trepopneia descrevem dispneia posicional por outros mecanismos, não os achados descritos no caso."
+        },
+        {
+          "indice": 1,
+          "correta": false,
+          "comentario": "Bradipneia e taquipneia descrevem alteração da frequência respiratória, não os achados posicionais/noturnos descritos."
+        },
+        {
+          "indice": 2,
+          "correta": false,
+          "comentario": "Inverte a ordem correta: travesseiros é ortopneia, e despertar noturno com falta de ar é dispneia paroxística noturna, não o contrário."
+        },
+        {
+          "indice": 3,
+          "correta": true,
+          "comentario": "A necessidade de travesseiros é ortopneia, pelo aumento do retorno venoso ao decúbito; acordar à noite com falta de ar é dispneia paroxística noturna."
+        },
+        {
+          "indice": 4,
+          "correta": false,
+          "comentario": "Apneia obstrutiva do sono e hiperventilação psicogênica não correspondem aos mecanismos clássicos descritos."
+        }
+      ]
     },
     {
       "id": "insuficiencia-cardiaca-caso-4-010",
@@ -25486,7 +25729,34 @@
         "testeDeOcultacao": null,
         "unicaMelhorResposta": null,
         "equidadeRevisada": null
-      }
+      },
+      "explicacaoPorAlternativa": [
+        {
+          "indice": 0,
+          "correta": false,
+          "comentario": "Inverte o significado: a turgência jugular indica pressão venosa central elevada, não hipovolemia com pressão reduzida."
+        },
+        {
+          "indice": 1,
+          "correta": false,
+          "comentario": "A turgência jugular reflete o sistema venoso sistêmico, sem relação direta com obstrução isolada da valva aórtica."
+        },
+        {
+          "indice": 2,
+          "correta": false,
+          "comentario": "A turgência jugular a 45 graus não é explicada por vasodilatação periférica febril; reflete elevação da pressão venosa central."
+        },
+        {
+          "indice": 3,
+          "correta": false,
+          "comentario": "A turgência jugular visível a 45 graus não é achado normal; indica pressão venosa central elevada."
+        },
+        {
+          "indice": 4,
+          "correta": true,
+          "comentario": "A turgência jugular visível a 45 graus indica pressão venosa central elevada, refletindo congestão sistêmica e sobrecarga do coração direito."
+        }
+      ]
     },
     {
       "id": "insuficiencia-cardiaca-caso-4-011",
@@ -25567,7 +25837,34 @@
         "testeDeOcultacao": null,
         "unicaMelhorResposta": null,
         "equidadeRevisada": null
-      }
+      },
+      "explicacaoPorAlternativa": [
+        {
+          "indice": 0,
+          "correta": true,
+          "comentario": "A classe III da NYHA tem limitação acentuada, com sintomas a esforços menores que os habituais, sem sintomas em repouso."
+        },
+        {
+          "indice": 1,
+          "correta": false,
+          "comentario": "A classe I não teria qualquer limitação para atividades habituais, incompatível com os sintomas descritos."
+        },
+        {
+          "indice": 2,
+          "correta": false,
+          "comentario": "A classe II teria sintomas apenas a esforços maiores, não a esforços menores como caminhar no plano."
+        },
+        {
+          "indice": 3,
+          "correta": false,
+          "comentario": "A classe IV exigiria sintomas em repouso, o que o caso explicitamente exclui."
+        },
+        {
+          "indice": 4,
+          "correta": false,
+          "comentario": "A classificação NYHA se aplica normalmente a pacientes com fibrilação atrial associada; não há essa restrição."
+        }
+      ]
     },
     {
       "id": "insuficiencia-cardiaca-caso-4-012",
@@ -25648,7 +25945,34 @@
         "testeDeOcultacao": null,
         "unicaMelhorResposta": null,
         "equidadeRevisada": null
-      }
+      },
+      "explicacaoPorAlternativa": [
+        {
+          "indice": 0,
+          "correta": false,
+          "comentario": "Inverte a característica central: o sistema ACC/AHA é não regressivo — não se retorna a estágio anterior mesmo com resposta favorável, ao contrário da NYHA."
+        },
+        {
+          "indice": 1,
+          "correta": true,
+          "comentario": "O sistema ACC/AHA descreve um continuum evolutivo e não regressivo, do risco sem doença estrutural (estágio A) até a IC refratária avançada (estágio D)."
+        },
+        {
+          "indice": 2,
+          "correta": false,
+          "comentario": "O sistema não substitui a avaliação clínica de sintomas nem é definido exclusivamente por critérios ecocardiográficos."
+        },
+        {
+          "indice": 3,
+          "correta": false,
+          "comentario": "O sistema ACC/AHA se aplica também ao acompanhamento ambulatorial, não apenas a pacientes internados."
+        },
+        {
+          "indice": 4,
+          "correta": false,
+          "comentario": "O sistema classifica estágios evolutivos da IC como síndrome, não a gravidade de valvopatias associadas isoladamente."
+        }
+      ]
     },
     {
       "id": "insuficiencia-cardiaca-caso-4-013",
@@ -25732,7 +26056,34 @@
         "testeDeOcultacao": null,
         "unicaMelhorResposta": null,
         "equidadeRevisada": null
-      }
+      },
+      "explicacaoPorAlternativa": [
+        {
+          "indice": 0,
+          "correta": false,
+          "comentario": "A terminologia sistólica/diastólica foi substituída pela classificação por faixas de fração de ejeção, não é mais padrão-ouro."
+        },
+        {
+          "indice": 1,
+          "correta": false,
+          "comentario": "A classificação leve/moderada/grave por BNP não corresponde à estratificação atual, baseada em faixas de fração de ejeção."
+        },
+        {
+          "indice": 2,
+          "correta": true,
+          "comentario": "A terminologia atual classifica pela fração de ejeção: reduzida (≤40%), levemente reduzida (41–49%), preservada (≥50%) e FE melhorada."
+        },
+        {
+          "indice": 3,
+          "correta": false,
+          "comentario": "Compensada/descompensada descreve o estado clínico agudo, não a classificação pela fração de ejeção."
+        },
+        {
+          "indice": 4,
+          "correta": false,
+          "comentario": "Aguda/crônica descreve o curso temporal, não substitui a necessidade de medir e classificar pela fração de ejeção."
+        }
+      ]
     },
     {
       "id": "insuficiencia-cardiaca-caso-4-014",
@@ -25814,7 +26165,34 @@
         "testeDeOcultacao": null,
         "unicaMelhorResposta": null,
         "equidadeRevisada": null
-      }
+      },
+      "explicacaoPorAlternativa": [
+        {
+          "indice": 0,
+          "correta": false,
+          "comentario": "O prolapso valvar mixomatoso é causa primária de insuficiência mitral, não relacionada à dilatação ventricular descrita."
+        },
+        {
+          "indice": 1,
+          "correta": false,
+          "comentario": "A estenose mitral reumática causa sopro diastólico em ruflar, não o sopro holossistólico apical descrito."
+        },
+        {
+          "indice": 2,
+          "correta": false,
+          "comentario": "A comunicação interventricular causa sopro em barra, diferente do sopro holossistólico apical irradiado para axila."
+        },
+        {
+          "indice": 3,
+          "correta": true,
+          "comentario": "Na cardiomiopatia dilatada, a causa mais provável é IM funcional: dilatação do anel impede a coaptação de folhetos normais."
+        },
+        {
+          "indice": 4,
+          "correta": false,
+          "comentario": "A estenose aórtica calcificada irradia para os vasos do pescoço, característica distinta do sopro descrito."
+        }
+      ]
     },
     {
       "id": "insuficiencia-cardiaca-caso-4-015",
@@ -25896,7 +26274,34 @@
         "testeDeOcultacao": null,
         "unicaMelhorResposta": null,
         "equidadeRevisada": null
-      }
+      },
+      "explicacaoPorAlternativa": [
+        {
+          "indice": 0,
+          "correta": false,
+          "comentario": "Nega a contribuição da FA para o agravamento ventricular, quando a relação é bidirecional."
+        },
+        {
+          "indice": 1,
+          "correta": false,
+          "comentario": "IC e FA frequentemente coexistem no mesmo paciente; não são condições mutuamente excludentes."
+        },
+        {
+          "indice": 2,
+          "correta": true,
+          "comentario": "A relação é bidirecional: a IC predispõe à FA por dilatação atrial, e a FA agrava a IC por perda do chute atrial e frequência irregular."
+        },
+        {
+          "indice": 3,
+          "correta": false,
+          "comentario": "A FA não precede sempre a IC; pode surgir como consequência da disfunção ventricular, invertendo a ordem proposta."
+        },
+        {
+          "indice": 4,
+          "correta": false,
+          "comentario": "Nega uma associação fisiopatológica bidirecional bem estabelecida entre as duas condições."
+        }
+      ]
     },
     {
       "id": "insuficiencia-cardiaca-caso-4-016",
@@ -25977,7 +26382,34 @@
         "testeDeOcultacao": null,
         "unicaMelhorResposta": null,
         "equidadeRevisada": null
-      }
+      },
+      "explicacaoPorAlternativa": [
+        {
+          "indice": 0,
+          "correta": true,
+          "comentario": "No BRE, o septo é ativado antes da parede lateral do VE, gerando dessincronia contrátil que reduz a eficiência sistólica e pode agravar a IM funcional."
+        },
+        {
+          "indice": 1,
+          "correta": false,
+          "comentario": "O BRE não acelera nem otimiza a condução entre os ventrículos; causa dessincronia da ativação ventricular."
+        },
+        {
+          "indice": 2,
+          "correta": false,
+          "comentario": "O BRE não é sinônimo de bloqueio atrioventricular completo; afeta a condução intraventricular, não a atrioventricular."
+        },
+        {
+          "indice": 3,
+          "correta": false,
+          "comentario": "O BRE não se relaciona a aumento isolado da frequência sinusal; sua consequência é a dessincronia de ativação ventricular."
+        },
+        {
+          "indice": 4,
+          "correta": false,
+          "comentario": "O BRE não encurta o intervalo QT; sua consequência mecânica é a dessincronia contrátil, não alteração de repolarização."
+        }
+      ]
     },
     {
       "id": "insuficiencia-cardiaca-caso-4-017",
@@ -26059,7 +26491,34 @@
         "testeDeOcultacao": null,
         "unicaMelhorResposta": null,
         "equidadeRevisada": null
-      }
+      },
+      "explicacaoPorAlternativa": [
+        {
+          "indice": 0,
+          "correta": false,
+          "comentario": "Edema de membros inferiores e hepatomegalia são critérios menores de Framingham (quando não atribuíveis a outra causa), não maiores."
+        },
+        {
+          "indice": 1,
+          "correta": true,
+          "comentario": "Turgência jugular e terceira bulha (galope) são critérios maiores clássicos de Framingham, assim como estertores e cardiomegalia radiológica."
+        },
+        {
+          "indice": 2,
+          "correta": false,
+          "comentario": "Os critérios de Framingham são clínicos, não se baseiam apenas em achados laboratoriais como BNP."
+        },
+        {
+          "indice": 3,
+          "correta": false,
+          "comentario": "Edema de membros inferiores é critério menor, e taquicardia isolada não integra a lista de critérios maiores."
+        },
+        {
+          "indice": 4,
+          "correta": false,
+          "comentario": "Turgência jugular e terceira bulha são, sim, critérios maiores clássicos de Framingham."
+        }
+      ]
     },
     {
       "id": "insuficiencia-cardiaca-caso-4-018",
@@ -26140,7 +26599,34 @@
         "testeDeOcultacao": null,
         "unicaMelhorResposta": null,
         "equidadeRevisada": null
-      }
+      },
+      "explicacaoPorAlternativa": [
+        {
+          "indice": 0,
+          "correta": false,
+          "comentario": "O tabagismo não é exclusivo de DPOC; é também fator de risco cardiovascular relevante."
+        },
+        {
+          "indice": 1,
+          "correta": false,
+          "comentario": "A ausência completa de sintoma respiratório não é o que diferencia origem cardíaca de pulmonar; o caso inclui dispneia."
+        },
+        {
+          "indice": 2,
+          "correta": true,
+          "comentario": "O conjunto de ortopneia, DPN, turgência jugular, terceira bulha e edema periférico é fortemente sugestivo de origem cardíaca por congestão sistêmica."
+        },
+        {
+          "indice": 3,
+          "correta": false,
+          "comentario": "Febre alta persistente não é achado típico de descompensação cardíaca isolada nem aponta diretamente para etiologia cardíaca."
+        },
+        {
+          "indice": 4,
+          "correta": false,
+          "comentario": "A ausculta pulmonar em pacientes com IC frequentemente mostra alterações, não normalidade completa."
+        }
+      ]
     },
     {
       "id": "insuficiencia-cardiaca-caso-4-019",
@@ -26223,7 +26709,34 @@
         "testeDeOcultacao": null,
         "unicaMelhorResposta": null,
         "equidadeRevisada": null
-      }
+      },
+      "explicacaoPorAlternativa": [
+        {
+          "indice": 0,
+          "correta": false,
+          "comentario": "BNP/NT-proBNP não confirmam etiologia isquêmica nem substituem o cateterismo; refletem estiramento parietal, não a causa específica."
+        },
+        {
+          "indice": 1,
+          "correta": false,
+          "comentario": "Os peptídeos natriuréticos não identificam qual valva está comprometida; essa avaliação é feita pelo ecocardiograma."
+        },
+        {
+          "indice": 2,
+          "correta": false,
+          "comentario": "Os peptídeos natriuréticos não substituem o eletrocardiograma na avaliação de arritmias como a fibrilação atrial."
+        },
+        {
+          "indice": 3,
+          "correta": true,
+          "comentario": "O valor central dos peptídeos natriuréticos é a triagem: níveis baixos têm alto valor preditivo negativo, e níveis elevados reforçam a suspeita e o prognóstico."
+        },
+        {
+          "indice": 4,
+          "correta": false,
+          "comentario": "BNP/NT-proBNP não diagnosticam diabetes descompensado; refletem estiramento miocárdico por sobrecarga."
+        }
+      ]
     },
     {
       "id": "insuficiencia-cardiaca-caso-4-020",
@@ -26307,7 +26820,34 @@
         "testeDeOcultacao": null,
         "unicaMelhorResposta": null,
         "equidadeRevisada": null
-      }
+      },
+      "explicacaoPorAlternativa": [
+        {
+          "indice": 0,
+          "correta": false,
+          "comentario": "O ecocardiograma avalia muito além do derrame pericárdico; fornece informação central sobre função ventricular e valvas."
+        },
+        {
+          "indice": 1,
+          "correta": false,
+          "comentario": "O ecocardiograma não substitui o eletrocardiograma, que tem finalidades distintas, como identificar arritmias."
+        },
+        {
+          "indice": 2,
+          "correta": false,
+          "comentario": "O ecocardiograma não mede diretamente a pressão arterial sistêmica; sua função central é avaliar estrutura e função cardíacas."
+        },
+        {
+          "indice": 3,
+          "correta": true,
+          "comentario": "O ecocardiograma transtorácico estima a fração de ejeção, avalia dimensões e função valvar, e identifica alterações segmentares sugestivas de infarto prévio."
+        },
+        {
+          "indice": 4,
+          "correta": false,
+          "comentario": "O ecocardiograma não é o exame de escolha para diagnosticar infecção pulmonar."
+        }
+      ]
     },
     {
       "id": "insuficiencia-cardiaca-caso-4-021",

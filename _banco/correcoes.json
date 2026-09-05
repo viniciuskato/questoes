@@ -5420,6 +5420,226 @@
       "questaoId": "hipertensao-38",
       "usoDeIA": "geracao_de_conteudo_editorial_direta_por_sessao_de_controle_pendente_validacao_humana",
       "responsavel": "Vinicius Kato"
+    },
+    {
+      "data": "2026-09-05",
+      "tipo": "melhoria_item",
+      "camposAlterados": [
+        "explicacaoPorAlternativa"
+      ],
+      "motivo": "Lote de explicação por alternativa (Insuficiência Cardíaca, 40 questões no total, lote 1/2, 20 questões, insuficiencia-cardiaca-caso-4-001): adicionado comentário individual para cada alternativa, justificando por que está certa ou errada, com base na explicacao geral e nas referencias já existentes na questao. Conteúdo gerado diretamente por esta sessão de controle (Claude Code), sem uso do Google AI Studio, e validado antes da aplicação (correspondência entre indice do comentario e o campo correta da questao, proporcao de tamanho do comentario da alternativa correta em relacao aos das erradas, e ausencia de referencia posicional do tipo 'alternativa 2'/'respectivamente'). Nenhum fato clinico novo foi introduzido alem do ja respaldado pela questao. estadoEditorial mantido em \"pendente_revisao_conteudo\" (ja estava nesse estado antes desta edicao, nao alterado por ela).",
+      "questaoId": "insuficiencia-cardiaca-caso-4-001",
+      "usoDeIA": "geracao_de_conteudo_editorial_direta_por_sessao_de_controle_pendente_validacao_humana",
+      "responsavel": "Vinicius Kato"
+    },
+    {
+      "data": "2026-09-05",
+      "tipo": "melhoria_item",
+      "camposAlterados": [
+        "explicacaoPorAlternativa"
+      ],
+      "motivo": "Lote de explicação por alternativa (Insuficiência Cardíaca, 40 questões no total, lote 1/2, 20 questões, insuficiencia-cardiaca-caso-4-002): adicionado comentário individual para cada alternativa, justificando por que está certa ou errada, com base na explicacao geral e nas referencias já existentes na questao. Conteúdo gerado diretamente por esta sessão de controle (Claude Code), sem uso do Google AI Studio, e validado antes da aplicação (correspondência entre indice do comentario e o campo correta da questao, proporcao de tamanho do comentario da alternativa correta em relacao aos das erradas, e ausencia de referencia posicional do tipo 'alternativa 2'/'respectivamente'). Nenhum fato clinico novo foi introduzido alem do ja respaldado pela questao. estadoEditorial mantido em \"pendente_revisao_conteudo\" (ja estava nesse estado antes desta edicao, nao alterado por ela).",
+      "questaoId": "insuficiencia-cardiaca-caso-4-002",
+      "usoDeIA": "geracao_de_conteudo_editorial_direta_por_sessao_de_controle_pendente_validacao_humana",
+      "responsavel": "Vinicius Kato"
+    },
+    {
+      "data": "2026-09-05",
+      "tipo": "melhoria_item",
+      "camposAlterados": [
+        "explicacaoPorAlternativa"
+      ],
+      "motivo": "Lote de explicação por alternativa (Insuficiência Cardíaca, 40 questões no total, lote 1/2, 20 questões, insuficiencia-cardiaca-caso-4-003): adicionado comentário individual para cada alternativa, justificando por que está certa ou errada, com base na explicacao geral e nas referencias já existentes na questao. Conteúdo gerado diretamente por esta sessão de controle (Claude Code), sem uso do Google AI Studio, e validado antes da aplicação (correspondência entre indice do comentario e o campo correta da questao, proporcao de tamanho do comentario da alternativa correta em relacao aos das erradas, e ausencia de referencia posicional do tipo 'alternativa 2'/'respectivamente'). Nenhum fato clinico novo foi introduzido alem do ja respaldado pela questao. estadoEditorial mantido em \"pendente_revisao_conteudo\" (ja estava nesse estado antes desta edicao, nao alterado por ela).",
+      "questaoId": "insuficiencia-cardiaca-caso-4-003",
+      "usoDeIA": "geracao_de_conteudo_editorial_direta_por_sessao_de_controle_pendente_validacao_humana",
+      "responsavel": "Vinicius Kato"
+    },
+    {
+      "data": "2026-09-05",
+      "tipo": "melhoria_item",
+      "camposAlterados": [
+        "explicacaoPorAlternativa"
+      ],
+      "motivo": "Lote de explicação por alternativa (Insuficiência Cardíaca, 40 questões no total, lote 1/2, 20 questões, insuficiencia-cardiaca-caso-4-004): adicionado comentário individual para cada alternativa, justificando por que está certa ou errada, com base na explicacao geral e nas referencias já existentes na questao. Conteúdo gerado diretamente por esta sessão de controle (Claude Code), sem uso do Google AI Studio, e validado antes da aplicação (correspondência entre indice do comentario e o campo correta da questao, proporcao de tamanho do comentario da alternativa correta em relacao aos das erradas, e ausencia de referencia posicional do tipo 'alternativa 2'/'respectivamente'). Nenhum fato clinico novo foi introduzido alem do ja respaldado pela questao. estadoEditorial mantido em \"pendente_revisao_conteudo\" (ja estava nesse estado antes desta edicao, nao alterado por ela).",
+      "questaoId": "insuficiencia-cardiaca-caso-4-004",
+      "usoDeIA": "geracao_de_conteudo_editorial_direta_por_sessao_de_controle_pendente_validacao_humana",
+      "responsavel": "Vinicius Kato"
+    },
+    {
+      "data": "2026-09-05",
+      "tipo": "melhoria_item",
+      "camposAlterados": [
+        "explicacaoPorAlternativa"
+      ],
+      "motivo": "Lote de explicação por alternativa (Insuficiência Cardíaca, 40 questões no total, lote 1/2, 20 questões, insuficiencia-cardiaca-caso-4-005): adicionado comentário individual para cada alternativa, justificando por que está certa ou errada, com base na explicacao geral e nas referencias já existentes na questao. Conteúdo gerado diretamente por esta sessão de controle (Claude Code), sem uso do Google AI Studio, e validado antes da aplicação (correspondência entre indice do comentario e o campo correta da questao, proporcao de tamanho do comentario da alternativa correta em relacao aos das erradas, e ausencia de referencia posicional do tipo 'alternativa 2'/'respectivamente'). Nenhum fato clinico novo foi introduzido alem do ja respaldado pela questao. estadoEditorial mantido em \"pendente_revisao_conteudo\" (ja estava nesse estado antes desta edicao, nao alterado por ela).",
+      "questaoId": "insuficiencia-cardiaca-caso-4-005",
+      "usoDeIA": "geracao_de_conteudo_editorial_direta_por_sessao_de_controle_pendente_validacao_humana",
+      "responsavel": "Vinicius Kato"
+    },
+    {
+      "data": "2026-09-05",
+      "tipo": "melhoria_item",
+      "camposAlterados": [
+        "explicacaoPorAlternativa"
+      ],
+      "motivo": "Lote de explicação por alternativa (Insuficiência Cardíaca, 40 questões no total, lote 1/2, 20 questões, insuficiencia-cardiaca-caso-4-006): adicionado comentário individual para cada alternativa, justificando por que está certa ou errada, com base na explicacao geral e nas referencias já existentes na questao. Conteúdo gerado diretamente por esta sessão de controle (Claude Code), sem uso do Google AI Studio, e validado antes da aplicação (correspondência entre indice do comentario e o campo correta da questao, proporcao de tamanho do comentario da alternativa correta em relacao aos das erradas, e ausencia de referencia posicional do tipo 'alternativa 2'/'respectivamente'). Nenhum fato clinico novo foi introduzido alem do ja respaldado pela questao. estadoEditorial mantido em \"pendente_revisao_conteudo\" (ja estava nesse estado antes desta edicao, nao alterado por ela).",
+      "questaoId": "insuficiencia-cardiaca-caso-4-006",
+      "usoDeIA": "geracao_de_conteudo_editorial_direta_por_sessao_de_controle_pendente_validacao_humana",
+      "responsavel": "Vinicius Kato"
+    },
+    {
+      "data": "2026-09-05",
+      "tipo": "melhoria_item",
+      "camposAlterados": [
+        "explicacaoPorAlternativa"
+      ],
+      "motivo": "Lote de explicação por alternativa (Insuficiência Cardíaca, 40 questões no total, lote 1/2, 20 questões, insuficiencia-cardiaca-caso-4-007): adicionado comentário individual para cada alternativa, justificando por que está certa ou errada, com base na explicacao geral e nas referencias já existentes na questao. Conteúdo gerado diretamente por esta sessão de controle (Claude Code), sem uso do Google AI Studio, e validado antes da aplicação (correspondência entre indice do comentario e o campo correta da questao, proporcao de tamanho do comentario da alternativa correta em relacao aos das erradas, e ausencia de referencia posicional do tipo 'alternativa 2'/'respectivamente'). Nenhum fato clinico novo foi introduzido alem do ja respaldado pela questao. estadoEditorial mantido em \"pendente_revisao_conteudo\" (ja estava nesse estado antes desta edicao, nao alterado por ela).",
+      "questaoId": "insuficiencia-cardiaca-caso-4-007",
+      "usoDeIA": "geracao_de_conteudo_editorial_direta_por_sessao_de_controle_pendente_validacao_humana",
+      "responsavel": "Vinicius Kato"
+    },
+    {
+      "data": "2026-09-05",
+      "tipo": "melhoria_item",
+      "camposAlterados": [
+        "explicacaoPorAlternativa"
+      ],
+      "motivo": "Lote de explicação por alternativa (Insuficiência Cardíaca, 40 questões no total, lote 1/2, 20 questões, insuficiencia-cardiaca-caso-4-008): adicionado comentário individual para cada alternativa, justificando por que está certa ou errada, com base na explicacao geral e nas referencias já existentes na questao. Conteúdo gerado diretamente por esta sessão de controle (Claude Code), sem uso do Google AI Studio, e validado antes da aplicação (correspondência entre indice do comentario e o campo correta da questao, proporcao de tamanho do comentario da alternativa correta em relacao aos das erradas, e ausencia de referencia posicional do tipo 'alternativa 2'/'respectivamente'). Nenhum fato clinico novo foi introduzido alem do ja respaldado pela questao. estadoEditorial mantido em \"pendente_revisao_conteudo\" (ja estava nesse estado antes desta edicao, nao alterado por ela).",
+      "questaoId": "insuficiencia-cardiaca-caso-4-008",
+      "usoDeIA": "geracao_de_conteudo_editorial_direta_por_sessao_de_controle_pendente_validacao_humana",
+      "responsavel": "Vinicius Kato"
+    },
+    {
+      "data": "2026-09-05",
+      "tipo": "melhoria_item",
+      "camposAlterados": [
+        "explicacaoPorAlternativa"
+      ],
+      "motivo": "Lote de explicação por alternativa (Insuficiência Cardíaca, 40 questões no total, lote 1/2, 20 questões, insuficiencia-cardiaca-caso-4-009): adicionado comentário individual para cada alternativa, justificando por que está certa ou errada, com base na explicacao geral e nas referencias já existentes na questao. Conteúdo gerado diretamente por esta sessão de controle (Claude Code), sem uso do Google AI Studio, e validado antes da aplicação (correspondência entre indice do comentario e o campo correta da questao, proporcao de tamanho do comentario da alternativa correta em relacao aos das erradas, e ausencia de referencia posicional do tipo 'alternativa 2'/'respectivamente'). Nenhum fato clinico novo foi introduzido alem do ja respaldado pela questao. estadoEditorial mantido em \"pendente_revisao_conteudo\" (ja estava nesse estado antes desta edicao, nao alterado por ela).",
+      "questaoId": "insuficiencia-cardiaca-caso-4-009",
+      "usoDeIA": "geracao_de_conteudo_editorial_direta_por_sessao_de_controle_pendente_validacao_humana",
+      "responsavel": "Vinicius Kato"
+    },
+    {
+      "data": "2026-09-05",
+      "tipo": "melhoria_item",
+      "camposAlterados": [
+        "explicacaoPorAlternativa"
+      ],
+      "motivo": "Lote de explicação por alternativa (Insuficiência Cardíaca, 40 questões no total, lote 1/2, 20 questões, insuficiencia-cardiaca-caso-4-010): adicionado comentário individual para cada alternativa, justificando por que está certa ou errada, com base na explicacao geral e nas referencias já existentes na questao. Conteúdo gerado diretamente por esta sessão de controle (Claude Code), sem uso do Google AI Studio, e validado antes da aplicação (correspondência entre indice do comentario e o campo correta da questao, proporcao de tamanho do comentario da alternativa correta em relacao aos das erradas, e ausencia de referencia posicional do tipo 'alternativa 2'/'respectivamente'). Nenhum fato clinico novo foi introduzido alem do ja respaldado pela questao. estadoEditorial mantido em \"pendente_revisao_conteudo\" (ja estava nesse estado antes desta edicao, nao alterado por ela).",
+      "questaoId": "insuficiencia-cardiaca-caso-4-010",
+      "usoDeIA": "geracao_de_conteudo_editorial_direta_por_sessao_de_controle_pendente_validacao_humana",
+      "responsavel": "Vinicius Kato"
+    },
+    {
+      "data": "2026-09-05",
+      "tipo": "melhoria_item",
+      "camposAlterados": [
+        "explicacaoPorAlternativa"
+      ],
+      "motivo": "Lote de explicação por alternativa (Insuficiência Cardíaca, 40 questões no total, lote 1/2, 20 questões, insuficiencia-cardiaca-caso-4-011): adicionado comentário individual para cada alternativa, justificando por que está certa ou errada, com base na explicacao geral e nas referencias já existentes na questao. Conteúdo gerado diretamente por esta sessão de controle (Claude Code), sem uso do Google AI Studio, e validado antes da aplicação (correspondência entre indice do comentario e o campo correta da questao, proporcao de tamanho do comentario da alternativa correta em relacao aos das erradas, e ausencia de referencia posicional do tipo 'alternativa 2'/'respectivamente'). Nenhum fato clinico novo foi introduzido alem do ja respaldado pela questao. estadoEditorial mantido em \"pendente_revisao_conteudo\" (ja estava nesse estado antes desta edicao, nao alterado por ela).",
+      "questaoId": "insuficiencia-cardiaca-caso-4-011",
+      "usoDeIA": "geracao_de_conteudo_editorial_direta_por_sessao_de_controle_pendente_validacao_humana",
+      "responsavel": "Vinicius Kato"
+    },
+    {
+      "data": "2026-09-05",
+      "tipo": "melhoria_item",
+      "camposAlterados": [
+        "explicacaoPorAlternativa"
+      ],
+      "motivo": "Lote de explicação por alternativa (Insuficiência Cardíaca, 40 questões no total, lote 1/2, 20 questões, insuficiencia-cardiaca-caso-4-012): adicionado comentário individual para cada alternativa, justificando por que está certa ou errada, com base na explicacao geral e nas referencias já existentes na questao. Conteúdo gerado diretamente por esta sessão de controle (Claude Code), sem uso do Google AI Studio, e validado antes da aplicação (correspondência entre indice do comentario e o campo correta da questao, proporcao de tamanho do comentario da alternativa correta em relacao aos das erradas, e ausencia de referencia posicional do tipo 'alternativa 2'/'respectivamente'). Nenhum fato clinico novo foi introduzido alem do ja respaldado pela questao. estadoEditorial mantido em \"pendente_revisao_conteudo\" (ja estava nesse estado antes desta edicao, nao alterado por ela).",
+      "questaoId": "insuficiencia-cardiaca-caso-4-012",
+      "usoDeIA": "geracao_de_conteudo_editorial_direta_por_sessao_de_controle_pendente_validacao_humana",
+      "responsavel": "Vinicius Kato"
+    },
+    {
+      "data": "2026-09-05",
+      "tipo": "melhoria_item",
+      "camposAlterados": [
+        "explicacaoPorAlternativa"
+      ],
+      "motivo": "Lote de explicação por alternativa (Insuficiência Cardíaca, 40 questões no total, lote 1/2, 20 questões, insuficiencia-cardiaca-caso-4-013): adicionado comentário individual para cada alternativa, justificando por que está certa ou errada, com base na explicacao geral e nas referencias já existentes na questao. Conteúdo gerado diretamente por esta sessão de controle (Claude Code), sem uso do Google AI Studio, e validado antes da aplicação (correspondência entre indice do comentario e o campo correta da questao, proporcao de tamanho do comentario da alternativa correta em relacao aos das erradas, e ausencia de referencia posicional do tipo 'alternativa 2'/'respectivamente'). Nenhum fato clinico novo foi introduzido alem do ja respaldado pela questao. estadoEditorial mantido em \"pendente_revisao_conteudo\" (ja estava nesse estado antes desta edicao, nao alterado por ela).",
+      "questaoId": "insuficiencia-cardiaca-caso-4-013",
+      "usoDeIA": "geracao_de_conteudo_editorial_direta_por_sessao_de_controle_pendente_validacao_humana",
+      "responsavel": "Vinicius Kato"
+    },
+    {
+      "data": "2026-09-05",
+      "tipo": "melhoria_item",
+      "camposAlterados": [
+        "explicacaoPorAlternativa"
+      ],
+      "motivo": "Lote de explicação por alternativa (Insuficiência Cardíaca, 40 questões no total, lote 1/2, 20 questões, insuficiencia-cardiaca-caso-4-014): adicionado comentário individual para cada alternativa, justificando por que está certa ou errada, com base na explicacao geral e nas referencias já existentes na questao. Conteúdo gerado diretamente por esta sessão de controle (Claude Code), sem uso do Google AI Studio, e validado antes da aplicação (correspondência entre indice do comentario e o campo correta da questao, proporcao de tamanho do comentario da alternativa correta em relacao aos das erradas, e ausencia de referencia posicional do tipo 'alternativa 2'/'respectivamente'). Nenhum fato clinico novo foi introduzido alem do ja respaldado pela questao. estadoEditorial mantido em \"pendente_revisao_conteudo\" (ja estava nesse estado antes desta edicao, nao alterado por ela).",
+      "questaoId": "insuficiencia-cardiaca-caso-4-014",
+      "usoDeIA": "geracao_de_conteudo_editorial_direta_por_sessao_de_controle_pendente_validacao_humana",
+      "responsavel": "Vinicius Kato"
+    },
+    {
+      "data": "2026-09-05",
+      "tipo": "melhoria_item",
+      "camposAlterados": [
+        "explicacaoPorAlternativa"
+      ],
+      "motivo": "Lote de explicação por alternativa (Insuficiência Cardíaca, 40 questões no total, lote 1/2, 20 questões, insuficiencia-cardiaca-caso-4-015): adicionado comentário individual para cada alternativa, justificando por que está certa ou errada, com base na explicacao geral e nas referencias já existentes na questao. Conteúdo gerado diretamente por esta sessão de controle (Claude Code), sem uso do Google AI Studio, e validado antes da aplicação (correspondência entre indice do comentario e o campo correta da questao, proporcao de tamanho do comentario da alternativa correta em relacao aos das erradas, e ausencia de referencia posicional do tipo 'alternativa 2'/'respectivamente'). Nenhum fato clinico novo foi introduzido alem do ja respaldado pela questao. estadoEditorial mantido em \"pendente_revisao_conteudo\" (ja estava nesse estado antes desta edicao, nao alterado por ela).",
+      "questaoId": "insuficiencia-cardiaca-caso-4-015",
+      "usoDeIA": "geracao_de_conteudo_editorial_direta_por_sessao_de_controle_pendente_validacao_humana",
+      "responsavel": "Vinicius Kato"
+    },
+    {
+      "data": "2026-09-05",
+      "tipo": "melhoria_item",
+      "camposAlterados": [
+        "explicacaoPorAlternativa"
+      ],
+      "motivo": "Lote de explicação por alternativa (Insuficiência Cardíaca, 40 questões no total, lote 1/2, 20 questões, insuficiencia-cardiaca-caso-4-016): adicionado comentário individual para cada alternativa, justificando por que está certa ou errada, com base na explicacao geral e nas referencias já existentes na questao. Conteúdo gerado diretamente por esta sessão de controle (Claude Code), sem uso do Google AI Studio, e validado antes da aplicação (correspondência entre indice do comentario e o campo correta da questao, proporcao de tamanho do comentario da alternativa correta em relacao aos das erradas, e ausencia de referencia posicional do tipo 'alternativa 2'/'respectivamente'). Nenhum fato clinico novo foi introduzido alem do ja respaldado pela questao. estadoEditorial mantido em \"pendente_revisao_conteudo\" (ja estava nesse estado antes desta edicao, nao alterado por ela).",
+      "questaoId": "insuficiencia-cardiaca-caso-4-016",
+      "usoDeIA": "geracao_de_conteudo_editorial_direta_por_sessao_de_controle_pendente_validacao_humana",
+      "responsavel": "Vinicius Kato"
+    },
+    {
+      "data": "2026-09-05",
+      "tipo": "melhoria_item",
+      "camposAlterados": [
+        "explicacaoPorAlternativa"
+      ],
+      "motivo": "Lote de explicação por alternativa (Insuficiência Cardíaca, 40 questões no total, lote 1/2, 20 questões, insuficiencia-cardiaca-caso-4-017): adicionado comentário individual para cada alternativa, justificando por que está certa ou errada, com base na explicacao geral e nas referencias já existentes na questao. Conteúdo gerado diretamente por esta sessão de controle (Claude Code), sem uso do Google AI Studio, e validado antes da aplicação (correspondência entre indice do comentario e o campo correta da questao, proporcao de tamanho do comentario da alternativa correta em relacao aos das erradas, e ausencia de referencia posicional do tipo 'alternativa 2'/'respectivamente'). Nenhum fato clinico novo foi introduzido alem do ja respaldado pela questao. estadoEditorial mantido em \"pendente_revisao_conteudo\" (ja estava nesse estado antes desta edicao, nao alterado por ela).",
+      "questaoId": "insuficiencia-cardiaca-caso-4-017",
+      "usoDeIA": "geracao_de_conteudo_editorial_direta_por_sessao_de_controle_pendente_validacao_humana",
+      "responsavel": "Vinicius Kato"
+    },
+    {
+      "data": "2026-09-05",
+      "tipo": "melhoria_item",
+      "camposAlterados": [
+        "explicacaoPorAlternativa"
+      ],
+      "motivo": "Lote de explicação por alternativa (Insuficiência Cardíaca, 40 questões no total, lote 1/2, 20 questões, insuficiencia-cardiaca-caso-4-018): adicionado comentário individual para cada alternativa, justificando por que está certa ou errada, com base na explicacao geral e nas referencias já existentes na questao. Conteúdo gerado diretamente por esta sessão de controle (Claude Code), sem uso do Google AI Studio, e validado antes da aplicação (correspondência entre indice do comentario e o campo correta da questao, proporcao de tamanho do comentario da alternativa correta em relacao aos das erradas, e ausencia de referencia posicional do tipo 'alternativa 2'/'respectivamente'). Nenhum fato clinico novo foi introduzido alem do ja respaldado pela questao. estadoEditorial mantido em \"pendente_revisao_conteudo\" (ja estava nesse estado antes desta edicao, nao alterado por ela).",
+      "questaoId": "insuficiencia-cardiaca-caso-4-018",
+      "usoDeIA": "geracao_de_conteudo_editorial_direta_por_sessao_de_controle_pendente_validacao_humana",
+      "responsavel": "Vinicius Kato"
+    },
+    {
+      "data": "2026-09-05",
+      "tipo": "melhoria_item",
+      "camposAlterados": [
+        "explicacaoPorAlternativa"
+      ],
+      "motivo": "Lote de explicação por alternativa (Insuficiência Cardíaca, 40 questões no total, lote 1/2, 20 questões, insuficiencia-cardiaca-caso-4-019): adicionado comentário individual para cada alternativa, justificando por que está certa ou errada, com base na explicacao geral e nas referencias já existentes na questao. Conteúdo gerado diretamente por esta sessão de controle (Claude Code), sem uso do Google AI Studio, e validado antes da aplicação (correspondência entre indice do comentario e o campo correta da questao, proporcao de tamanho do comentario da alternativa correta em relacao aos das erradas, e ausencia de referencia posicional do tipo 'alternativa 2'/'respectivamente'). Nenhum fato clinico novo foi introduzido alem do ja respaldado pela questao. estadoEditorial mantido em \"pendente_revisao_conteudo\" (ja estava nesse estado antes desta edicao, nao alterado por ela).",
+      "questaoId": "insuficiencia-cardiaca-caso-4-019",
+      "usoDeIA": "geracao_de_conteudo_editorial_direta_por_sessao_de_controle_pendente_validacao_humana",
+      "responsavel": "Vinicius Kato"
+    },
+    {
+      "data": "2026-09-05",
+      "tipo": "melhoria_item",
+      "camposAlterados": [
+        "explicacaoPorAlternativa"
+      ],
+      "motivo": "Lote de explicação por alternativa (Insuficiência Cardíaca, 40 questões no total, lote 1/2, 20 questões, insuficiencia-cardiaca-caso-4-020): adicionado comentário individual para cada alternativa, justificando por que está certa ou errada, com base na explicacao geral e nas referencias já existentes na questao. Conteúdo gerado diretamente por esta sessão de controle (Claude Code), sem uso do Google AI Studio, e validado antes da aplicação (correspondência entre indice do comentario e o campo correta da questao, proporcao de tamanho do comentario da alternativa correta em relacao aos das erradas, e ausencia de referencia posicional do tipo 'alternativa 2'/'respectivamente'). Nenhum fato clinico novo foi introduzido alem do ja respaldado pela questao. estadoEditorial mantido em \"pendente_revisao_conteudo\" (ja estava nesse estado antes desta edicao, nao alterado por ela).",
+      "questaoId": "insuficiencia-cardiaca-caso-4-020",
+      "usoDeIA": "geracao_de_conteudo_editorial_direta_por_sessao_de_controle_pendente_validacao_humana",
+      "responsavel": "Vinicius Kato"
     }
   ],
   "updatedAt": "2026-08-31",
