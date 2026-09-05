@@ -27540,7 +27540,34 @@
         "testeDeOcultacao": null,
         "unicaMelhorResposta": null,
         "equidadeRevisada": null
-      }
+      },
+      "explicacaoPorAlternativa": [
+        {
+          "indice": 0,
+          "correta": true,
+          "comentario": "Corresponde exatamente à definição do Grau I na tabela: tumor benigno, possivelmente curável por ressecção neurocirúrgica, não infiltrativo e de crescimento lento, com exemplos como astrocitoma pilocítico e craniofaringioma."
+        },
+        {
+          "indice": 1,
+          "correta": false,
+          "comentario": "Descreve o Grau III, não o Grau I: a tabela atribui malignidade, infiltração e tendência à recorrência como tumor de grau superior especificamente aos tumores 'anaplásicos' de Grau III."
+        },
+        {
+          "indice": 2,
+          "correta": false,
+          "comentario": "Descreve o Grau IV: crescimento rápido, ampla infiltração e propensão a necrose extensa são características atribuídas pela tabela aos tumores mais agressivos, como o glioblastoma multiforme."
+        },
+        {
+          "indice": 3,
+          "correta": false,
+          "comentario": "Descreve o Grau II: infiltração leve, crescimento relativamente lento e potencial de recorrência como grau superior são as características atribuídas ao astrocitoma 'difuso' e ao oligodendroglioma puro."
+        },
+        {
+          "indice": 4,
+          "correta": false,
+          "comentario": "Descreve achados histológicos do Grau IV: necrose e proliferação microvascular são citadas na tabela como achados definidores dos tumores mais malignos, não do Grau I."
+        }
+      ]
     },
     {
       "id": "tumores-snc-25",
@@ -27623,7 +27650,34 @@
         "testeDeOcultacao": null,
         "unicaMelhorResposta": null,
         "equidadeRevisada": null
-      }
+      },
+      "explicacaoPorAlternativa": [
+        {
+          "indice": 0,
+          "correta": false,
+          "comentario": "Cita exemplos de Grau I, não de Grau IV: astrocitoma pilocítico e craniofaringioma constam na tabela como tumores benignos de baixo grau, e não entre os exemplos de Grau IV."
+        },
+        {
+          "indice": 1,
+          "correta": false,
+          "comentario": "Cita exemplos de Grau II: astrocitoma 'difuso' e oligodendroglioma puro são listados na tabela como tumores de crescimento relativamente lento, categoria distinta do Grau IV."
+        },
+        {
+          "indice": 2,
+          "correta": false,
+          "comentario": "Cita exemplos de Grau III: astrocitoma anaplásico e ependimoma anaplásico são os tumores malignos infiltrativos listados nessa categoria intermediária, não no Grau IV."
+        },
+        {
+          "indice": 3,
+          "correta": true,
+          "comentario": "Reproduz exatamente os exemplos de Grau IV listados na tabela: glioblastoma multiforme, pineoblastoma, meduloblastoma e ependimoblastoma, tumores de crescimento rápido e propensão a necrose."
+        },
+        {
+          "indice": 4,
+          "correta": false,
+          "comentario": "Cita exemplos de Grau I: gangliocitoma e ganglioglioma são tumores benignos de crescimento lento listados nessa categoria, não entre os exemplos de Grau IV."
+        }
+      ]
     },
     {
       "id": "tumores-snc-26",
@@ -27706,7 +27760,34 @@
         "testeDeOcultacao": null,
         "unicaMelhorResposta": null,
         "equidadeRevisada": null
-      }
+      },
+      "explicacaoPorAlternativa": [
+        {
+          "indice": 0,
+          "correta": false,
+          "comentario": "O Grau I reúne astrocitoma pilocítico, craniofaringioma, gangliocitoma e ganglioglioma — não inclui o oligodendroglioma puro, que pertence a outra categoria da tabela."
+        },
+        {
+          "indice": 1,
+          "correta": true,
+          "comentario": "O oligodendroglioma puro consta explicitamente como exemplo de Grau II na tabela, junto do astrocitoma 'difuso' e do pineocitoma, categoria de crescimento relativamente lento."
+        },
+        {
+          "indice": 2,
+          "correta": false,
+          "comentario": "O Grau III reúne os tumores 'anaplásicos', como astrocitoma anaplásico e ependimoma anaplásico — o oligodendroglioma puro não figura nessa categoria."
+        },
+        {
+          "indice": 3,
+          "correta": false,
+          "comentario": "O Grau IV reúne glioblastoma multiforme, pineoblastoma, meduloblastoma e ependimoblastoma — o oligodendroglioma puro não consta entre esses exemplos mais agressivos."
+        },
+        {
+          "indice": 4,
+          "correta": false,
+          "comentario": "O oligodendroglioma puro consta explicitamente na tabela, como exemplo de Grau II, contrariando a afirmação de que ele estaria ausente da classificação."
+        }
+      ]
     },
     {
       "id": "tumores-snc-27",
@@ -27789,7 +27870,34 @@
         "testeDeOcultacao": null,
         "unicaMelhorResposta": null,
         "equidadeRevisada": null
-      }
+      },
+      "explicacaoPorAlternativa": [
+        {
+          "indice": 0,
+          "correta": true,
+          "comentario": "Reproduz fielmente a definição da tabela: o Grau III é maligno e infiltrativo, com tendência a recorrer como tumor de grau superior, como nos astrocitomas e ependimomas anaplásicos."
+        },
+        {
+          "indice": 1,
+          "correta": false,
+          "comentario": "Inverte a definição do Grau I, que a tabela descreve como não infiltrativo e de crescimento lento, características opostas às atribuídas a essa alternativa."
+        },
+        {
+          "indice": 2,
+          "correta": false,
+          "comentario": "Contraria a tabela, que atribui ao Grau II potencial de recorrência como tumor de grau superior, e não ausência de risco de recorrência."
+        },
+        {
+          "indice": 3,
+          "correta": false,
+          "comentario": "Inverte a definição do Grau IV, que a tabela descreve com crescimento rápido e propensão à necrose extensa, não crescimento lento e baixa propensão à necrose."
+        },
+        {
+          "indice": 4,
+          "correta": false,
+          "comentario": "Contraria a tabela, que descreve o Grau I como 'possivelmente curável através de neurocirurgia', não como incurável em qualquer caso."
+        }
+      ]
     },
     {
       "id": "tumores-snc-28",
@@ -27872,7 +27980,34 @@
         "testeDeOcultacao": null,
         "unicaMelhorResposta": null,
         "equidadeRevisada": null
-      }
+      },
+      "explicacaoPorAlternativa": [
+        {
+          "indice": 0,
+          "correta": false,
+          "comentario": "Atribui Grau 2 e sobrevida inferior a 50%, quando o material classifica o astrocitoma pilocítico como Grau 1, com sobrevida em 10 anos muito superior a esse valor."
+        },
+        {
+          "indice": 1,
+          "correta": true,
+          "comentario": "Reproduz a classificação e o prognóstico descritos no material: Grau 1 pela WHO, com sobrevida em 10 anos superior a 95% após remoção cirúrgica completa."
+        },
+        {
+          "indice": 2,
+          "correta": false,
+          "comentario": "Atribui Grau 3 ao tumor, quando o material classifica explicitamente o astrocitoma pilocítico como Grau 1, de comportamento benigno."
+        },
+        {
+          "indice": 3,
+          "correta": false,
+          "comentario": "Atribui Grau 4 e radioterapia crânio-espinal obrigatória, tratamento descrito no material para o meduloblastoma, não para o astrocitoma pilocítico, que é Grau 1."
+        },
+        {
+          "indice": 4,
+          "correta": false,
+          "comentario": "Mantém corretamente o Grau 1, mas atribui prognóstico ruim, contrariando a sobrevida em 10 anos superior a 95% descrita no material após ressecção completa."
+        }
+      ]
     },
     {
       "id": "tumores-snc-29",
@@ -27955,7 +28090,34 @@
         "testeDeOcultacao": null,
         "unicaMelhorResposta": null,
         "equidadeRevisada": null
-      }
+      },
+      "explicacaoPorAlternativa": [
+        {
+          "indice": 0,
+          "correta": true,
+          "comentario": "Reproduz as localizações adicionais citadas no material: vias ópticas, associadas à neurofibromatose tipo 1, e hipotálamo, além do hemisfério cerebelar mais comum em crianças."
+        },
+        {
+          "indice": 1,
+          "correta": false,
+          "comentario": "Atribui localização em lobos frontal e temporal sem associação genética, sítios e observação não descritos no material para o astrocitoma pilocítico."
+        },
+        {
+          "indice": 2,
+          "correta": false,
+          "comentario": "Restringe a localização à medula espinal exclusivamente, ignorando as localizações cerebelar, das vias ópticas e do hipotálamo citadas no material."
+        },
+        {
+          "indice": 3,
+          "correta": false,
+          "comentario": "Atribui ângulo pontocerebelar e neurofibromatose tipo 2, associação que o material faz ao schwannoma vestibular, não ao astrocitoma pilocítico."
+        },
+        {
+          "indice": 4,
+          "correta": false,
+          "comentario": "Atribui região selar e síndrome de Cushing, associação que o material faz aos PitNETs (tumores hipofisários funcionantes), não ao astrocitoma pilocítico."
+        }
+      ]
     },
     {
       "id": "tumores-snc-30",
@@ -28038,7 +28200,34 @@
         "testeDeOcultacao": null,
         "unicaMelhorResposta": null,
         "equidadeRevisada": null
-      }
+      },
+      "explicacaoPorAlternativa": [
+        {
+          "indice": 0,
+          "correta": true,
+          "comentario": "Descreve o achado histológico clássico citado no material: padrão bifásico compacto e frouxo, com células pilocíticas e fibras de Rosenthal."
+        },
+        {
+          "indice": 1,
+          "correta": false,
+          "comentario": "Descreve o padrão Antoni A/Antoni B com corpos de Verocay, achado histológico atribuído no material ao schwannoma, não ao astrocitoma pilocítico."
+        },
+        {
+          "indice": 2,
+          "correta": false,
+          "comentario": "Descreve o halo em 'ovo frito' e vasos em 'tela de galinheiro', achados histológicos atribuídos no material ao oligodendroglioma, não ao astrocitoma pilocítico."
+        },
+        {
+          "indice": 3,
+          "correta": false,
+          "comentario": "Descreve retículo estrelado e queratina úmida, achados histológicos atribuídos no material ao craniofaringioma adamantinomatoso, não ao astrocitoma pilocítico."
+        },
+        {
+          "indice": 4,
+          "correta": false,
+          "comentario": "Descreve proliferação microvascular e necrose em paliçada, achados histológicos atribuídos no material ao glioblastoma, tumor de grau muito mais alto que o astrocitoma pilocítico."
+        }
+      ]
     },
     {
       "id": "tumores-snc-31",
@@ -28140,7 +28329,34 @@
         "statusDireitos": "pendente_verificacao",
         "observacoes": "Uso educacional interno. A fotografia do slide não contém identificadores de paciente; a autoria/licença da imagem técnica incorporada ao slide não foi confirmada de forma independente.",
         "tipo": "imagem_clinica_real"
-      }
+      },
+      "explicacaoPorAlternativa": [
+        {
+          "indice": 0,
+          "correta": false,
+          "comentario": "O glioblastoma tem pico de incidência entre 55 e 85 anos e apresentação radiológica com necrose central e realce em anel, perfil incompatível com a lesão cística com nódulo mural descrita num menino de 10 anos."
+        },
+        {
+          "indice": 1,
+          "correta": true,
+          "comentario": "A lesão cística cerebelar com nódulo mural de realce exuberante numa criança é a apresentação neurorradiológica clássica do astrocitoma pilocítico de fossa posterior, tumor mais comum do hemisfério cerebelar na infância."
+        },
+        {
+          "indice": 2,
+          "correta": false,
+          "comentario": "O meningioma é extra-axial, mais comum em adultos e associado a base dural ampla e cauda dural, achados diferentes da lesão cística intra-axial com nódulo mural descrita no caso."
+        },
+        {
+          "indice": 3,
+          "correta": false,
+          "comentario": "O schwannoma vestibular origina-se do VIII par craniano no ângulo pontocerebelar e manifesta-se com perda auditiva e zumbido, sem o padrão cístico com nódulo mural cerebelar descrito."
+        },
+        {
+          "indice": 4,
+          "correta": false,
+          "comentario": "O meduloblastoma apresenta-se como massa sólida de linha média originada do teto do quarto ventrículo, e não como lesão cística lateral com nódulo mural."
+        }
+      ]
     },
     {
       "id": "tumores-snc-32",
@@ -28221,7 +28437,34 @@
         "testeDeOcultacao": null,
         "unicaMelhorResposta": null,
         "equidadeRevisada": null
-      }
+      },
+      "explicacaoPorAlternativa": [
+        {
+          "indice": 0,
+          "correta": true,
+          "comentario": "Reproduz a descrição do material: tumor infiltrativo que ocorre em pacientes jovens, localizado nos lobos frontal e temporal."
+        },
+        {
+          "indice": 1,
+          "correta": false,
+          "comentario": "Descreve o glioblastoma IDH-tipo selvagem, tumor mais maligno e agressivo do SNC em adultos com pico entre 55 e 85 anos, perfil distinto do astrocitoma IDH-mutante."
+        },
+        {
+          "indice": 2,
+          "correta": false,
+          "comentario": "Descreve o oligodendroglioma IDH-mutante, cujo achado histológico característico no material é o halo em 'ovo frito' com vasos em 'tela de galinheiro', não o astrocitoma IDH-mutante."
+        },
+        {
+          "indice": 3,
+          "correta": false,
+          "comentario": "Atribui a codeleção 1p/19q ao astrocitoma IDH-mutante, quando esse critério molecular é exigido no material especificamente para o diagnóstico de oligodendroglioma."
+        },
+        {
+          "indice": 4,
+          "correta": false,
+          "comentario": "Restringe o tumor à fossa posterior pediátrica, localização não descrita no material para o astrocitoma IDH-mutante, que acomete lobos frontal e temporal de adultos jovens."
+        }
+      ]
     },
     {
       "id": "tumores-snc-33",
@@ -28304,7 +28547,34 @@
         "testeDeOcultacao": null,
         "unicaMelhorResposta": null,
         "equidadeRevisada": null
-      }
+      },
+      "explicacaoPorAlternativa": [
+        {
+          "indice": 0,
+          "correta": false,
+          "comentario": "Descreve necrose central extensa com realce em anel, achado radiológico atribuído no material ao glioblastoma, não ao oligodendroglioma."
+        },
+        {
+          "indice": 1,
+          "correta": false,
+          "comentario": "Descreve fibras de Rosenthal e padrão bifásico, achados histológicos atribuídos no material ao astrocitoma pilocítico, não ao oligodendroglioma."
+        },
+        {
+          "indice": 2,
+          "correta": true,
+          "comentario": "Reproduz textualmente a descrição do material: células com halo em 'ovo frito' e vasos em 'tela de galinheiro', associadas a excelente prognóstico e resposta à terapia."
+        },
+        {
+          "indice": 3,
+          "correta": false,
+          "comentario": "Descreve corpos de Verocay em padrão Antoni A e Antoni B, achados histológicos atribuídos no material ao schwannoma, não ao oligodendroglioma."
+        },
+        {
+          "indice": 4,
+          "correta": false,
+          "comentario": "Descreve retículo estrelado, queratina úmida e cristais de colesterol, achados atribuídos no material ao craniofaringioma adamantinomatoso, não ao oligodendroglioma."
+        }
+      ]
     },
     {
       "id": "tumores-snc-34",
@@ -28389,7 +28659,34 @@
         "testeDeOcultacao": null,
         "unicaMelhorResposta": null,
         "equidadeRevisada": null
-      }
+      },
+      "explicacaoPorAlternativa": [
+        {
+          "indice": 0,
+          "correta": true,
+          "comentario": "Reproduz os achados adicionais listados no material para glioblastoma: proliferação microvascular, necrose com ou sem paliçada, mutação do promotor TERT e amplificação do gene EGFR."
+        },
+        {
+          "indice": 1,
+          "correta": false,
+          "comentario": "Descreve codeleção 1p/19q, retenção de ATRX e mutação de IDH1, critérios essenciais do oligodendroglioma no material, incompatíveis com o glioblastoma (IDH-tipo selvagem)."
+        },
+        {
+          "indice": 2,
+          "correta": false,
+          "comentario": "Descreve fibras de Rosenthal e padrão bifásico, achados histológicos do astrocitoma pilocítico no material, não critérios diagnósticos do glioblastoma."
+        },
+        {
+          "indice": 3,
+          "correta": false,
+          "comentario": "Descreve halo em 'ovo frito' e vasos em 'tela de galinheiro', achado histológico do oligodendroglioma no material, não critério adicional do glioblastoma."
+        },
+        {
+          "indice": 4,
+          "correta": false,
+          "comentario": "Descreve retículo estrelado, queratina úmida e cristais de colesterol, achados do craniofaringioma adamantinomatoso no material, não critérios do glioblastoma."
+        }
+      ]
     },
     {
       "id": "tumores-snc-35",
@@ -28474,7 +28771,34 @@
         "testeDeOcultacao": null,
         "unicaMelhorResposta": null,
         "equidadeRevisada": null
-      }
+      },
+      "explicacaoPorAlternativa": [
+        {
+          "indice": 0,
+          "correta": true,
+          "comentario": "Reproduz os critérios essenciais listados no material para o oligodendroglioma: tumor difusamente infiltrativo, mutação missense de IDH1 ou IDH2, e deleções combinadas em 1p e 19q."
+        },
+        {
+          "indice": 1,
+          "correta": false,
+          "comentario": "Descreve IDH-tipo selvagem, H3-tipo selvagem e necrose com paliçada, critérios essenciais do glioblastoma no material — exatamente o oposto do exigido para o oligodendroglioma (IDH-mutante)."
+        },
+        {
+          "indice": 2,
+          "correta": false,
+          "comentario": "Descreve amplificação do gene EGFR e alterações cromossômicas, critérios adicionais do glioblastoma no material, não critérios essenciais do oligodendroglioma."
+        },
+        {
+          "indice": 3,
+          "correta": false,
+          "comentario": "Descreve origem na bolsa de Rathke com epitélio escamoso, achados do craniofaringioma adamantinomatoso no material, sem relação com o oligodendroglioma."
+        },
+        {
+          "indice": 4,
+          "correta": false,
+          "comentario": "Descreve padrão Antoni A e Antoni B com corpos de Verocay, achados histológicos do schwannoma no material, não critérios diagnósticos do oligodendroglioma."
+        }
+      ]
     },
     {
       "id": "tumores-snc-36",
@@ -28559,7 +28883,34 @@
         "testeDeOcultacao": null,
         "unicaMelhorResposta": null,
         "equidadeRevisada": null
-      }
+      },
+      "explicacaoPorAlternativa": [
+        {
+          "indice": 0,
+          "correta": true,
+          "comentario": "Reproduz os percentuais exatos informados no material: mutação do promotor TERT em 72% dos casos e amplificação do gene EGFR em 35% dos casos de glioblastoma."
+        },
+        {
+          "indice": 1,
+          "correta": false,
+          "comentario": "Inverte os percentuais reais: o material atribui 72% (não 35%) à mutação do TERT e 35% (não 72%) à amplificação do EGFR."
+        },
+        {
+          "indice": 2,
+          "correta": false,
+          "comentario": "Utiliza percentuais de 90% e 10%, valores que não correspondem ao que o material informa para TERT (72%) e EGFR (35%)."
+        },
+        {
+          "indice": 3,
+          "correta": false,
+          "comentario": "Utiliza percentuais iguais de 50% para ambos os achados, quando o material informa valores distintos (72% para TERT e 35% para EGFR)."
+        },
+        {
+          "indice": 4,
+          "correta": false,
+          "comentario": "Utiliza os valores 14% e 62%, que no material correspondem à frequência do glioblastoma entre os tumores primários e à idade média de apresentação em anos, não aos percentuais de TERT e EGFR."
+        }
+      ]
     },
     {
       "id": "tumores-snc-37",
@@ -28644,7 +28995,34 @@
         "testeDeOcultacao": null,
         "unicaMelhorResposta": null,
         "equidadeRevisada": null
-      }
+      },
+      "explicacaoPorAlternativa": [
+        {
+          "indice": 0,
+          "correta": false,
+          "comentario": "O meduloblastoma é típico da primeira década de vida, faixa etária incompatível com a paciente de 38 anos descrita no caso."
+        },
+        {
+          "indice": 1,
+          "correta": true,
+          "comentario": "Convulsão de início recente é sinal de alarme para tumor cerebral, e o astrocitoma IDH-mutante é descrito como infiltrativo e típico de jovens nos lobos frontal e temporal — hipótese coerente com o quadro."
+        },
+        {
+          "indice": 2,
+          "correta": false,
+          "comentario": "O craniofaringioma papilar não é associado a crise convulsiva no material, sendo mais comum em adultos mas sem esse padrão de apresentação clínica."
+        },
+        {
+          "indice": 3,
+          "correta": false,
+          "comentario": "O schwannoma vestibular manifesta-se classicamente com perda auditiva, zumbido e desequilíbrio, não com crise convulsiva, tornando essa hipótese incoerente com o caso."
+        },
+        {
+          "indice": 4,
+          "correta": false,
+          "comentario": "Os tumores do plexo coróide têm idade média de apresentação de 20 anos e não são associados a crise convulsiva no material, tornando essa hipótese pouco coerente com o quadro."
+        }
+      ]
     },
     {
       "id": "tumores-snc-38",
@@ -28725,7 +29103,34 @@
         "testeDeOcultacao": null,
         "unicaMelhorResposta": null,
         "equidadeRevisada": null
-      }
+      },
+      "explicacaoPorAlternativa": [
+        {
+          "indice": 0,
+          "correta": true,
+          "comentario": "Reproduz corretamente o critério essencial do material: o glioblastoma exige IDH-tipo selvagem e H3-tipo selvagem para o diagnóstico."
+        },
+        {
+          "indice": 1,
+          "correta": false,
+          "comentario": "Atribui a codeleção 1p/19q ao glioblastoma, quando o material a lista como critério essencial do oligodendroglioma, tumor de perfil molecular oposto (IDH-mutante)."
+        },
+        {
+          "indice": 2,
+          "correta": false,
+          "comentario": "Atribui a retenção de ATRX ao glioblastoma, quando o material a descreve como achado desejável do oligodendroglioma, não do glioblastoma."
+        },
+        {
+          "indice": 3,
+          "correta": false,
+          "comentario": "Afirma que a mutação do TERT é exclusiva do oligodendroglioma, quando o material a cita também como critério adicional do glioblastoma, presente em 72% dos casos."
+        },
+        {
+          "indice": 4,
+          "correta": false,
+          "comentario": "Atribui proliferação microvascular e necrose como critérios essenciais do oligodendroglioma, quando o material os lista como achados do glioblastoma, não do oligodendroglioma."
+        }
+      ]
     },
     {
       "id": "tumores-snc-39",
@@ -28806,7 +29211,34 @@
         "testeDeOcultacao": null,
         "unicaMelhorResposta": null,
         "equidadeRevisada": null
-      }
+      },
+      "explicacaoPorAlternativa": [
+        {
+          "indice": 0,
+          "correta": true,
+          "comentario": "Reproduz a definição do regime de Stupp no material: radioterapia e quimioterapia concomitantes seguidas de fase adjuvante, iniciadas em até seis semanas após o diagnóstico."
+        },
+        {
+          "indice": 1,
+          "correta": false,
+          "comentario": "Descreve apenas radioterapia isolada, omitindo a quimioterapia concomitante e adjuvante que compõe o regime de Stupp segundo o material."
+        },
+        {
+          "indice": 2,
+          "correta": false,
+          "comentario": "Descreve apenas quimioterapia isolada com temozolomida, omitindo a radioterapia concomitante que compõe o regime de Stupp segundo o material."
+        },
+        {
+          "indice": 3,
+          "correta": false,
+          "comentario": "Propõe vigilância ativa sem tratamento imediato, conduta reservada no material a tumores benignos e estáveis, incompatível com gliomas de alto grau recém-diagnosticados."
+        },
+        {
+          "indice": 4,
+          "correta": false,
+          "comentario": "Propõe radiocirurgia estereotáxica exclusiva, modalidade não descrita no material como componente do regime de Stupp para gliomas de alto grau."
+        }
+      ]
     },
     {
       "id": "tumores-snc-40",
@@ -28891,7 +29323,34 @@
         "testeDeOcultacao": null,
         "unicaMelhorResposta": null,
         "equidadeRevisada": null
-      }
+      },
+      "explicacaoPorAlternativa": [
+        {
+          "indice": 0,
+          "correta": false,
+          "comentario": "Contraria os dados do material, que mostram sobrevida média diferente entre os grupos: 23,4 meses nos metilados contra 12,6 meses nos não metilados."
+        },
+        {
+          "indice": 1,
+          "correta": true,
+          "comentario": "Reproduz os dados de sobrevida do material: pacientes com MGMT metilado tiveram sobrevida média de 23,4 meses, superior aos 12,6 meses observados no grupo não metilado."
+        },
+        {
+          "indice": 2,
+          "correta": false,
+          "comentario": "Inverte a lógica descrita no material: é a MGMT intacta (não metilada) que repara o dano do DNA e reduz a eficácia da temozolomida, não o contrário."
+        },
+        {
+          "indice": 3,
+          "correta": false,
+          "comentario": "Não corresponde a nenhuma orientação do material sobre o status de MGMT, que não indica radioterapia isolada em função da metilação."
+        },
+        {
+          "indice": 4,
+          "correta": false,
+          "comentario": "Não corresponde a nenhuma orientação do material, que associa a metilação do MGMT a melhor resposta ao regime de Stupp, não a contraindicação."
+        }
+      ]
     },
     {
       "id": "tumores-snc-41",
@@ -28974,7 +29433,34 @@
         "testeDeOcultacao": null,
         "unicaMelhorResposta": null,
         "equidadeRevisada": null
-      }
+      },
+      "explicacaoPorAlternativa": [
+        {
+          "indice": 0,
+          "correta": true,
+          "comentario": "Reproduz o esquema descrito no material: radiação focal fracionada em 2 Gy por dia, cinco dias por semana, durante seis semanas, até dose total de 60 Gy."
+        },
+        {
+          "indice": 1,
+          "correta": false,
+          "comentario": "Descreve dose única de 60 Gy em técnica de radiocirurgia, esquema incompatível com o fracionamento diário ao longo de seis semanas descrito no material para o regime de Stupp."
+        },
+        {
+          "indice": 2,
+          "correta": false,
+          "comentario": "Descreve fracionamento de 1 Gy por dia ao longo de doze semanas, esquema com dose diária e duração diferentes das descritas no material (2 Gy/dia por seis semanas)."
+        },
+        {
+          "indice": 3,
+          "correta": false,
+          "comentario": "Atribui radioterapia crânio-espinal obrigatória ao regime de Stupp, tratamento que o material descreve para o meduloblastoma, não para gliomas de alto grau."
+        },
+        {
+          "indice": 4,
+          "correta": false,
+          "comentario": "Descreve dose total de 30 Gy em três semanas, valor e duração incompatíveis com os 60 Gy em seis semanas descritos no material."
+        }
+      ]
     },
     {
       "id": "tumores-snc-42",
@@ -29055,7 +29541,34 @@
         "testeDeOcultacao": null,
         "unicaMelhorResposta": null,
         "equidadeRevisada": null
-      }
+      },
+      "explicacaoPorAlternativa": [
+        {
+          "indice": 0,
+          "correta": true,
+          "comentario": "Reproduz a sequência descrita no material, do exterior para o interior: dura-máter, aracnoide com o espaço subaracnóideo, e pia-máter."
+        },
+        {
+          "indice": 1,
+          "correta": false,
+          "comentario": "Omite a camada aracnóidea, presente no material entre a dura-máter e a pia-máter como parte das três meninges."
+        },
+        {
+          "indice": 2,
+          "correta": false,
+          "comentario": "Substitui as meninges verdadeiras por periósteo e substância branca, estruturas que não fazem parte da sequência de camadas meníngeas descrita no material."
+        },
+        {
+          "indice": 3,
+          "correta": false,
+          "comentario": "Inverte a ordem das camadas e inclui substância cinzenta, que não é uma meninge, contrariando a sequência dura-máter/aracnoide/pia-máter descrita no material."
+        },
+        {
+          "indice": 4,
+          "correta": false,
+          "comentario": "Omite a dura-máter, camada mais externa das meninges descrita no material, restringindo a resposta apenas ao espaço subaracnóideo e à pia-máter."
+        }
+      ]
     },
     {
       "id": "tumores-snc-43",
@@ -29155,7 +29668,34 @@
         "statusDireitos": "pendente_verificacao",
         "observacoes": "Uso educacional interno. A fotografia do slide não contém identificadores de paciente; a autoria/licença da imagem técnica incorporada ao slide não foi confirmada de forma independente.",
         "tipo": "ilustracao_didatica_fotografada"
-      }
+      },
+      "explicacaoPorAlternativa": [
+        {
+          "indice": 0,
+          "correta": true,
+          "comentario": "Reproduz a função descrita no material: a granulação aracnóidea atravessa a dura-máter, conectando o espaço subaracnóideo ao seio venoso para permitir a absorção do líquor."
+        },
+        {
+          "indice": 1,
+          "correta": false,
+          "comentario": "Descreve a produção do líquor pelas células do plexo coróide, processo distinto da função de absorção atribuída à granulação aracnóidea no material."
+        },
+        {
+          "indice": 2,
+          "correta": false,
+          "comentario": "Contraria o material, que descreve a granulação aracnóidea como via de comunicação e absorção, não como estrutura que bloqueia a passagem entre os espaços."
+        },
+        {
+          "indice": 3,
+          "correta": false,
+          "comentario": "Restringe a granulação aracnóidea à medula espinal, quando o material a descreve numa relação intracraniana com o seio venoso, ilustrada na imagem."
+        },
+        {
+          "indice": 4,
+          "correta": false,
+          "comentario": "Nega qualquer relação anatômica com o seio venoso, contrariando a descrição do material de que a granulação se projeta diretamente nesse seio."
+        }
+      ]
     },
     {
       "id": "tumores-snc-44",
@@ -29239,7 +29779,34 @@
         "testeDeOcultacao": null,
         "unicaMelhorResposta": null,
         "equidadeRevisada": null
-      }
+      },
+      "explicacaoPorAlternativa": [
+        {
+          "indice": 0,
+          "correta": true,
+          "comentario": "Reproduz a descrição do material: o meningioma é o tumor primário intracraniano mais frequente, origina-se nas células da capa aracnoide e é Grau 1 da WHO em 90% dos casos."
+        },
+        {
+          "indice": 1,
+          "correta": false,
+          "comentario": "Atribui origem aos astrócitos do parênquima cerebral, célula de origem dos gliomas no material, não do meningioma, que se origina na capa aracnoide."
+        },
+        {
+          "indice": 2,
+          "correta": false,
+          "comentario": "Atribui origem à dura-máter com comportamento maligno e agressivo, quando o material descreve o meningioma como originado na capa aracnoide e geralmente benigno."
+        },
+        {
+          "indice": 3,
+          "correta": false,
+          "comentario": "Descreve um tumor embrionário maligno da primeira década, perfil que o material atribui ao meduloblastoma, não ao meningioma."
+        },
+        {
+          "indice": 4,
+          "correta": false,
+          "comentario": "Atribui origem às células de Schwann do VIII par craniano, célula de origem do schwannoma vestibular no material, não do meningioma."
+        }
+      ]
     },
     {
       "id": "tumores-snc-45",
@@ -29338,7 +29905,34 @@
         "statusDireitos": "pendente_verificacao",
         "observacoes": "Uso educacional interno. A fotografia do slide não contém identificadores de paciente; a autoria/licença da imagem técnica incorporada ao slide não foi confirmada de forma independente.",
         "tipo": "imagem_clinica_real"
-      }
+      },
+      "explicacaoPorAlternativa": [
+        {
+          "indice": 0,
+          "correta": true,
+          "comentario": "Reproduz os achados radiológicos típicos descritos no material para o meningioma: captação homogênea de contraste, base dural ampla e cauda dural."
+        },
+        {
+          "indice": 1,
+          "correta": false,
+          "comentario": "Descreve necrose central extensa com realce em anel, padrão radiológico atribuído no material ao glioblastoma, não ao meningioma."
+        },
+        {
+          "indice": 2,
+          "correta": false,
+          "comentario": "Descreve halo em 'ovo frito' e vasos em 'tela de galinheiro', achados histológicos do oligodendroglioma no material, não achados radiológicos do meningioma."
+        },
+        {
+          "indice": 3,
+          "correta": false,
+          "comentario": "Descreve padrão Antoni A e Antoni B, achado histológico do schwannoma no material, sem relação com os achados radiológicos do meningioma."
+        },
+        {
+          "indice": 4,
+          "correta": false,
+          "comentario": "Descreve conteúdo cístico em 'óleo de motor', achado atribuído no material ao craniofaringioma adamantinomatoso, não ao meningioma."
+        }
+      ]
     },
     {
       "id": "tumores-snc-46",
@@ -29420,7 +30014,34 @@
         "testeDeOcultacao": null,
         "unicaMelhorResposta": null,
         "equidadeRevisada": null
-      }
+      },
+      "explicacaoPorAlternativa": [
+        {
+          "indice": 0,
+          "correta": true,
+          "comentario": "Corresponde à definição do Grau I da Escala de Simpson no material: ressecção macroscópica completa do tumor, da dura-máter de inserção e do osso afetado, com a menor taxa de recidiva."
+        },
+        {
+          "indice": 1,
+          "correta": false,
+          "comentario": "Descreve o Grau II, que no material envolve apenas coagulação (sem ressecção) da dura-máter de inserção, procedimento diferente do descrito no caso."
+        },
+        {
+          "indice": 2,
+          "correta": false,
+          "comentario": "Descreve o Grau III, que no material não envolve ressecção nem coagulação da dura-máter, incompatível com a ressecção completa descrita no caso."
+        },
+        {
+          "indice": 3,
+          "correta": false,
+          "comentario": "Descreve o Grau IV, correspondente no material a ressecção subtotal ou parcial, incompatível com a ressecção macroscópica completa descrita no caso."
+        },
+        {
+          "indice": 4,
+          "correta": false,
+          "comentario": "Nega a aplicabilidade da Escala de Simpson, quando o cenário descrito (ressecção completa incluindo dura e osso) corresponde exatamente ao Grau I dessa escala no material."
+        }
+      ]
     },
     {
       "id": "tumores-snc-47",
@@ -29504,7 +30125,34 @@
         "testeDeOcultacao": null,
         "unicaMelhorResposta": null,
         "equidadeRevisada": null
-      }
+      },
+      "explicacaoPorAlternativa": [
+        {
+          "indice": 0,
+          "correta": true,
+          "comentario": "Reproduz a relação descrita no material: quanto mais completa a ressecção, menor a recidiva, sendo o Grau IV reservado a casos com envolvimento de vasos ou nervos nobres."
+        },
+        {
+          "indice": 1,
+          "correta": false,
+          "comentario": "Nega a gradação central da Escala de Simpson, que no material associa graus distintos a taxas de recidiva diferentes, e não a uma taxa estatisticamente igual entre eles."
+        },
+        {
+          "indice": 2,
+          "correta": false,
+          "comentario": "Inverte a relação descrita no material, que associa a menor taxa de recidiva ao Grau I (ressecção completa), não ao Grau IV (ressecção subtotal/parcial)."
+        },
+        {
+          "indice": 3,
+          "correta": false,
+          "comentario": "Inverte a indicação descrita no material: é o Grau IV, não o Grau I, que é reservado aos casos com envolvimento de vasos ou nervos nobres."
+        },
+        {
+          "indice": 4,
+          "correta": false,
+          "comentario": "Nega a relação entre a escala e a recidiva tumoral, contrariando o propósito central da Escala de Simpson descrito no material, que é justamente estratificar o risco de recidiva."
+        }
+      ]
     },
     {
       "id": "tumores-snc-48",
@@ -29605,7 +30253,34 @@
         "statusDireitos": "pendente_verificacao",
         "observacoes": "Uso educacional interno. A fotografia do slide não contém identificadores de paciente; a autoria/licença da imagem técnica incorporada ao slide não foi confirmada de forma independente.",
         "tipo": "imagem_clinica_real"
-      }
+      },
+      "explicacaoPorAlternativa": [
+        {
+          "indice": 0,
+          "correta": false,
+          "comentario": "O glioblastoma é intracerebral e infiltrativo, com necrose central e realce em anel, achados diferentes da lesão extra-axial com base dural e cauda dural descrita no caso."
+        },
+        {
+          "indice": 1,
+          "correta": true,
+          "comentario": "A lesão extra-axial parafalcina com base dural larga, captação homogênea e cauda dural é o quadro clássico do meningioma; a conduta indicada para lesões ressecáveis é a craniotomia com ressecção completa (Simpson I)."
+        },
+        {
+          "indice": 2,
+          "correta": false,
+          "comentario": "O schwannoma vestibular localiza-se no ângulo pontocerebelar, não na região parafalcina, e manifesta-se com perda auditiva e zumbido, não com crise convulsiva isolada."
+        },
+        {
+          "indice": 3,
+          "correta": false,
+          "comentario": "O material não descreve neoplasia pulmonar prévia compatível com metástase, e o padrão radiológico da lesão (base dural, cauda dural) é típico de meningioma, não de implante metastático."
+        },
+        {
+          "indice": 4,
+          "correta": false,
+          "comentario": "O astrocitoma pilocítico é intra-axial e tipicamente cerebelar em crianças, perfil incompatível com a lesão extra-axial parafalcina numa paciente adulta."
+        }
+      ]
     },
     {
       "id": "tumores-snc-49",
@@ -29687,7 +30362,34 @@
         "testeDeOcultacao": null,
         "unicaMelhorResposta": null,
         "equidadeRevisada": null
-      }
+      },
+      "explicacaoPorAlternativa": [
+        {
+          "indice": 0,
+          "correta": true,
+          "comentario": "Reproduz a classificação do material: o meningioma é um tumor extra-axial, originado nas células da capa aracnoide."
+        },
+        {
+          "indice": 1,
+          "correta": false,
+          "comentario": "Descreve o meningioma como lesão intra-axial infiltrativa, característica típica dos gliomas no material, e não do meningioma, que é extra-axial."
+        },
+        {
+          "indice": 2,
+          "correta": false,
+          "comentario": "Inverte o percentual descrito no material: o meningioma é Grau 1 da WHO em 90% dos casos, não em apenas 10%."
+        },
+        {
+          "indice": 3,
+          "correta": false,
+          "comentario": "Inverte a relação descrita na Escala de Simpson: é o Grau I, não o Grau IV, que está associado à menor taxa de recidiva."
+        },
+        {
+          "indice": 4,
+          "correta": false,
+          "comentario": "Atribui a origem à micróglia, célula não relacionada ao meningioma no material, que se origina nas células da capa aracnoide."
+        }
+      ]
     },
     {
       "id": "tumores-snc-50",
