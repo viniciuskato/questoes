@@ -14734,7 +14734,34 @@
         "testeDeOcultacao": true,
         "unicaMelhorResposta": true,
         "equidadeRevisada": true
-      }
+      },
+      "explicacaoPorAlternativa": [
+        {
+          "indice": 0,
+          "correta": true,
+          "comentario": "A vancomicina liga-se à extremidade D-Ala-D-Ala do precursor do peptideoglicano, impedindo etapas de polimerização e reticulação da parede celular."
+        },
+        {
+          "indice": 1,
+          "correta": false,
+          "comentario": "A PBP2a é o alvo de baixa afinidade que confere resistência à meticilina no MRSA, não o alvo da vancomicina, que age no precursor do peptideoglicano."
+        },
+        {
+          "indice": 2,
+          "correta": false,
+          "comentario": "A subunidade 30S do ribossomo é alvo de aminoglicosídeos e tetraciclinas, não da vancomicina, que atua na parede celular."
+        },
+        {
+          "indice": 3,
+          "correta": false,
+          "comentario": "A DNA girase é alvo das quinolonas, não da vancomicina, que atua bloqueando a síntese da parede celular."
+        },
+        {
+          "indice": 4,
+          "correta": false,
+          "comentario": "O lipopolissacarídeo de Gram-negativos é alvo das polimixinas, não da vancomicina, que sequer penetra a membrana externa desses microrganismos."
+        }
+      ]
     },
     {
       "id": "antimicrobianos-027",
@@ -14825,7 +14852,34 @@
         "testeDeOcultacao": true,
         "unicaMelhorResposta": true,
         "equidadeRevisada": true
-      }
+      },
+      "explicacaoPorAlternativa": [
+        {
+          "indice": 0,
+          "correta": false,
+          "comentario": "Bacilos Gram-negativos possuem peptideoglicano, protegido pela membrana externa — a ausência completa dessa estrutura não é o motivo real."
+        },
+        {
+          "indice": 1,
+          "correta": true,
+          "comentario": "A membrana externa dos Gram-negativos impede que a molécula volumosa da vancomicina alcance o peptideoglicano, tornando-a ineficaz contra esses microrganismos."
+        },
+        {
+          "indice": 2,
+          "correta": false,
+          "comentario": "O LPS não possui atividade enzimática hidrolítica sobre a vancomicina; ele é um componente estrutural que barra o acesso do fármaco."
+        },
+        {
+          "indice": 3,
+          "correta": false,
+          "comentario": "A dependência de transporte ativo associado a oxigênio caracteriza a captação de aminoglicosídeos, não o mecanismo de resistência à vancomicina."
+        },
+        {
+          "indice": 4,
+          "correta": false,
+          "comentario": "O alvo D-Ala-D-Ala do peptideoglicano existe em bactérias, não apenas em fungos; o problema é a barreira física da membrana externa."
+        }
+      ]
     },
     {
       "id": "antimicrobianos-028",
@@ -14916,7 +14970,34 @@
         "testeDeOcultacao": true,
         "unicaMelhorResposta": true,
         "equidadeRevisada": true
-      }
+      },
+      "explicacaoPorAlternativa": [
+        {
+          "indice": 0,
+          "correta": false,
+          "comentario": "A via intravenosa trata infecções sistêmicas, mas não gera concentração luminal suficiente para tratar C. difficile no cólon."
+        },
+        {
+          "indice": 1,
+          "correta": false,
+          "comentario": "Não existe formulação intramuscular de depósito de vancomicina utilizada para essa finalidade, nem geraria a exposição luminal necessária."
+        },
+        {
+          "indice": 2,
+          "correta": true,
+          "comentario": "A vancomicina oral tem baixa absorção sistêmica e permanece concentrada no lúmen intestinal, exatamente onde é preciso agir contra C. difficile."
+        },
+        {
+          "indice": 3,
+          "correta": false,
+          "comentario": "A via inalatória não é uma formulação padrão de vancomicina nem alcançaria o lúmen intestinal, sítio da infecção por C. difficile."
+        },
+        {
+          "indice": 4,
+          "correta": false,
+          "comentario": "A via sublingual não é uma formulação padrão de vancomicina e teria absorção variável, sem gerar concentração luminal necessária no cólon."
+        }
+      ]
     },
     {
       "id": "antimicrobianos-029",
@@ -15007,7 +15088,34 @@
         "testeDeOcultacao": true,
         "unicaMelhorResposta": true,
         "equidadeRevisada": true
-      }
+      },
+      "explicacaoPorAlternativa": [
+        {
+          "indice": 0,
+          "correta": false,
+          "comentario": "O quadro descrito, sem broncoespasmo ou hipotensão refratária, é típico de reação de infusão por histamina, não de anafilaxia mediada por IgE."
+        },
+        {
+          "indice": 1,
+          "correta": false,
+          "comentario": "A hemólise por deficiência de G6PD está associada a outros fármacos oxidantes, sem relação com a reação de infusão da vancomicina."
+        },
+        {
+          "indice": 2,
+          "correta": false,
+          "comentario": "O bloqueio da síntese de folato é mecanismo de antifolatos, sem relação com a reação de infusão observada com a vancomicina."
+        },
+        {
+          "indice": 3,
+          "correta": true,
+          "comentario": "A reação de infusão à vancomicina decorre de liberação não imunológica de histamina, ligada à velocidade de infusão, e melhora ao reduzi-la ou usar anti-histamínico."
+        },
+        {
+          "indice": 4,
+          "correta": false,
+          "comentario": "O acúmulo de serotonina caracteriza a síndrome serotoninérgica por interação medicamentosa, quadro diferente do descrito com a vancomicina."
+        }
+      ]
     },
     {
       "id": "antimicrobianos-030",
@@ -15098,7 +15206,34 @@
         "testeDeOcultacao": true,
         "unicaMelhorResposta": true,
         "equidadeRevisada": true
-      }
+      },
+      "explicacaoPorAlternativa": [
+        {
+          "indice": 0,
+          "correta": false,
+          "comentario": "Descreve a metilação do RNA ribossomal 23S, mecanismo de resistência a macrolídeos e lincosamidas, não o fenótipo VanA."
+        },
+        {
+          "indice": 1,
+          "correta": false,
+          "comentario": "Descreve mutação no gene gyrA da DNA girase, mecanismo de resistência a quinolonas, não o fenótipo VanA."
+        },
+        {
+          "indice": 2,
+          "correta": false,
+          "comentario": "Descreve a produção de PBP2a pelo gene mecA, mecanismo de resistência à meticilina no MRSA, não o fenótipo VanA."
+        },
+        {
+          "indice": 3,
+          "correta": false,
+          "comentario": "Descreve acetilação enzimática de aminoglicosídeo, mecanismo de resistência a essa classe, não o fenótipo VanA."
+        },
+        {
+          "indice": 4,
+          "correta": true,
+          "comentario": "O fenótipo VanA troca o terminal D-Ala-D-Ala por D-Ala-D-Lac no precursor do peptideoglicano, reduzindo a afinidade de vancomicina e teicoplanina."
+        }
+      ]
     },
     {
       "id": "antimicrobianos-031",
@@ -15189,7 +15324,34 @@
         "testeDeOcultacao": true,
         "unicaMelhorResposta": true,
         "equidadeRevisada": true
-      }
+      },
+      "explicacaoPorAlternativa": [
+        {
+          "indice": 0,
+          "correta": true,
+          "comentario": "A daptomicina se insere na membrana de bactérias Gram-positivas de modo dependente de cálcio, causando despolarização e efluxo iônico que leva à morte celular."
+        },
+        {
+          "indice": 1,
+          "correta": false,
+          "comentario": "A ligação ao terminal D-Ala-D-Ala do peptideoglicano é mecanismo dos glicopeptídeos (vancomicina), não da daptomicina, que age na membrana."
+        },
+        {
+          "indice": 2,
+          "correta": false,
+          "comentario": "O bloqueio da subunidade ribossomal 30S é mecanismo dos aminoglicosídeos, não da daptomicina."
+        },
+        {
+          "indice": 3,
+          "correta": false,
+          "comentario": "A inibição da DNA girase é mecanismo das quinolonas, não da daptomicina, que age despolarizando a membrana bacteriana."
+        },
+        {
+          "indice": 4,
+          "correta": false,
+          "comentario": "A competição com o PABA na síntese de folato é mecanismo das sulfonamidas, não da daptomicina."
+        }
+      ]
     },
     {
       "id": "antimicrobianos-032",
@@ -15280,7 +15442,34 @@
         "testeDeOcultacao": true,
         "unicaMelhorResposta": true,
         "equidadeRevisada": true
-      }
+      },
+      "explicacaoPorAlternativa": [
+        {
+          "indice": 0,
+          "correta": false,
+          "comentario": "O INR pode sofrer interferência analítica com a daptomicina, mas não é marcador de eficácia nem substitui a monitorização muscular indicada."
+        },
+        {
+          "indice": 1,
+          "correta": true,
+          "comentario": "A daptomicina pode causar miopatia com elevação de CPK, justificando medida basal e periódica desse marcador junto com atenção a sintomas musculares."
+        },
+        {
+          "indice": 2,
+          "correta": false,
+          "comentario": "A amilase não é marcador de monitorização relevante para a daptomicina, cuja toxicidade característica é muscular, não pancreática."
+        },
+        {
+          "indice": 3,
+          "correta": false,
+          "comentario": "A concentração urinária de folato não tem relação com a toxicidade da daptomicina, que é predominantemente muscular."
+        },
+        {
+          "indice": 4,
+          "correta": false,
+          "comentario": "O Teste D avalia resistência induzível à clindamicina em estafilococos, sem relação com a monitorização da daptomicina."
+        }
+      ]
     },
     {
       "id": "antimicrobianos-033",
@@ -15371,7 +15560,34 @@
         "testeDeOcultacao": true,
         "unicaMelhorResposta": true,
         "equidadeRevisada": true
-      }
+      },
+      "explicacaoPorAlternativa": [
+        {
+          "indice": 0,
+          "correta": false,
+          "comentario": "A ligação ao ergosterol da membrana fúngica é mecanismo de antifúngicos, não das polimixinas, que atuam em bactérias Gram-negativas."
+        },
+        {
+          "indice": 1,
+          "correta": false,
+          "comentario": "A PBP2a é o alvo de resistência à meticilina no MRSA, sem relação com o mecanismo das polimixinas."
+        },
+        {
+          "indice": 2,
+          "correta": true,
+          "comentario": "As polimixinas, catiônicas, deslocam cátions estabilizadores do LPS e desorganizam a membrana externa das bactérias Gram-negativas, causando sua morte."
+        },
+        {
+          "indice": 3,
+          "correta": false,
+          "comentario": "O ribossomo bacteriano na subunidade 50S é alvo de macrolídeos e lincosamidas, não das polimixinas."
+        },
+        {
+          "indice": 4,
+          "correta": false,
+          "comentario": "A via de síntese do ácido fólico é alvo de sulfonamidas e trimetoprima, não das polimixinas, cujo mecanismo é a desorganização da membrana externa."
+        }
+      ]
     },
     {
       "id": "antimicrobianos-034",
@@ -15462,7 +15678,34 @@
         "testeDeOcultacao": true,
         "unicaMelhorResposta": true,
         "equidadeRevisada": true
-      }
+      },
+      "explicacaoPorAlternativa": [
+        {
+          "indice": 0,
+          "correta": false,
+          "comentario": "Mielossupressão e síndrome serotoninérgica são toxicidades associadas à linezolida, não à combinação característica das polimixinas."
+        },
+        {
+          "indice": 1,
+          "correta": false,
+          "comentario": "Tendinopatia e disglicemia são toxicidades características das quinolonas, não das polimixinas sistêmicas."
+        },
+        {
+          "indice": 2,
+          "correta": false,
+          "comentario": "Esofagite e fotossensibilidade são toxicidades características das tetraciclinas, não das polimixinas sistêmicas."
+        },
+        {
+          "indice": 3,
+          "correta": true,
+          "comentario": "As polimixinas sistêmicas são classicamente associadas a nefrotoxicidade dose-dependente e neurotoxicidade, incluindo risco de bloqueio neuromuscular."
+        },
+        {
+          "indice": 4,
+          "correta": false,
+          "comentario": "Colite por C. difficile e prolongamento de QT são toxicidades associadas a outras classes, não à combinação característica das polimixinas."
+        }
+      ]
     },
     {
       "id": "antimicrobianos-035",
@@ -15552,7 +15795,34 @@
         "testeDeOcultacao": true,
         "unicaMelhorResposta": true,
         "equidadeRevisada": true
-      }
+      },
+      "explicacaoPorAlternativa": [
+        {
+          "indice": 0,
+          "correta": false,
+          "comentario": "Descreve ligação reversível à subunidade 50S, quando os aminoglicosídeos se ligam irreversivelmente à subunidade 30S, o que explica o efeito bactericida."
+        },
+        {
+          "indice": 1,
+          "correta": false,
+          "comentario": "Descreve ligação ao D-Ala-D-Ala do peptideoglicano, mecanismo dos glicopeptídeos, não dos aminoglicosídeos."
+        },
+        {
+          "indice": 2,
+          "correta": false,
+          "comentario": "Descreve inibição da transpeptidação na parede celular, mecanismo dos betalactâmicos, não dos aminoglicosídeos."
+        },
+        {
+          "indice": 3,
+          "correta": false,
+          "comentario": "Descreve inibição da DNA girase, mecanismo das quinolonas, não dos aminoglicosídeos, que atuam no ribossomo bacteriano."
+        },
+        {
+          "indice": 4,
+          "correta": true,
+          "comentario": "Os aminoglicosídeos ligam-se irreversivelmente à subunidade 30S, causando leitura errada do RNAm e proteínas anormais que danificam a membrana — daí o efeito bactericida."
+        }
+      ]
     },
     {
       "id": "antimicrobianos-036",
@@ -15642,7 +15912,34 @@
         "testeDeOcultacao": true,
         "unicaMelhorResposta": true,
         "equidadeRevisada": true
-      }
+      },
+      "explicacaoPorAlternativa": [
+        {
+          "indice": 0,
+          "correta": true,
+          "comentario": "A entrada dos aminoglicosídeos na célula bacteriana depende de transporte ativo associado a oxigênio e ao potencial de membrana, ausente em anaeróbios estritos."
+        },
+        {
+          "indice": 1,
+          "correta": false,
+          "comentario": "Anaeróbios estritos possuem ribossomos funcionais para síntese proteica; o problema é a falta de captação do fármaco, não a ausência do alvo."
+        },
+        {
+          "indice": 2,
+          "correta": false,
+          "comentario": "Não há enzima ferredoxina que inative aminoglicosídeos; a ferredoxina está relacionada à ativação de outros fármacos, como o metronidazol, em anaeróbios."
+        },
+        {
+          "indice": 3,
+          "correta": false,
+          "comentario": "A parede celular bacteriana não contém ergosterol, componente de membranas fúngicas; não descreve uma característica real dos anaeróbios."
+        },
+        {
+          "indice": 4,
+          "correta": false,
+          "comentario": "A ausência de folato não impede a ligação ao ribossomo 30S; o motivo real é a falta de captação ativa dependente de oxigênio."
+        }
+      ]
     },
     {
       "id": "antimicrobianos-037",
@@ -15733,7 +16030,34 @@
         "testeDeOcultacao": true,
         "unicaMelhorResposta": true,
         "equidadeRevisada": true
-      }
+      },
+      "explicacaoPorAlternativa": [
+        {
+          "indice": 0,
+          "correta": false,
+          "comentario": "Betalactâmico e aminoglicosídeo não atuam na mesma PBP; o sinergismo decorre de mecanismos complementares em alvos diferentes."
+        },
+        {
+          "indice": 1,
+          "correta": true,
+          "comentario": "A lesão da parede celular causada pelo betalactâmico aumenta a permeabilidade e facilita a entrada do aminoglicosídeo até seu alvo ribossomal, produzindo sinergismo."
+        },
+        {
+          "indice": 2,
+          "correta": false,
+          "comentario": "O aminoglicosídeo não inibe betalactamases; o sinergismo decorre de facilitação de entrada pela lesão de parede, não de proteção enzimática."
+        },
+        {
+          "indice": 3,
+          "correta": false,
+          "comentario": "O betalactâmico não impede a nefrotoxicidade do aminoglicosídeo; os dois mecanismos de toxicidade permanecem independentes."
+        },
+        {
+          "indice": 4,
+          "correta": false,
+          "comentario": "A combinação não torna a entrada do aminoglicosídeo independente de oxigênio; ela continua dependente de energia, apenas facilitada pela lesão de parede."
+        }
+      ]
     },
     {
       "id": "antimicrobianos-038",
@@ -15823,7 +16147,34 @@
         "testeDeOcultacao": true,
         "unicaMelhorResposta": true,
         "equidadeRevisada": true
-      }
+      },
+      "explicacaoPorAlternativa": [
+        {
+          "indice": 0,
+          "correta": false,
+          "comentario": "Inverte o padrão real: a nefrotoxicidade existe e costuma ser reversível, enquanto a ototoxicidade coclear é que pode ser irreversível."
+        },
+        {
+          "indice": 1,
+          "correta": false,
+          "comentario": "Restringe a toxicidade à hepatotoxicidade idiossincrásica, quando as toxicidades mais relevantes dos aminoglicosídeos são renal, coclear e vestibular."
+        },
+        {
+          "indice": 2,
+          "correta": true,
+          "comentario": "A nefrotoxicidade dos aminoglicosídeos é frequentemente reversível após suspensão, enquanto a ototoxicidade coclear ou vestibular pode ser permanente."
+        },
+        {
+          "indice": 3,
+          "correta": false,
+          "comentario": "A mielossupressão progressiva após uso prolongado é toxicidade característica da linezolida, não um padrão diferenciador dos aminoglicosídeos."
+        },
+        {
+          "indice": 4,
+          "correta": false,
+          "comentario": "A ruptura espontânea de tendão é toxicidade característica das quinolonas, não dos aminoglicosídeos."
+        }
+      ]
     },
     {
       "id": "antimicrobianos-039",
@@ -15913,7 +16264,34 @@
         "testeDeOcultacao": true,
         "unicaMelhorResposta": true,
         "equidadeRevisada": true
-      }
+      },
+      "explicacaoPorAlternativa": [
+        {
+          "indice": 0,
+          "correta": false,
+          "comentario": "A troca D-Ala-D-Ala por D-Ala-D-Lac é o mecanismo VanA de resistência a glicopeptídeos, não a causa frequente de resistência a aminoglicosídeos."
+        },
+        {
+          "indice": 1,
+          "correta": false,
+          "comentario": "A produção de PBP2a é o mecanismo de resistência à meticilina no MRSA, não a causa frequente de resistência a aminoglicosídeos."
+        },
+        {
+          "indice": 2,
+          "correta": false,
+          "comentario": "A mutação estrutural na DHFR é mecanismo de resistência a antifolatos, não a causa frequente de resistência a aminoglicosídeos."
+        },
+        {
+          "indice": 3,
+          "correta": true,
+          "comentario": "Enzimas bacterianas que acetilam, adenilam ou fosforilam o aminoglicosídeo (AAC, ANT, APH) reduzem sua ligação/entrada e são causa frequente de resistência adquirida."
+        },
+        {
+          "indice": 4,
+          "correta": false,
+          "comentario": "A perda da síntese de ergosterol é mecanismo de resistência antifúngica, sem relação com resistência bacteriana a aminoglicosídeos."
+        }
+      ]
     },
     {
       "id": "antimicrobianos-040",
@@ -16005,7 +16383,34 @@
         "testeDeOcultacao": true,
         "unicaMelhorResposta": true,
         "equidadeRevisada": true
-      }
+      },
+      "explicacaoPorAlternativa": [
+        {
+          "indice": 0,
+          "correta": false,
+          "comentario": "Descreve o bloqueio da entrada do aminoacil-tRNA no sítio A da 30S, mecanismo das tetraciclinas, não dos macrolídeos."
+        },
+        {
+          "indice": 1,
+          "correta": false,
+          "comentario": "Descreve o bloqueio da formação do complexo de iniciação 70S, mecanismo das oxazolidinonas, não dos macrolídeos."
+        },
+        {
+          "indice": 2,
+          "correta": false,
+          "comentario": "Descreve a inibição da DNA girase, mecanismo das quinolonas, não dos macrolídeos."
+        },
+        {
+          "indice": 3,
+          "correta": false,
+          "comentario": "Descreve a reticulação do peptideoglicano, mecanismo dos betalactâmicos, não dos macrolídeos, que atuam na síntese proteica."
+        },
+        {
+          "indice": 4,
+          "correta": true,
+          "comentario": "Os macrolídeos ligam-se ao RNA 23S da subunidade ribossomal 50S e bloqueiam a translocação, interrompendo o alongamento da cadeia proteica."
+        }
+      ]
     },
     {
       "id": "antimicrobianos-041",
@@ -16097,7 +16502,34 @@
         "testeDeOcultacao": true,
         "unicaMelhorResposta": true,
         "equidadeRevisada": true
-      }
+      },
+      "explicacaoPorAlternativa": [
+        {
+          "indice": 0,
+          "correta": true,
+          "comentario": "A azitromicina produz menos interações via CYP3A4 que eritromicina e claritromicina, embora exija atenção a outros riscos, como QT."
+        },
+        {
+          "indice": 1,
+          "correta": false,
+          "comentario": "A claritromicina é uma inibidora relevante do CYP3A4, ao contrário da alternativa correta, de menor interação por essa via."
+        },
+        {
+          "indice": 2,
+          "correta": false,
+          "comentario": "A eritromicina é uma das macrolídeos com maior inibição do CYP3A4, associada a numerosas interações medicamentosas."
+        },
+        {
+          "indice": 3,
+          "correta": false,
+          "comentario": "A troleandomicina também é uma inibidora relevante do CYP3A4 entre os macrolídeos, não a de menor interação."
+        },
+        {
+          "indice": 4,
+          "correta": false,
+          "comentario": "Os macrolídeos não inibem o CYP3A4 de forma equivalente — há diferenças clinicamente relevantes entre eles."
+        }
+      ]
     },
     {
       "id": "antimicrobianos-042",
@@ -16191,7 +16623,34 @@
         "testeDeOcultacao": true,
         "unicaMelhorResposta": true,
         "equidadeRevisada": true
-      }
+      },
+      "explicacaoPorAlternativa": [
+        {
+          "indice": 0,
+          "correta": false,
+          "comentario": "Descreve a hidrólise enzimática do anel betalactâmico por serino-betalactamases, mecanismo de resistência a betalactâmicos, não ao gene erm."
+        },
+        {
+          "indice": 1,
+          "correta": true,
+          "comentario": "O gene erm codifica uma metilase que modifica o RNA ribossomal 23S, conferindo resistência cruzada a macrolídeos, lincosamidas e estreptograminas B (MLSB)."
+        },
+        {
+          "indice": 2,
+          "correta": false,
+          "comentario": "Descreve a substituição do terminal D-Ala-D-Lac no peptideoglicano, mecanismo de resistência a glicopeptídeos, não ao gene erm."
+        },
+        {
+          "indice": 3,
+          "correta": false,
+          "comentario": "Descreve a proteção plasmidial da DNA girase mediada por proteínas Qnr, mecanismo de resistência a quinolonas, não ao gene erm."
+        },
+        {
+          "indice": 4,
+          "correta": false,
+          "comentario": "Descreve perda de porina específica para carbapenêmicos, mecanismo de resistência a essa classe, não ao gene erm."
+        }
+      ]
     },
     {
       "id": "antimicrobianos-043",
@@ -16285,7 +16744,34 @@
         "testeDeOcultacao": true,
         "unicaMelhorResposta": true,
         "equidadeRevisada": true
-      }
+      },
+      "explicacaoPorAlternativa": [
+        {
+          "indice": 0,
+          "correta": false,
+          "comentario": "O VRE isolado em hemoculturas exige testes de sensibilidade específicos para glicopeptídeos, sem relação com o Teste D, voltado a MLSB induzível."
+        },
+        {
+          "indice": 1,
+          "correta": false,
+          "comentario": "Pseudomonas sensível a ciprofloxacino em urina de rotina não é o cenário do Teste D, indicado ao padrão eritromicina-resistente/clindamicina-sensível em estafilococos."
+        },
+        {
+          "indice": 2,
+          "correta": true,
+          "comentario": "O isolado estafilocócico resistente à eritromicina mas aparentemente sensível à clindamicina pode esconder resistência induzível MLSB, cenário clássico que exige o Teste D."
+        },
+        {
+          "indice": 3,
+          "correta": false,
+          "comentario": "O pneumococo sensível à penicilina em líquor não é o cenário do Teste D, específico do padrão estafilocócico de resistência induzível."
+        },
+        {
+          "indice": 4,
+          "correta": false,
+          "comentario": "A E. coli produtora de ESBL exige testes específicos para betalactamases, sem relação com o Teste D."
+        }
+      ]
     },
     {
       "id": "antimicrobianos-044",
@@ -16377,7 +16863,34 @@
         "testeDeOcultacao": true,
         "unicaMelhorResposta": true,
         "equidadeRevisada": true
-      }
+      },
+      "explicacaoPorAlternativa": [
+        {
+          "indice": 0,
+          "correta": false,
+          "comentario": "A clindamicina não amplia a cobertura para Pseudomonas resistente; seu papel é reduzir a produção de toxinas do estreptococo."
+        },
+        {
+          "indice": 1,
+          "correta": false,
+          "comentario": "A clindamicina não é inibidora de betalactamases; seu benefício vem da redução da síntese de exotoxinas, não de proteção enzimática."
+        },
+        {
+          "indice": 2,
+          "correta": false,
+          "comentario": "A clindamicina não neutraliza diretamente endotoxina circulante; ela age reduzindo a síntese de exotoxinas pelo próprio microrganismo."
+        },
+        {
+          "indice": 3,
+          "correta": true,
+          "comentario": "Ao bloquear o 50S, a clindamicina reduz a produção de toxinas e proteína M, mantendo eficácia em alta carga bacteriana e fase estacionária."
+        },
+        {
+          "indice": 4,
+          "correta": false,
+          "comentario": "A clindamicina não aumenta a eliminação renal da penicilina; seu papel é reduzir a produção de toxinas bacterianas, não farmacocinético."
+        }
+      ]
     },
     {
       "id": "antimicrobianos-045",
@@ -16469,7 +16982,34 @@
         "testeDeOcultacao": true,
         "unicaMelhorResposta": true,
         "equidadeRevisada": true
-      }
+      },
+      "explicacaoPorAlternativa": [
+        {
+          "indice": 0,
+          "correta": false,
+          "comentario": "A cristalúria por sulfona é toxicidade associada a sulfonamidas, não à clindamicina."
+        },
+        {
+          "indice": 1,
+          "correta": false,
+          "comentario": "A neuropatia óptica por toxicidade mitocondrial é toxicidade associada ao uso prolongado de linezolida, não à clindamicina."
+        },
+        {
+          "indice": 2,
+          "correta": false,
+          "comentario": "A ruptura de tendão por toxicidade em colágeno é toxicidade associada às quinolonas, não à clindamicina."
+        },
+        {
+          "indice": 3,
+          "correta": false,
+          "comentario": "A síndrome do homem vermelho é reação de infusão associada à vancomicina, não à clindamicina."
+        },
+        {
+          "indice": 4,
+          "correta": true,
+          "comentario": "A clindamicina altera intensamente a microbiota intestinal e é um clássico fator de risco para colite por Clostridioides difficile."
+        }
+      ]
     },
     {
       "id": "antimicrobianos-046",
@@ -16559,7 +17099,34 @@
         "testeDeOcultacao": true,
         "unicaMelhorResposta": true,
         "equidadeRevisada": true
-      }
+      },
+      "explicacaoPorAlternativa": [
+        {
+          "indice": 0,
+          "correta": true,
+          "comentario": "A linezolida liga-se ao RNA 23S da subunidade 50S e impede a formação do complexo de iniciação 70S, bloqueando o início da síntese proteica."
+        },
+        {
+          "indice": 1,
+          "correta": false,
+          "comentario": "A transpeptidação do peptideoglicano é bloqueada pelos betalactâmicos, não pela linezolida, que atua na síntese proteica."
+        },
+        {
+          "indice": 2,
+          "correta": false,
+          "comentario": "A replicação pela topoisomerase IV é alvo de quinolonas, não da linezolida, que age no ribossomo bacteriano."
+        },
+        {
+          "indice": 3,
+          "correta": false,
+          "comentario": "A síntese de folato pela DHPS é bloqueada por sulfonamidas, não pela linezolida, cujo alvo é o complexo de iniciação ribossomal."
+        },
+        {
+          "indice": 4,
+          "correta": false,
+          "comentario": "A montagem do LPS na membrana externa é alvo das polimixinas, não da linezolida, que atua na síntese proteica de Gram-positivos."
+        }
+      ]
     },
     {
       "id": "antimicrobianos-047",
@@ -16649,7 +17216,34 @@
         "testeDeOcultacao": true,
         "unicaMelhorResposta": true,
         "equidadeRevisada": true
-      }
+      },
+      "explicacaoPorAlternativa": [
+        {
+          "indice": 0,
+          "correta": false,
+          "comentario": "As oxazolidinonas não cobrem bacilos Gram-negativos de forma confiável, por barreiras intrínsecas e efluxo — o espectro real é voltado a Gram-positivos."
+        },
+        {
+          "indice": 1,
+          "correta": true,
+          "comentario": "Linezolida e tedizolida cobrem Gram-positivos resistentes, incluindo MRSA e VRE, sendo essa a base do espectro clínico das oxazolidinonas."
+        },
+        {
+          "indice": 2,
+          "correta": false,
+          "comentario": "As oxazolidinonas não têm cobertura relevante contra anaeróbios nem protozoários; seu espectro é voltado a Gram-positivos resistentes."
+        },
+        {
+          "indice": 3,
+          "correta": false,
+          "comentario": "As oxazolidinonas não são restritas a micobactérias atípicas, embora a linezolida integre esquemas para tuberculose resistente além de seu uso principal."
+        },
+        {
+          "indice": 4,
+          "correta": false,
+          "comentario": "As oxazolidinonas não têm atividade antifúngica; seu espectro é bacteriano, voltado a Gram-positivos resistentes."
+        }
+      ]
     },
     {
       "id": "antimicrobianos-048",
@@ -16739,7 +17333,34 @@
         "testeDeOcultacao": true,
         "unicaMelhorResposta": true,
         "equidadeRevisada": true
-      }
+      },
+      "explicacaoPorAlternativa": [
+        {
+          "indice": 0,
+          "correta": false,
+          "comentario": "Não existe formulação de depósito intramuscular de linezolida; sua vantagem para a troca IV-oral é a absorção, não um depósito."
+        },
+        {
+          "indice": 1,
+          "correta": false,
+          "comentario": "A linezolida não depende de ativação pela flora intestinal; sua vantagem é a alta biodisponibilidade oral direta."
+        },
+        {
+          "indice": 2,
+          "correta": true,
+          "comentario": "A biodisponibilidade oral da linezolida é próxima de 100%, permitindo manter a mesma dose ao trocar da via intravenosa para a oral."
+        },
+        {
+          "indice": 3,
+          "correta": false,
+          "comentario": "A linezolida não tem excreção exclusivamente pulmonar; a vantagem para a troca de via é sua alta biodisponibilidade oral."
+        },
+        {
+          "indice": 4,
+          "correta": false,
+          "comentario": "A absorção da linezolida não depende de quelantes; sua vantagem é a biodisponibilidade oral naturalmente elevada."
+        }
+      ]
     },
     {
       "id": "antimicrobianos-049",
@@ -16829,7 +17450,34 @@
         "testeDeOcultacao": true,
         "unicaMelhorResposta": true,
         "equidadeRevisada": true
-      }
+      },
+      "explicacaoPorAlternativa": [
+        {
+          "indice": 0,
+          "correta": false,
+          "comentario": "Nefrotoxicidade e ototoxicidade dose-dependentes são toxicidades características dos aminoglicosídeos, não do uso prolongado de linezolida."
+        },
+        {
+          "indice": 1,
+          "correta": false,
+          "comentario": "Tendinopatia espontânea e risco de aneurisma de aorta são toxicidades associadas às quinolonas, não à linezolida."
+        },
+        {
+          "indice": 2,
+          "correta": false,
+          "comentario": "A síndrome do homem vermelho relacionada à velocidade de infusão é toxicidade característica da vancomicina, não da linezolida."
+        },
+        {
+          "indice": 3,
+          "correta": true,
+          "comentario": "O uso prolongado de linezolida pode causar mielossupressão (sobretudo plaquetopenia), neuropatia periférica/óptica e acidose lática por disfunção mitocondrial."
+        },
+        {
+          "indice": 4,
+          "correta": false,
+          "comentario": "A nefrolitíase por cristalúria isolada é toxicidade associada a sulfonamidas, não ao uso prolongado de linezolida."
+        }
+      ]
     },
     {
       "id": "antimicrobianos-050",
