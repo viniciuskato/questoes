@@ -21,7 +21,7 @@ Banco de questões de medicina (393 questões em 10 temas) com um site de págin
 | `_dados/registros/` | Registros de resultados exportados |
 | `_shared/` | Motor do quiz |
 | `medicina/` | Páginas por tema |
-| `tests/` | Testes (`node --test tests/`) |
+| `tests/` | Testes (`node --test tests/*.mjs tests/*.js`) |
 | `index-legado.html` | Versão anterior do site, mantida para comparação |
 
 A arquitetura e os contratos das rotas estão em [`ARQUITETURA-SPA.md`](./ARQUITETURA-SPA.md).
