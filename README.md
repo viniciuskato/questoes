@@ -1,5 +1,7 @@
 # questoes — Central de estudo por questões
 
+> **Arquivado em 04/12/2026.** Substituído pelo [NexusMed](https://github.com/viniciuskato/NexusMed), que reúne material e questões num só ciclo. Este repositório fica só para consulta; o site continua no ar enquanto o GitHub Pages estiver ligado.
+
 Banco de questões de medicina (393 questões em 10 temas) com um site de página única para resolver listas curadas e sessões montadas por filtro. Publicado pelo GitHub Pages.
 
 **Site:** https://viniciuskato.github.io/questoes/
